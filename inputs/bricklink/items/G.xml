@@ -70364,7 +70364,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>6004508</ITEMID>
+      <ITEMID>6027701</ITEMID>
       <ITEMNAME>Display Assembled Minifigures, Monster Fighters in Plastic Case</ITEMNAME>
       <CATEGORY>848</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
@@ -131052,7 +131052,7 @@
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>ctwLA132</ITEMID>
-      <ITEMNAME>Create the World Living Amazingly Trading Card #132 Policman</ITEMNAME>
+      <ITEMNAME>Create the World Living Amazingly Trading Card #132 Policeman</ITEMNAME>
       <CATEGORY>380</CATEGORY>
       <ITEMYEAR>2020</ITEMYEAR>
       <ITEMWEIGHT>1</ITEMWEIGHT>
@@ -226491,6 +226491,33 @@
       <ITEMNAME>Christmas Craft Set</ITEMNAME>
       <CATEGORY>1007</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>51375-51376</ITEMID>
+      <ITEMNAME>Classic Pirates Retro Pirate Ship Scene Puzzle</ITEMNAME>
+      <CATEGORY>443</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>51295-51296</ITEMID>
+      <ITEMNAME>Holiday Express Train Puzzle</ITEMNAME>
+      <CATEGORY>1068</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>51375-51378</ITEMID>
+      <ITEMNAME>Classic Space Retro Space Explorer Puzzle</ITEMNAME>
+      <CATEGORY>443</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>

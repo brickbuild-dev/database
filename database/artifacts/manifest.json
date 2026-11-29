@@ -1,19 +1,19 @@
 {
-  "created_at_utc": "2026-11-28T05:38:35Z",
+  "created_at_utc": "2026-11-29T04:27:09Z",
   "schema_version": "unknown",
-  "data_version": "461311051",
-  "builder_version": "84f2174fef80bf4b0a84abb0b554cc04064cb29e",
+  "data_version": "462056165",
+  "builder_version": "d9489adea37c460df8a4997f4b2300fb105e1699",
   "inputs": [
     {
       "path": "inputs/upstream/brickstore-database.zip",
       "label": "upstream_zip",
-      "sha256": "0e74434e59441b80ac947faf8d8ce90aa6daa058bc175eae35b72660b1d1e5a1",
-      "size_bytes": 40592662
+      "sha256": "a1db722df16dfcd2382a634b97c0ef5cd27a588c097fc30fbe9704372d8ea7d6",
+      "size_bytes": 40595558
     },
     {
       "path": "inputs/upstream/last_release_id.txt",
       "label": "upstream_release_id",
-      "sha256": "fd01624d6a2f6b6e2a7671baaae97972dad74e950053ad3c877d1aac89e46407",
+      "sha256": "19a2876e3e704a30690fbbd590413bac24e3ef0e48721991d6c5389a83aec7cc",
       "size_bytes": 9
     },
     {
@@ -36,8 +36,8 @@
     {
       "path": "inputs/bricklink/part_color_codes.xml",
       "label": "bricklink_part_color_codes",
-      "sha256": "f09ebfb5931e3f5c9eb46218e36555d1de3fb0c4fd46173b03b7b4663308b15d",
-      "size_bytes": 17034424
+      "sha256": "53bec8cfc3f2976a30d298b82b2689b385da80ee4c47e5bf8621eca157f549ed",
+      "size_bytes": 17034734
     },
     {
       "path": "inputs/bricklink/Parts.xml",
@@ -54,9 +54,9 @@
     {
       "path": "inputs/bricklink/items",
       "label": "bricklink_items_dir",
-      "sha256": "5867d7da9828c9ceb5436320a1fc52d5a6cd63183103f7f19a3d6c10901c1655",
+      "sha256": "d4bc508fbc730a8845f855b67660da932dd7ee4fb14969f9b5649fdff3631e42",
       "file_count": 8,
-      "size_bytes": 68147370
+      "size_bytes": 68156626
     },
     {
       "path": "inputs/bricklink/parts_weight.csv",

@@ -87793,7 +87793,7 @@
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>487</CATEGORY>
       <ITEMWEIGHT>6</ITEMWEIGHT>
-      <IMAGECOLOR>5</IMAGECOLOR>
+      <IMAGECOLOR>81</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -102649,7 +102649,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>5825stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 5825 - Sheet 1, Glitter Stars &amp;#40;22673/4128568&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>22673</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>0.45</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -178234,7 +178234,7 @@
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>30</CATEGORY>
       <ITEMWEIGHT>1.55</ITEMWEIGHT>
-      <IMAGECOLOR>66</IMAGECOLOR>
+      <IMAGECOLOR>95</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -863444,6 +863444,123 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>4515pb087</ITEMID>
+      <ITEMNAME>Slope 10 6 x 8 with Ferrari F2004 Pattern &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>33</CATEGORY>
+      <ITEMWEIGHT>7.13</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>42918pb15</ITEMID>
+      <ITEMNAME>Slope, Curved 8 x 2 with White Number 1, Shell and Vodafone Logos Pattern &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>3</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2389pb014</ITEMID>
+      <ITEMNAME>White Technic, Panel Fairing # 8 Very Small Smooth Short, Side B with Red Stripe Pattern &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>740</CATEGORY>
+      <ITEMWEIGHT>0.75</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2387pb014</ITEMID>
+      <ITEMNAME>White Technic, Panel Fairing # 7 Very Small Smooth Short, Side A with Red Stripe Pattern &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>740</CATEGORY>
+      <ITEMWEIGHT>0.71</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>4865pb138L</ITEMID>
+      <ITEMNAME>Panel 1 x 2 x 1 with Bridgestone Logo Pattern Model Left Side &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>461</CATEGORY>
+      <ITEMWEIGHT>0.5</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>4865pb138R</ITEMID>
+      <ITEMNAME>Panel 1 x 2 x 1 with Bridgestone Logo Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>461</CATEGORY>
+      <ITEMWEIGHT>0.5</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>11477pb261</ITEMID>
+      <ITEMNAME>Slope, Curved 2 x 1 x 2/3 with Black 'Sabelt' and  Stitching on Yellow Background Pattern &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>0.36</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>15068pb700L</ITEMID>
+      <ITEMNAME>Slope, Curved 2 x 2 x 2/3 with Shell Logo Pattern Model Left Side &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>0.62</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>15068pb700R</ITEMID>
+      <ITEMNAME>Slope, Curved 2 x 2 x 2/3 with Shell Logo Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>0.62</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>93606pb240L</ITEMID>
+      <ITEMNAME>Slope, Curved 4 x 2 with 'FIAT', 'brembo' and 'MAHLE' Pattern Model Left Side &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>1.45</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>93606pb240R</ITEMID>
+      <ITEMNAME>Slope, Curved 4 x 2 with 'FIAT', 'brembo' and 'MAHLE' Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>1.45</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>7835pb02</ITEMID>
+      <ITEMNAME>Slope 30 1 x 4 x 2/3 with 'Ferrari' on Red Background Pattern &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>33</CATEGORY>
+      <ITEMWEIGHT>0.78</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>7835pb03</ITEMID>
+      <ITEMNAME>Slope 30 1 x 4 x 2/3 with White 'vodafone' Pattern &amp;#40;Sticker&amp;#41; - Set 11375</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>33</CATEGORY>
+      <ITEMWEIGHT>0.78</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>75641stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 75641 - &amp;#40;10118772/6617887&amp;#41;</ITEMNAME>
       <ALTITEMIDS>118772</ALTITEMIDS>
@@ -868448,6 +868565,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>4515pb088</ITEMID>
+      <ITEMNAME>Slope 10 6 x 8 with Star Command XL-15 Pattern &amp;#40;Sticker&amp;#41; - Set 76832</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>33</CATEGORY>
+      <ITEMWEIGHT>7.13</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>6038224</ITEMID>
       <ITEMNAME>Cardboard Sleeve 6038224 with Contents</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -872975,6 +873101,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>92084pb08</ITEMID>
+      <ITEMNAME>Owl, Angular Features with Dark Brown Beak, Gold Chest Feathers, Forehead Spots and Eyes with One Closed Pattern &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>146</CATEGORY>
+      <ITEMWEIGHT>1.53</ITEMWEIGHT>
+      <IMAGECOLOR>115</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb4267</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female, Copper and Gold Headband, Medium Nougat Eyebrows and Lips, Open Mouth Smile / Open Mouth Upset Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -875612,6 +875747,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>42918pb14R</ITEMID>
+      <ITEMNAME>Slope, Curved 8 x 2 with Reddish Brown &amp;#39;DESTINY&amp;#39;S BOUNTY&amp;#39; on Gold Plaque Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 71797</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>3</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>33172c04</ITEMID>
       <ITEMNAME>Carrot with Bright Light Orange Top &amp;#40;33172 / 33183&amp;#41;</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -875663,5 +875807,14 @@
       <CATEGORY>812</CATEGORY>
       <ITEMWEIGHT>0.32</ITEMWEIGHT>
       <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30144pb518</ITEMID>
+      <ITEMNAME>Brick 2 x 4 x 3 with Merry Christmas 2026 LEGOLAND Deutschland Resort Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>534</CATEGORY>
+      <ITEMWEIGHT>6.7</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
    </ITEM>
 </CATALOG>
