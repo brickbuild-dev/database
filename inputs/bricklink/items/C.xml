@@ -11631,7 +11631,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c06detr</ITEMID>
-      <ITEMNAME>2006 Medium Train German</ITEMNAME>
+      <ITEMNAME>2006 Shop at Home - Trains German</ITEMNAME>
       <CATEGORY>565</CATEGORY>
       <ITEMYEAR>2006</ITEMYEAR>
       <ITEMWEIGHT>5.6</ITEMWEIGHT>
@@ -13845,7 +13845,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c94pt</ITEMID>
-      <ITEMNAME>1994 Large Portuguese Christmas Edition (923321-P)</ITEMNAME>
+      <ITEMNAME>1994 Large Portuguese with Christmas Cover &amp;#40;923321-P&amp;#41;</ITEMNAME>
       <CATEGORY>369</CATEGORY>
       <ITEMYEAR>1994</ITEMYEAR>
       <ITEMWEIGHT>106</ITEMWEIGHT>
@@ -13853,8 +13853,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
-      <ITEMID>c96ptBlue</ITEMID>
-      <ITEMNAME>1996 Large Portuguese &amp;#40;924.714-P&amp;#41; - Blue Cover</ITEMNAME>
+      <ITEMID>c96pt2</ITEMID>
+      <ITEMNAME>1996 Large Portuguese with Christmas Cover &amp;#40;924.714-P&amp;#41;</ITEMNAME>
       <CATEGORY>371</CATEGORY>
       <ITEMYEAR>1996</ITEMYEAR>
       <ITEMWEIGHT>94</ITEMWEIGHT>
@@ -14637,7 +14637,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c06uktr</ITEMID>
-      <ITEMNAME>2006 Medium Train UK</ITEMNAME>
+      <ITEMNAME>2006 Shop at Home - Trains English UK</ITEMNAME>
       <CATEGORY>565</CATEGORY>
       <ITEMYEAR>2006</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -23673,7 +23673,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c06nltr</ITEMID>
-      <ITEMNAME>2006 Medium Train Dutch</ITEMNAME>
+      <ITEMNAME>2006 Shop at Home - Trains Dutch</ITEMNAME>
       <CATEGORY>565</CATEGORY>
       <ITEMYEAR>2006</ITEMYEAR>
       <ITEMWEIGHT>5.7</ITEMWEIGHT>
@@ -25734,7 +25734,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c93pt2</ITEMID>
-      <ITEMNAME>1993 Large Portuguese Christmas Edition (922710-P)</ITEMNAME>
+      <ITEMNAME>1993 Large Portuguese with Christmas Cover &amp;#40;922710-P&amp;#41;</ITEMNAME>
       <CATEGORY>368</CATEGORY>
       <ITEMYEAR>1993</ITEMYEAR>
       <ITEMWEIGHT>95</ITEMWEIGHT>
@@ -25761,7 +25761,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c95pt2</ITEMID>
-      <ITEMNAME>1995 Large Portuguese Christmas Edition (923.963-P)</ITEMNAME>
+      <ITEMNAME>1995 Large Portuguese with Christmas Cover &amp;#40;923.963-P&amp;#41;</ITEMNAME>
       <CATEGORY>370</CATEGORY>
       <ITEMYEAR>1995</ITEMYEAR>
       <ITEMWEIGHT>105</ITEMWEIGHT>
@@ -33959,8 +33959,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
-      <ITEMID>c96esBlue</ITEMID>
-      <ITEMNAME>1996 Large Spanish &amp;#40;924.714-E&amp;#41; - Blue Cover</ITEMNAME>
+      <ITEMID>c96es3</ITEMID>
+      <ITEMNAME>1996 Large Spanish with Christmas Cover &amp;#40;924.714-E&amp;#41;</ITEMNAME>
       <CATEGORY>371</CATEGORY>
       <ITEMYEAR>1996</ITEMYEAR>
       <ITEMWEIGHT>95</ITEMWEIGHT>
@@ -40142,8 +40142,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
-      <ITEMID>c96atBlue</ITEMID>
-      <ITEMNAME>1996 Large Austrian &amp;#40;924.714-A&amp;#41; - Blue Cover</ITEMNAME>
+      <ITEMID>c96at2</ITEMID>
+      <ITEMNAME>1996 Large Austrian with Christmas Cover &amp;#40;924.714-A&amp;#41;</ITEMNAME>
       <CATEGORY>371</CATEGORY>
       <ITEMYEAR>1996</ITEMYEAR>
       <ITEMWEIGHT>150</ITEMWEIGHT>
@@ -40431,7 +40431,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c21fr2</ITEMID>
-      <ITEMNAME>2021 Large French June - December &amp;#40;6381939 FR - Holiday Batch&amp;#41;</ITEMNAME>
+      <ITEMNAME>2021 Large French June - December with Chirstmas Cover &amp;#40;6381939 FR - Holiday Batch&amp;#41;</ITEMNAME>
       <CATEGORY>1119</CATEGORY>
       <ITEMYEAR>2021</ITEMYEAR>
       <ITEMWEIGHT>113</ITEMWEIGHT>
@@ -45808,6 +45808,15 @@
       <CATEGORY>1360</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>196</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>C</ITEMTYPE>
+      <ITEMID>c21fr3</ITEMID>
+      <ITEMNAME>2021 Large French June - December &amp;#40;6370750 FR - 6370745 FR f/BLX&amp;#41;</ITEMNAME>
+      <CATEGORY>1119</CATEGORY>
+      <ITEMYEAR>2021</ITEMYEAR>
+      <ITEMWEIGHT>116</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>
