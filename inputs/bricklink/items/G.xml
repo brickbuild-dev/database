@@ -226046,6 +226046,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>901p</ITEMID>
+      <ITEMNAME>Chevrolet - Flatbed Trailer, Plain Red {Påhængsvogn til Lastbil}</ITEMNAME>
+      <CATEGORY>645</CATEGORY>
+      <ITEMYEAR>1953</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>918a-1</ITEMID>
       <ITEMNAME>Chevrolet - Detachable Semi-Trailer for Gasoline Truck {Løse Sættevogne til Benzinbil}</ITEMNAME>
       <CATEGORY>645</CATEGORY>

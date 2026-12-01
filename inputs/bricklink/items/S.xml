@@ -172127,6 +172127,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>S</ITEMTYPE>
+      <ITEMID>347-4</ITEMID>
+      <ITEMNAME>Fire Station with 3 Emergency Vehicles</ITEMNAME>
+      <CATEGORY>395</CATEGORY>
+      <ITEMYEAR>1970</ITEMYEAR>
+      <ITEMWEIGHT>580</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>S</ITEMTYPE>
       <ITEMID>10327-1</ITEMID>
       <ITEMNAME>Atreides Royal Ornithopter</ITEMNAME>
       <CATEGORY>1068</CATEGORY>
