@@ -195096,7 +195096,7 @@
    <ITEM>
       <ITEMTYPE>S</ITEMTYPE>
       <ITEMID>6557644-1</ITEMID>
-      <ITEMNAME>LEGO Brand Store Exclusive Build - 2D Easter Egg / Egg-spress Yourself</ITEMNAME>
+      <ITEMNAME>Toys "R" Us / Indigo / Argos Exclusive Build - 2D Easter Egg / Egg-spress Yourself</ITEMNAME>
       <CATEGORY>988</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -197102,6 +197102,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>S</ITEMTYPE>
+      <ITEMID>4000050-1</ITEMID>
+      <ITEMNAME>LEGO Operaciones de México</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>S</ITEMTYPE>
       <ITEMID>11390-1</ITEMID>
       <ITEMNAME>Shenron &amp; Goku</ITEMNAME>
       <CATEGORY>1421</CATEGORY>
@@ -197394,7 +197403,7 @@
       <ITEMNAME>Inside Santa's Workshop</ITEMNAME>
       <CATEGORY>390</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>196</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>

@@ -64659,7 +64659,7 @@
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>9006807</ITEMID>
-      <ITEMNAME>Watch Set, NINJAGO Kai ZX Kids Watch</ITEMNAME>
+      <ITEMNAME>Watch Set, NINJAGO Kai ZX</ITEMNAME>
       <CATEGORY>517</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -219854,6 +219854,24 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>4962tray1</ITEMID>
+      <ITEMNAME>Dacta Sorting Tray - Small Compartments - Set 9700</ITEMNAME>
+      <CATEGORY>1092</CATEGORY>
+      <ITEMYEAR>1987</ITEMYEAR>
+      <ITEMWEIGHT>136</ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>4962tray2</ITEMID>
+      <ITEMNAME>Dacta Sorting Tray - 8 Compartments - Set 9700</ITEMNAME>
+      <CATEGORY>1092</CATEGORY>
+      <ITEMYEAR>1987</ITEMYEAR>
+      <ITEMWEIGHT>146</ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>196962</ITEMID>
       <ITEMNAME>Dacta Sorting Tray - 10 Compartment - Set 1038</ITEMNAME>
       <CATEGORY>1092</CATEGORY>
@@ -223958,6 +223976,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>4962a</ITEMID>
+      <ITEMNAME>Storage Case with Sliding Latches and Debossed LEGO Logo &amp;#40;Large&amp;#41;, with Trays - Set 9700</ITEMNAME>
+      <CATEGORY>399</CATEGORY>
+      <ITEMYEAR>1987</ITEMYEAR>
+      <ITEMWEIGHT>514</ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>njo11de001</ITEMID>
       <ITEMNAME>NINJAGO Trading Card Game &amp;#40;German&amp;#41; Series 11 - # 1 Power Duell Drachen Lloyd</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -226154,6 +226181,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008083</ITEMID>
+      <ITEMNAME>Minifigure Head Storage Container Mini - Female Zombie &amp;#40;4033&amp;#41;</ITEMNAME>
+      <CATEGORY>399</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>82</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>milkcan04</ITEMID>
       <ITEMNAME>Wooden Milk Can 11 x 20 mm {Junger}</ITEMNAME>
       <CATEGORY>645</CATEGORY>
@@ -226478,6 +226514,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>30215626</ITEMID>
+      <ITEMNAME>Gift Wrap, Christmas Minifigures</ITEMNAME>
+      <CATEGORY>995</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>180</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>6661524</ITEMID>
       <ITEMNAME>Flyer 2026 Set 910064 Insert - Building App Link and Instructions &amp;#40;North American Version&amp;#41;</ITEMNAME>
       <CATEGORY>1104</CATEGORY>
@@ -226667,6 +226712,42 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>53768</ITEMID>
+      <ITEMNAME>Alarm Clock Brick 1 x 1 - Blue</ITEMNAME>
+      <CATEGORY>336</CATEGORY>
+      <ITEMYEAR>2027</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>54005</ITEMID>
+      <ITEMNAME>Alarm Clock Brick 1 x 1 - Red</ITEMNAME>
+      <CATEGORY>336</CATEGORY>
+      <ITEMYEAR>2027</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>53770</ITEMID>
+      <ITEMNAME>Alarm Clock Minifigure Plain - Blue</ITEMNAME>
+      <CATEGORY>336</CATEGORY>
+      <ITEMYEAR>2027</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>54007</ITEMID>
+      <ITEMNAME>Alarm Clock Minifigure Plain - Red</ITEMNAME>
+      <CATEGORY>336</CATEGORY>
+      <ITEMYEAR>2027</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>51375-51376</ITEMID>
       <ITEMNAME>Classic Pirates Retro Pirate Ship Scene Puzzle</ITEMNAME>
       <CATEGORY>443</CATEGORY>
@@ -226691,5 +226772,41 @@
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5009872</ITEMID>
+      <ITEMNAME>Notebook, Italian Riviera</ITEMNAME>
+      <CATEGORY>447</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>315</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>6191185</ITEMID>
+      <ITEMNAME>Sticker Sheet, Friends - Sheet of 42 Stickers &amp;#40;Medium Lavender&amp;#41;</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2017</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>16775</ITEMID>
+      <ITEMNAME>Money Box, Treasure Chest</ITEMNAME>
+      <CATEGORY>604</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>4962b</ITEMID>
+      <ITEMNAME>Storage Case with Sliding Latches and Debossed LEGO Logo &amp;#40;Large&amp;#41;, with Trays - Set 1092</ITEMNAME>
+      <CATEGORY>399</CATEGORY>
+      <ITEMYEAR>1986</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
    </ITEM>
 </CATALOG>

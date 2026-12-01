@@ -194997,7 +194997,7 @@
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>6557644-1</ITEMID>
-      <ITEMNAME>LEGO Brand Store Exclusive Build - 2D Easter Egg / Egg-spress Yourself</ITEMNAME>
+      <ITEMNAME>Toys "R" Us / Indigo / Argos Exclusive Build - 2D Easter Egg / Egg-spress Yourself</ITEMNAME>
       <CATEGORY>988</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -197096,6 +197096,15 @@
       <ITEMID>L0002286-1</ITEMID>
       <ITEMNAME>Hobgoblin paper bag</ITEMNAME>
       <CATEGORY>768</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>4000050-1</ITEMID>
+      <ITEMNAME>LEGO Operaciones de México</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>-1</IMAGECOLOR>

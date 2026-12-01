@@ -119289,7 +119289,7 @@
    <ITEM>
       <ITEMTYPE>I</ITEMTYPE>
       <ITEMID>6557644-1</ITEMID>
-      <ITEMNAME>LEGO Brand Store Exclusive Build - 2D Easter Egg / Egg-spress Yourself</ITEMNAME>
+      <ITEMNAME>Toys "R" Us / Indigo / Argos Exclusive Build - 2D Easter Egg / Egg-spress Yourself</ITEMNAME>
       <CATEGORY>988</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -119942,6 +119942,15 @@
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>46</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>I</ITEMTYPE>
+      <ITEMID>4000050-1</ITEMID>
+      <ITEMNAME>LEGO Operaciones de México</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>I</ITEMTYPE>
