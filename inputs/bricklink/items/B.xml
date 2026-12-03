@@ -6981,7 +6981,7 @@
       <ITEMNAME>Set 9633 Activity Booklet - Parts Tray Organizer Card</ITEMNAME>
       <CATEGORY>576</CATEGORY>
       <ITEMYEAR>1998</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>35</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -8448,7 +8448,7 @@
       <ITEMNAME>Set 9633 Activity Booklet - {Sliding Door, Small Crane, Power Spreader}</ITEMNAME>
       <CATEGORY>576</CATEGORY>
       <ITEMYEAR>1998</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>189</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -8457,7 +8457,7 @@
       <ITEMNAME>Set 9633 Activity Booklet - {Sets 9701 &amp; 9751 Extra-Curricular Activities}</ITEMNAME>
       <CATEGORY>576</CATEGORY>
       <ITEMYEAR>1998</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>42</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -43908,7 +43908,7 @@
       <ITEMNAME>Set 9684 Cover and Upper Parts Tray Organizer Card &amp;#40;4.180.639&amp;#41;</ITEMNAME>
       <CATEGORY>576</CATEGORY>
       <ITEMYEAR>2003</ITEMYEAR>
-      <ITEMWEIGHT>27</ITEMWEIGHT>
+      <ITEMWEIGHT>31</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -73064,6 +73064,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>6675899</ITEMID>
+      <ITEMNAME>Information Card for Set 4002026</ITEMNAME>
+      <CATEGORY>576</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>27</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
       <ITEMID>b26bot02fr</ITEMID>
       <ITEMNAME>Botanicals - Fleurs des Champs: Votre bouquet de fleurs sauvages &amp;#40;Softcover&amp;#41; &amp;#40;French Edition&amp;#41; - book only entry</ITEMNAME>
       <CATEGORY>766</CATEGORY>
@@ -73087,6 +73096,15 @@
       <CATEGORY>1063</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>b24njo03uk</ITEMID>
+      <ITEMNAME>NINJAGO - Imperium Warrior &amp;#40;Softcover&amp;#41; &amp;#40;English - UK Edition&amp;#41;</ITEMNAME>
+      <CATEGORY>766</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>166</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
