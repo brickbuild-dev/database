@@ -1,17 +1,17 @@
 {
-  "created_at_utc": "2026-12-04T16:53:20Z",
+  "created_at_utc": "2026-12-04T17:01:58Z",
   "issue_count": 3,
   "issues": [
     {
       "severity": "MINOR",
       "issue_type": "BO_COLOR_ID_MISSING",
-      "count": 175204,
+      "count": 175207,
       "details": "Rows missing bo_color_id (color map coverage)."
     },
     {
       "severity": "MINOR",
       "issue_type": "BOID_MISSING",
-      "count": 181159,
+      "count": 181162,
       "details": "BOID missing (allowed)."
     },
     {
