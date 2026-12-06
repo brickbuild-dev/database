@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "20261206_044538Z",
+  "reason": "semantic_delta",
+  "db_path": "database/brickovery.db",
+  "db_sha256": "d9566b53ba973ad0d9fccfda91a353e2736037f4ff72581e6e856b48ddf158f4",
+  "db_size_bytes": 58519552,
+  "backup_file": "database/backups/brickovery_db/brickovery_db_backup_20261206_044538Z.sqlite.gz",
+  "backup_file_format": "sqlite.gz",
+  "context_json": ".semantic_check.json",
+  "context": {
+    "semantic_new_data": true,
+    "items_upstream": 212564,
+    "items_db": 214425,
+    "items_missing_in_db": 37,
+    "codes_upstream": 87263,
+    "codes_db": 259344,
+    "codes_missing_in_db": 13,
+    "unknown_color_tokens": [
+      "Royal Blue",
+      "Speckle Copper",
+      "Speckle Gold",
+      "Speckle Silver"
+    ],
+    "unknown_color_tokens_count": 4,
+    "copied_upstream_files": true,
+    "db_inserted_items": 0,
+    "db_inserted_codes": 0
+  },
+  "csv_path": "database/brickovery_db.csv",
+  "csv_sha256": "00f1c21a8c2ee42a85b626181f38d8f6aae24fea47867daea9a00548fa257b54",
+  "csv_size_bytes": 26956631,
+  "csv_backup_file": "database/backups/brickovery_db/brickovery_db_csv_backup_20261206_044538Z.csv.gz"
+}

@@ -174251,11 +174251,38 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>njo1096</ITEMID>
+      <ITEMNAME>Kai - Dragons Rising, Tunic with Dragon Head, Dark Red and Red Head Wrap, Wide Pearl Gold Shoulder Armor</ITEMNAME>
+      <CATEGORY>759</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty2053</ITEMID>
       <ITEMNAME>Police - City Officer Male, Neon Yellow Safety Vest, Dark Blue Legs, Black Hair - Max Brickwell &amp;#40;9781837252336&amp;#41;</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>?</ITEMYEAR>
       <ITEMWEIGHT>3.49</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>idea279</ITEMID>
+      <ITEMNAME>Black Knight - Female, Scale Mail, Black Legs, Flat Silver Helmet</ITEMNAME>
+      <CATEGORY>817</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.65</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>idea280</ITEMID>
+      <ITEMNAME>Black Knight - Male, Scale Mail, Black Legs, Flat Silver Helmet</ITEMNAME>
+      <CATEGORY>817</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.65</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>
