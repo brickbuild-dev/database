@@ -1,8 +1,8 @@
 {
-  "created_at_utc": "2026-12-06T05:34:00Z",
+  "created_at_utc": "2026-12-06T05:45:46Z",
   "schema_version": "unknown",
   "data_version": "470881760",
-  "builder_version": "e6abe14a8280721ae7774ed07836a1fb6e5ebc9e",
+  "builder_version": "4e9414e48baab5e9b9f2ea334fbc711d732506af",
   "inputs": [
     {
       "path": "inputs/upstream/brickstore-database.zip",
