@@ -173801,6 +173801,33 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam003</ITEMID>
+      <ITEMNAME>Hip-Hop Fan &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.8</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam001</ITEMID>
+      <ITEMNAME>17th Century Soldier &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.85</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam002</ITEMID>
+      <ITEMNAME>Surfer - Female, Pirate Costume &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>hp656</ITEMID>
       <ITEMNAME>Hermione Granger - Gryffindor Robe Open, Sweater, Shirt and Tie, Black Legs, Reddish Brown Ponytail</ITEMNAME>
       <CATEGORY>227</CATEGORY>
@@ -174255,7 +174282,7 @@
       <ITEMNAME>Kai - Dragons Rising, Tunic with Dragon Head, Dark Red and Red Head Wrap, Wide Pearl Gold Shoulder Armor</ITEMNAME>
       <CATEGORY>759</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
-      <ITEMWEIGHT>4</ITEMWEIGHT>
+      <ITEMWEIGHT>4.52</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
