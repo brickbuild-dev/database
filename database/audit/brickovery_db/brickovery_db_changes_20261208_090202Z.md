@@ -1,34 +1,34 @@
-# Brickovery DB backup & change audit — 20261204_165920Z
+# Brickovery DB backup & change audit — 20261208_090202Z
 
 ## Context
-- created_at_utc: **20261204_165920Z**
+- created_at_utc: **20261208_090202Z**
 - reason: **semantic_delta**
 - repository: `brickbuild-dev/database`
 - workflow: `Sync BrickStore payload (semantic) + update DB (manual rebuild only)`
-- run: `3985` (id `47380985259`)
-- commit: `5bfdfd6c20e6552aebb0c640ec502f0e088a9a37`
-- actor: `github-actions[bot]`
+- run: `4050` (id `48023662610`)
+- commit: `dab9f70300bf33d23a8b52d708884d22283aac9e`
+- actor: `brickbuild-dev`
 - ref: `refs/heads/main`
 
 ## Backup (immutable)
 - db_path: `database/brickovery.db`
-- db_sha256 (pre-update): `b60d776524228fc21dfc0d8cc0149c6711a81cea4be32e95e50f47b3b8af8d23`
+- db_sha256 (pre-update): `612b2f91f6aa394fad348b5e611cffa34e1b25552527eadb128aab2325a4a15a`
 - db_size_bytes (pre-update): `58519552`
-- backup_file: `brickovery_db_backup_20261204_165920Z.sqlite.gz`
-- meta_file: `brickovery_db_backup_20261204_165920Z.meta.json`
+- backup_file: `brickovery_db_backup_20261208_090202Z.sqlite.gz`
+- meta_file: `brickovery_db_backup_20261208_090202Z.meta.json`
 
 ## Optional CSV snapshot
-- csv_sha256 (pre-update): `e17d9f4f3f80744b19c8aa4a5714ed9f97e96cf2404c64f2497cf6cfd54391e2`
-- csv_size_bytes (pre-update): `26956339`
-- csv_backup_file: `brickovery_db_csv_backup_20261204_165920Z.csv.gz`
+- csv_sha256 (pre-update): `7c4b5a22b5c54519eaadb06b7246d1fcce2c6a3aab1fdb30457a02d118504aa8`
+- csv_size_bytes (pre-update): `26961244`
+- csv_backup_file: `brickovery_db_csv_backup_20261208_090202Z.csv.gz`
 
 ## Intended change summary (from context JSON, if provided)
 - semantic_new_data: `True`
-- items_upstream: `212526`
-- items_db: `214420`
-- items_missing_in_db: `3`
-- codes_upstream: `87251`
-- codes_db: `259339`
+- items_upstream: `212600`
+- items_db: `214493`
+- items_missing_in_db: `5`
+- codes_upstream: `87266`
+- codes_db: `259425`
 - codes_missing_in_db: `0`
 - db_inserted_items: `0`
 - db_inserted_codes: `0`
@@ -36,7 +36,7 @@
 
 ## Restore procedure (emergency)
 1) Stop any writers (workflows/scripts) that may modify the DB.
-2) Download `database/backups/brickovery_db/brickovery_db_backup_20261204_165920Z.sqlite.gz` and decompress it:
+2) Download `database/backups/brickovery_db/brickovery_db_backup_20261208_090202Z.sqlite.gz` and decompress it:
    - `gzip -d brickovery_db_backup_...sqlite.gz`
 3) Replace `database/brickovery.db` with the decompressed file.
 4) Re-run export (mode export) to regenerate CSV and issues.

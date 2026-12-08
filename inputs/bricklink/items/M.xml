@@ -172299,7 +172299,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>LLP039</ITEMID>
-      <ITEMNAME>Child - Boy, Light Bluish Gray Hoodie with Dark Red Shirt, Dark Tan Medium Legs,  Dark Blue Beanie, Dark Tan Hair</ITEMNAME>
+      <ITEMNAME>Child - Boy, Light Bluish Gray Hoodie with Dark Red Shirt, Dark Tan Medium Legs,  Dark Blue Beanie, Dark Orange Hair</ITEMNAME>
       <CATEGORY>572</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.64</ITEMWEIGHT>
@@ -173810,6 +173810,33 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam004</ITEMID>
+      <ITEMNAME>Tooth Fairy &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.7</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam006</ITEMID>
+      <ITEMNAME>Caveman - Dark Brown Legs &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.74</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam005</ITEMID>
+      <ITEMNAME>Robot Costume Fan &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.8</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>bam001</ITEMID>
       <ITEMNAME>17th Century Soldier &amp;#40;BAM&amp;#41;</ITEMNAME>
       <CATEGORY>976</CATEGORY>
@@ -173819,11 +173846,29 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam007</ITEMID>
+      <ITEMNAME>Child - Boy, Light Aqua Shirt, Sand Green Overalls, Dark Blue Beanie, Dark Orange Hair &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>bam002</ITEMID>
       <ITEMNAME>Surfer - Female, Pirate Costume &amp;#40;BAM&amp;#41;</ITEMNAME>
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam008</ITEMID>
+      <ITEMNAME>Wildlife Rescuer &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.6</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
