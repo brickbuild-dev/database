@@ -466688,15 +466688,6 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>93151c02</ITEMID>
-      <ITEMNAME>Duplo Ladder &amp;#40;Fire&amp;#41; Telescoping Lower Section on Black Turntable with Red Turntable 4 x 4 Base</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
-      <CATEGORY>167</CATEGORY>
-      <ITEMWEIGHT>72</ITEMWEIGHT>
-      <IMAGECOLOR>86</IMAGECOLOR>
-   </ITEM>
-   <ITEM>
-      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>35394pb004</ITEMID>
       <ITEMNAME>Dish 4 x 4 Inverted &amp;#40;Radar&amp;#41; with Open Stud with Black, Orange, Silver, and White Concentric Circles Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -597530,8 +597521,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>74214c01</ITEMID>
-      <ITEMNAME>Wheel 24 x 7 with Shallow Spokes with Fixed Black Rubber Tire</ITEMNAME>
+      <ITEMID>74214pb01</ITEMID>
+      <ITEMNAME>Wheel 24 x 7 with Shallow Spokes with Molded Black Rubber Tire</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>43</CATEGORY>
       <ITEMWEIGHT>2.1</ITEMWEIGHT>
@@ -877899,7 +877890,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>30144pb519</ITEMID>
-      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort and Zombie Cheerleader, Spider and Web Pattern</ITEMNAME>
+      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort, Zombie Cheerleader Minifigure, Spider and Web Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>534</CATEGORY>
       <ITEMWEIGHT>6.7</ITEMWEIGHT>
@@ -877988,6 +877979,33 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30144pb520</ITEMID>
+      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort, Chili Costume Fan Minifigure, Sun, Clouds and Sunflowers Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>534</CATEGORY>
+      <ITEMWEIGHT>6.7</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30144pb521</ITEMID>
+      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort, Watermelon Dude Minifigure, Life Preserver, Palm Trees and Ship Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>534</CATEGORY>
+      <ITEMWEIGHT>6.7</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30144pb522</ITEMID>
+      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort, Blue Spacebaby Minifigure and Space with Stars and Planets Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>534</CATEGORY>
+      <ITEMWEIGHT>6.7</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>4870c11</ITEMID>
       <ITEMNAME>Plate, Modified 2 x 2 Thin with Dual Wheels Holder - Split Pins with Black Train Wheels Small, Holes Notched for Wheels Holder Pin &amp;#40;4870 / 50254&amp;#41;</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -878057,5 +878075,14 @@
       <CATEGORY>780</CATEGORY>
       <ITEMWEIGHT>2.5</ITEMWEIGHT>
       <IMAGECOLOR>85</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>4162pb347</ITEMID>
+      <ITEMNAME>Tile 1 x 8 with White 'LOM2' Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>1.1</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
    </ITEM>
 </CATALOG>

@@ -17158,6 +17158,11 @@ s99uk,,5063,C,Catalogs,CATALOG,BK-C-5063-0,0,,0,,,,
 5008992,,3579,G,Gear,GEAR,BK-G-3579-0,0,,0,,,,
 5008996,,3580,G,Gear,GEAR,BK-G-3580-0,0,,0,,,,
 5009008,,3581,G,Gear,GEAR,BK-G-3581-0,0,,0,,,,
+5009032,,25344,G,Gear,GEAR,BK-G-25344-0,0,,0,,,,
+5009033,,25345,G,Gear,GEAR,BK-G-25345-0,0,,0,,,,
+5009034,,25346,G,Gear,GEAR,BK-G-25346-0,0,,0,,,,
+5009036,,25347,G,Gear,GEAR,BK-G-25347-0,0,,0,,,,
+5009037,,25348,G,Gear,GEAR,BK-G-25348-0,0,,0,,,,
 5009038,,3582,G,Gear,GEAR,BK-G-3582-0,0,,0,,,,
 5009039,,3583,G,Gear,GEAR,BK-G-3583-0,0,,0,,,,
 5009114,,3584,G,Gear,GEAR,BK-G-3584-0,0,,0,,,,
@@ -123064,6 +123069,9 @@ yodachron-1,,21206,O,Original Boxes,ORIGINAL_BOX,BK-O-21206-0,0,,0,,,,
 30144pb517,,133936,P,Parts,PART,BK-P-133936-0,0,,0,,,,
 30144pb518,,134417,P,Parts,PART,BK-P-134417-0,0,,0,,,,
 30144pb519,,134623,P,Parts,PART,BK-P-134623-0,0,,0,,,,
+30144pb520,,134683,P,Parts,PART,BK-P-134683-0,0,,0,,,,
+30144pb521,,134684,P,Parts,PART,BK-P-134684-0,0,,0,,,,
+30144pb522,,134685,P,Parts,PART,BK-P-134685-0,0,,0,,,,
 30144px6,27023,17619,P,Parts,PART,BK-P-17619-177,3,93,177,6.73,,Brick 2 x 4 x 3 with Ice Pop &#40;Freezer / Lollipop / Lolly / Pole / Popsicle / Stick&#41; and Ice Cream Cone Pattern,4114391
 30145,819432,17620,P,Parts,PART,BK-P-17620-176,1,92,176,3.75,,Brick 2 x 2 x 3,4109791
 30145,819432,17620,P,Parts,PART,BK-P-17620-143,2,89,143,3.75,,Brick 2 x 2 x 3,6100085
@@ -156083,6 +156091,7 @@ yodachron-1,,21206,O,Original Boxes,ORIGINAL_BOX,BK-O-21206-0,0,,0,,,,
 4162pb344,,131803,P,Parts,PART,BK-P-131803-5,11,38,5,,,,
 4162pb346,,134298,P,Parts,PART,BK-P-134298-0,0,,0,,,,
 4162pb346,,134298,P,Parts,PART,BK-P-134298-5,11,38,5,,,,
+4162pb347,,134686,P,Parts,PART,BK-P-134686-0,0,,0,,,,
 41633pb01,753270,38085,P,Parts,PART,BK-P-38085-33,59,56,33,1.63,,"Minifigure, Headgear Large Hat, Black Dome, Dark Red Feather, Red Jewel, Gold Trim Pattern",6258454
 41637,433755,38086,P,Parts,PART,BK-P-38086-176,1,92,176,0.23,,Minifigure Armor Shoulder Pads with Pointed Ends,6450973
 41637,433755,38086,P,Parts,PART,BK-P-38086-116,5,81,116,0.23,,Minifigure Armor Shoulder Pads with Pointed Ends,6250483
@@ -180717,6 +180726,7 @@ yodachron-1,,21206,O,Original Boxes,ORIGINAL_BOX,BK-O-21206-0,0,,0,,,,
 6153920,,51241,P,Parts,PART,BK-P-51241-0,0,,0,2.76,,Cardboard Sleeve 6153920 with Contents,
 6153999,,51242,P,Parts,PART,BK-P-51242-0,0,,0,5.0,,Cardboard Sleeve 6153999 with Contents,
 6153a,969095,51243,P,Parts,PART,BK-P-51243-176,1,92,176,5.1,,Wedge 6 x 4 Cutout without Stud Notches,615301
+6153a,,51243,P,Parts,PART,BK-P-51243-102,4,80,102,5.1,,,
 6153a,969095,51243,P,Parts,PART,BK-P-51243-116,5,81,116,5.1,,Wedge 6 x 4 Cutout without Stud Notches,615321
 6153a,969095,51243,P,Parts,PART,BK-P-51243-54,6,61,54,5.1,,Wedge 6 x 4 Cutout without Stud Notches,4143249
 6153a,969095,51243,P,Parts,PART,BK-P-51243-61,9,66,61,5.1,,Wedge 6 x 4 Cutout without Stud Notches,615302
@@ -193656,6 +193666,10 @@ yodachron-1,,21206,O,Original Boxes,ORIGINAL_BOX,BK-O-21206-0,0,,0,,,,
 7421,566732,59173,P,Parts,PART,BK-P-59173-102,4,80,102,1.28,,"Minifigure, Head, Modified Basketball with Hole on Top",6596844
 74214c01,530463,59174,P,Parts,PART,BK-P-59174-59,86,64,59,2.1,,Wheel 24 x 7 with Shallow Spokes with Fixed Black Rubber Tire,6336638
 74214c01,530463,59174,P,Parts,PART,BK-P-59174-106,115,120,106,2.1,,Wheel 24 x 7 with Shallow Spokes with Fixed Black Rubber Tire,6344199
+74214pb01,,134687,P,Parts,PART,BK-P-134687-0,0,,0,,,,
+74214pb01,,134687,P,Parts,PART,BK-P-134687-176,1,92,176,,,,
+74214pb01,,134687,P,Parts,PART,BK-P-134687-59,86,64,59,,,,
+74214pb01,,134687,P,Parts,PART,BK-P-134687-106,115,120,106,,,,
 7421pb01,609067,59175,P,Parts,PART,BK-P-59175-102,4,80,102,1.28,,"Minifigure, Head, Modified Basketball with Hole on Top with Dark Azure Sports Sunglasses, White Reflections and Black Nike Swoosh Logo and Smile Pattern",6596842
 7421pb02,,132772,P,Parts,PART,BK-P-132772-0,0,,0,,,,
 7421pb02,,132772,P,Parts,PART,BK-P-132772-102,4,80,102,,,,
