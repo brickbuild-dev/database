@@ -774182,6 +774182,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>973pb6872c01</ITEMID>
+      <ITEMNAME>Torso LEGO System Logo and 'AFOL DAY 2024', 'HOUSE Home of the Brick' on Back Pattern / White Arms / Yellow Hands</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>1097</CATEGORY>
+      <ITEMWEIGHT>1.25</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>14769pb0737</ITEMID>
       <ITEMNAME>Tile, Round 2 x 2 with Bottom Stud Holder with Black Arrow in Octagon Pattern &amp;#40;Sticker&amp;#41; - Set 76958</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -835724,6 +835733,24 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>60592c08pb011</ITEMID>
+      <ITEMNAME>Window 1 x 2 x 2 Flat Front with Dark Brown Glass with Harry Potter Minifigure on Silver Background Pattern &amp;#40;Sticker&amp;#41; - 76466</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>84</CATEGORY>
+      <ITEMWEIGHT>1.3</ITEMWEIGHT>
+      <IMAGECOLOR>115</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>60601pb057</ITEMID>
+      <ITEMNAME>Glass for Window 1 x 2 x 2 Flat Front with Harry Potter Minifigure on Silver Background Pattern &amp;#40;Sticker&amp;#41; - Set 76466</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>132</CATEGORY>
+      <ITEMWEIGHT>0.28</ITEMWEIGHT>
+      <IMAGECOLOR>120</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>4162pb336R</ITEMID>
       <ITEMNAME>Tile 1 x 8 with Gold Scrollwork Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 75689</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -874280,6 +874307,42 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>87079pb1722</ITEMID>
+      <ITEMNAME>Tile 2 x 4 with Sand Blue HP Mountain Troll with Dark Tan Vest and Pants with Brick Wall Pattern &amp;#40;Sticker&amp;#41; - Set 76466</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.9</ITEMWEIGHT>
+      <IMAGECOLOR>2</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3004pb383</ITEMID>
+      <ITEMNAME>Brick 1 x 2 with Silver Taps and Mirrors and Light Bluish Gray Brick Wall Pattern &amp;#40;Sticker&amp;#41; - Set 76466</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>0.83</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3009pb282</ITEMID>
+      <ITEMNAME>Brick 1 x 6 with Hogwarts Express Train Carriage with Black and Silver Doors and Windows and Gold Lines Pattern &amp;#40;Sticker&amp;#41; - Set 76466</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>2.56</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>87544pb125</ITEMID>
+      <ITEMNAME>Panel 1 x 2 x 3 with Side Supports - Hollow Studs with Flying Keys with Silver Wings and Dark Tan Arch Pattern &amp;#40;Sticker&amp;#41; - Set 76466</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>461</CATEGORY>
+      <ITEMWEIGHT>1.22</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>892pb041</ITEMID>
       <ITEMNAME>Road Sign 2 x 2 Triangle with Clip with Warning Sign with Black Fire on Yellow Background Pattern &amp;#40;Sticker&amp;#41; - Set 70813</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -878084,5 +878147,32 @@
       <CATEGORY>39</CATEGORY>
       <ITEMWEIGHT>1.1</ITEMWEIGHT>
       <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30144pb523</ITEMID>
+      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort, Popcorn Costume Minifigure and Flash Stars Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>534</CATEGORY>
+      <ITEMWEIGHT>6.7</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30144pb524</ITEMID>
+      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort, Alien Minifigure, Butterfly and Leaves Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>534</CATEGORY>
+      <ITEMWEIGHT>6.7</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30144pb525</ITEMID>
+      <ITEMNAME>Brick 2 x 4 x 3 with LEGOLAND Japan Resort, Flowerpot Girl Minifigure, Green Music Note, Butterfly, Bolt and Black Leaves Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>534</CATEGORY>
+      <ITEMWEIGHT>6.7</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
    </ITEM>
 </CATALOG>
