@@ -108807,7 +108807,7 @@
       <ITEMNAME>Bricktober Mini Hobby Set 4/6 - Music &amp;#40;2023 Toys "R" Us Exclusive&amp;#41; {Asian and Canadian Release}</ITEMNAME>
       <CATEGORY>983</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>7.3</ITEMWEIGHT>
       <IMAGECOLOR>-1</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -108816,7 +108816,7 @@
       <ITEMNAME>Bricktober Mini Hobby Set 5/6 - Baking &amp;#40;2023 Toys &amp;#34;R&amp;#34; Us Exclusive&amp;#41; {Asian and Canadian Release}</ITEMNAME>
       <CATEGORY>983</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>7.2</ITEMWEIGHT>
       <IMAGECOLOR>-1</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -110069,6 +110069,42 @@
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>615</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>I</ITEMTYPE>
+      <ITEMID>6532688-1</ITEMID>
+      <ITEMNAME>LEGO Brand Store Exclusive Build - Cataclaws</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>I</ITEMTYPE>
+      <ITEMID>6532689-1</ITEMID>
+      <ITEMNAME>LEGO Brand Store Exclusive Build - Micro Train</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>I</ITEMTYPE>
+      <ITEMID>6532690-1</ITEMID>
+      <ITEMNAME>LEGO Brand Store Exclusive Build - Reindeer</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>I</ITEMTYPE>
+      <ITEMID>6532691-1</ITEMID>
+      <ITEMNAME>LEGO Brand Store Exclusive Build - Gingerbread House</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>I</ITEMTYPE>

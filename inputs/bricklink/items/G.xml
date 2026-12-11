@@ -181073,6 +181073,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pin272</ITEMID>
+      <ITEMNAME>Pin, Ich will mehr LEGO</ITEMNAME>
+      <CATEGORY>445</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>sw01deLE23</ITEMID>
       <ITEMNAME>Star Wars Trading Card Game &amp;#40;German&amp;#41; Series 1 - # LE23 Rey vs Kylo Ren</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -185069,6 +185078,42 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>b82comp1</ITEMID>
+      <ITEMNAME>Competition Form &amp;#39;Wer wird Sieger?&amp;#39; &amp;#40;Swiss&amp;#41;</ITEMNAME>
+      <CATEGORY>1003</CATEGORY>
+      <ITEMYEAR>1982</ITEMYEAR>
+      <ITEMWEIGHT>4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>b82comp2</ITEMID>
+      <ITEMNAME>Competition Form 'Wer wird LEGO Baumeister?' &amp;#40;Swiss&amp;#41;</ITEMNAME>
+      <CATEGORY>1003</CATEGORY>
+      <ITEMYEAR>1982</ITEMYEAR>
+      <ITEMWEIGHT>4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>b82comp3</ITEMID>
+      <ITEMNAME>Competition Form &amp;#39;Wer baut das schönste Schweizer Kursschiff?&amp;#39; &amp;#40;Swiss&amp;#41;</ITEMNAME>
+      <CATEGORY>1003</CATEGORY>
+      <ITEMYEAR>1982</ITEMYEAR>
+      <ITEMWEIGHT>4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>93290ch</ITEMID>
+      <ITEMNAME>Wer bringt den Express-Brief am schnellsten zur Post? Board Game &amp;#40;93.290-CH&amp;#41;</ITEMNAME>
+      <CATEGORY>252</CATEGORY>
+      <ITEMYEAR>1982</ITEMYEAR>
+      <ITEMWEIGHT>24</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>5009116</ITEMID>
       <ITEMNAME>T-Shirt, Space Traveller with Classic Space Minifigures</ITEMNAME>
       <CATEGORY>543</CATEGORY>
@@ -185110,6 +185155,15 @@
       <CATEGORY>997</CATEGORY>
       <ITEMYEAR>2024</ITEMYEAR>
       <ITEMWEIGHT>173</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>Gstk280</ITEMID>
+      <ITEMNAME>Sticker Sheet, Duplo Minifigures - Wir sind alle aus einem Guß!</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>1993</ITEMYEAR>
+      <ITEMWEIGHT>1</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -190394,6 +190448,15 @@
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>13.36</ITEMWEIGHT>
       <IMAGECOLOR>63</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>93290ch2</ITEMID>
+      <ITEMNAME>Qui portera le plus vite la lettre exprès à la poste? Board Game &amp;#40;93.290-CH &amp;#40;fr.&amp;#41;&amp;#41;</ITEMNAME>
+      <CATEGORY>252</CATEGORY>
+      <ITEMYEAR>1982</ITEMYEAR>
+      <ITEMWEIGHT>20</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
@@ -198033,7 +198096,7 @@
       <ITEMNAME>Das grosse LEGOLAND City-Spiel Board Game &amp;#40;93.042-CH/D&amp;#41;</ITEMNAME>
       <CATEGORY>252</CATEGORY>
       <ITEMYEAR>1981</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>24</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -204343,6 +204406,15 @@
       <CATEGORY>14</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>55.8</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>Gstk285</ITEMID>
+      <ITEMNAME>Sticket Sheet, Brandenburg Gate / Brandenburger Tor</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>0.12</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
