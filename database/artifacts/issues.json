@@ -1,23 +1,23 @@
 {
-  "created_at_utc": "2026-12-18T03:08:53Z",
+  "created_at_utc": "2026-12-19T03:07:22Z",
   "issue_count": 3,
   "issues": [
     {
       "severity": "MINOR",
       "issue_type": "BO_COLOR_ID_MISSING",
-      "count": 175341,
+      "count": 175464,
       "details": "Rows missing bo_color_id (color map coverage)."
     },
     {
       "severity": "MINOR",
       "issue_type": "BOID_MISSING",
-      "count": 181313,
+      "count": 181437,
       "details": "BOID missing (allowed)."
     },
     {
       "severity": "MINOR",
       "issue_type": "WEIGHT_MISSING",
-      "count": 10704,
+      "count": 10751,
       "details": "Part weights missing (allowed)."
     }
   ]

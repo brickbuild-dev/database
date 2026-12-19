@@ -93478,7 +93478,7 @@
       <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>pcLB097</ITEMID>
       <ITEMNAME>Postcard - Legoland Parks, Legoland Billund - Leporello Book of 12 Cards</ITEMNAME>
-      <CATEGORY>472</CATEGORY>
+      <CATEGORY>572</CATEGORY>
       <ITEMYEAR>1970</ITEMYEAR>
       <ITEMWEIGHT>27</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -141576,7 +141576,7 @@
       <ITEMNAME>Lanyard with VIP Vidiyo Backstage Pass</ITEMNAME>
       <CATEGORY>1111</CATEGORY>
       <ITEMYEAR>2021</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>20.8</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -164184,7 +164184,7 @@
       <ITEMNAME>Groot Key Chain</ITEMNAME>
       <CATEGORY>334</CATEGORY>
       <ITEMYEAR>2024</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>13</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -176703,7 +176703,7 @@
       <ITEMNAME>Rocket Raccoon Key Chain</ITEMNAME>
       <CATEGORY>334</CATEGORY>
       <ITEMYEAR>2024</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>13</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -202583,6 +202583,24 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead004pb100</ITEMID>
+      <ITEMNAME>Bead, Square with SW Darth Maul Pattern on Both Sides</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2009</ITEMYEAR>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>22</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>penbody018</ITEMID>
+      <ITEMNAME>Bead, Pen Body with Chrome Red Ends, Black Tip</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2009</ITEMYEAR>
+      <ITEMWEIGHT>17.5</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>QXI8792</ITEMID>
       <ITEMNAME>Christmas Tree Ornament, Hallmark LEGO Brick Suit Guy</ITEMNAME>
       <CATEGORY>1008</CATEGORY>
@@ -203339,6 +203357,24 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead004pb094</ITEMID>
+      <ITEMNAME>Bead, Square with Lion Head Shield and Wizard Pattern</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead004pb095</ITEMID>
+      <ITEMNAME>Bead, Square with Crossed Swords and Knight on Horse Pattern</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>89</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>353830</ITEMID>
       <ITEMNAME>DUPLO Ladybug Plush</ITEMNAME>
       <CATEGORY>512</CATEGORY>
@@ -203408,6 +203444,69 @@
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>735</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead004pb096</ITEMID>
+      <ITEMNAME>Bead, Square with 2 Roof Peaks with Flags and Arch with Flames Pattern</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>62</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead004pb097</ITEMID>
+      <ITEMNAME>Bead, Square with 2 Windows and Castle Gate with Portcullis Pattern</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>62</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead006pb43</ITEMID>
+      <ITEMNAME>Bead, Cylinder Large with Minifigure Head Pattern, Bearded King with Crown</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead006pb44</ITEMID>
+      <ITEMNAME>Bead, Cylinder Large with Minifigure Head Pattern, Soldier with Moustache and Kettle Helmet</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead006pb45</ITEMID>
+      <ITEMNAME>Bead, Cylinder Large with Minifigure Head Pattern, Mad Soldier with Moustache and Dragon Helmet</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>penbody019</ITEMID>
+      <ITEMNAME>Bead, Pen Body with Light Gray Ends, Chrome Tip</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT>17.5</ITEMWEIGHT>
+      <IMAGECOLOR>89</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead004pb098</ITEMID>
+      <ITEMNAME>Bead, Square with Black and White Horses Pattern</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>6</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
@@ -203525,6 +203624,15 @@
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>75.1</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bead004pb099</ITEMID>
+      <ITEMNAME>Bead, Square with SW Boba Fett / Mandalorian Crest Pattern</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>2002</ITEMYEAR>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>22</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
@@ -204483,7 +204591,7 @@
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>4189435</ITEMID>
-      <ITEMNAME>Orient Expedition Game Card, Starter Pack</ITEMNAME>
+      <ITEMNAME>Orient Expedition Game Card, Starter Pack - Temple of Mount Everest</ITEMNAME>
       <CATEGORY>333</CATEGORY>
       <ITEMYEAR>2003</ITEMYEAR>
       <ITEMWEIGHT>23.27</ITEMWEIGHT>
@@ -217226,6 +217334,33 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>penbody020</ITEMID>
+      <ITEMNAME>Bead, Pen Body with Bright Green Ends, Chrome Tip</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>16.48</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>penbody021</ITEMID>
+      <ITEMNAME>Bead, Pen Body with Blue Ends, Chrome Tip</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>16.48</ITEMWEIGHT>
+      <IMAGECOLOR>6</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>penbody022</ITEMID>
+      <ITEMNAME>Bead, Pen Body with Green Ends, Chrome Tip</ITEMNAME>
+      <CATEGORY>464</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>16.48</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>displaysign137</ITEMID>
       <ITEMNAME>Display Sign Hanging, Exploriens &amp;#40;English&amp;#41;</ITEMNAME>
       <CATEGORY>539</CATEGORY>
@@ -222734,6 +222869,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5060373575043</ITEMID>
+      <ITEMNAME>Storage City Tool Box</ITEMNAME>
+      <CATEGORY>399</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>326</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>5011072</ITEMID>
       <ITEMNAME>Ministry of Magic Phone Booth</ITEMNAME>
       <CATEGORY>1008</CATEGORY>
@@ -226901,6 +227045,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>4189436</ITEMID>
+      <ITEMNAME>Orient Expedition Game Card, Starter Pack - Scorpion Palace</ITEMNAME>
+      <CATEGORY>333</CATEGORY>
+      <ITEMYEAR>2003</ITEMYEAR>
+      <ITEMWEIGHT>23</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>njo11deLE10</ITEMID>
       <ITEMNAME>NINJAGO Trading Card Game &amp;#40;German&amp;#41; Series 11 - # LE10 Gewaltige Rox Limited Edition</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -226915,6 +227068,15 @@
       <CATEGORY>1104</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>8.54</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pc93bc</ITEMID>
+      <ITEMNAME>Postcard - Various Theme Postcards, Sheet of 4 &amp;#40;Exclusive for Lego Builders Club&amp;#41;</ITEMNAME>
+      <CATEGORY>472</CATEGORY>
+      <ITEMYEAR>1993</ITEMYEAR>
+      <ITEMWEIGHT>15</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>

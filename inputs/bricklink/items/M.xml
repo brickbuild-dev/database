@@ -19141,7 +19141,7 @@
       <CATEGORY>473</CATEGORY>
       <ITEMYEAR>2003</ITEMYEAR>
       <ITEMWEIGHT>3.37</ITEMWEIGHT>
-      <IMAGECOLOR>-1</IMAGECOLOR>
+      <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
@@ -29075,7 +29075,7 @@
       <ITEMID>sp072</ITEMID>
       <ITEMNAME>Classic Space Droid - Round Plate Base, Light Gray and Black</ITEMNAME>
       <CATEGORY>34</CATEGORY>
-      <ITEMYEAR>1988</ITEMYEAR>
+      <ITEMYEAR>1987</ITEMYEAR>
       <ITEMWEIGHT>5.28</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -34455,7 +34455,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>sw0194</ITEMID>
-      <ITEMNAME>Clone Trooper Captain Rex, 501st Legion &amp;#40;Phase 1&amp;#41; - Dark Bluish Gray Visor, Pauldron, and Kama, Large Eyes</ITEMNAME>
+      <ITEMNAME>Clone Trooper Captain Rex, 501st Legion &amp;#40;Phase 1&amp;#41; - Dark Bluish Gray Visor, Pauldron and Kama, Large Eyes</ITEMNAME>
       <CATEGORY>65</CATEGORY>
       <ITEMYEAR>2008</ITEMYEAR>
       <ITEMWEIGHT>5.2</ITEMWEIGHT>
@@ -44760,7 +44760,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>sw0314</ITEMID>
-      <ITEMNAME>Clone Trooper Captain Rex, 501st Legion &amp;#40;Phase 1&amp;#41; - Dark Bluish Gray Rangefinder, Pauldron, and Kama, Large Eyes</ITEMNAME>
+      <ITEMNAME>Clone Trooper Captain Rex, 501st Legion &amp;#40;Phase 1&amp;#41; - Dark Bluish Gray Rangefinder, Pauldron and Kama, Large Eyes</ITEMNAME>
       <CATEGORY>65</CATEGORY>
       <ITEMYEAR>2011</ITEMYEAR>
       <ITEMWEIGHT>5</ITEMWEIGHT>
@@ -87468,7 +87468,7 @@
       <ITEMNAME>Hammer Head - Fu Manchu, Large Knee Plates</ITEMNAME>
       <CATEGORY>920</CATEGORY>
       <ITEMYEAR>2017</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>4.85</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -153696,7 +153696,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>sw1399</ITEMID>
-      <ITEMNAME>Clone Trooper Pilot Odd Ball &amp;#40;Phase 2&amp;#41;</ITEMNAME>
+      <ITEMNAME>Clone Trooper Pilot Commander Davijaan 'Odd Ball' &amp;#40;Phase 2&amp;#41;</ITEMNAME>
       <CATEGORY>65</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>3.8</ITEMWEIGHT>
@@ -160050,7 +160050,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>sw1429</ITEMID>
-      <ITEMNAME>Clone Trooper Commander Bly</ITEMNAME>
+      <ITEMNAME>Clone Trooper Commander Bly, 327th Star Corps &amp;#40;Phase 2&amp;#41;</ITEMNAME>
       <CATEGORY>65</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>4.3</ITEMWEIGHT>
@@ -174301,6 +174301,87 @@
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.6</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp394</ITEMID>
+      <ITEMNAME>Coconut Cape Pirate - Female, Reddish Brown Vest over Red and White Striped Shirt, Dark Blue Legs, Reddish Brown Hair with Black Tricorne</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.85</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp395</ITEMID>
+      <ITEMNAME>Coconut Cape Prisoner - Male, White Shirt with Reddish Brown Vest, Black Legs</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.76</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp396</ITEMID>
+      <ITEMNAME>Coconut Cape Soldier - Male, Armor Breastplate, Dark Bluish Gray Legs, Black Pirate Bicorne Hat</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.46</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp397</ITEMID>
+      <ITEMNAME>Coconut Cape Soldier - Female, Armor Breastplate, Dark Bluish Gray Legs, Black Hair with Ponytail</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.36</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp398</ITEMID>
+      <ITEMNAME>Coconut Cape Soldier - Male, Armor Breastplate, White Legs, Black Pirate Bicorne Hat with Plume, Dark Orange Beard and Moustache</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.67</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp399</ITEMID>
+      <ITEMNAME>Coconut Cape Soldier - Female, Armor Breastplate, Dark Bluish Gray Legs, Black Pirate Bicorne Hat</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.46</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp400</ITEMID>
+      <ITEMNAME>Coconut Cape Soldier - Male, Armor Breastplate, White Legs, Black Pirate Bicorne Hat with Plume, Black Moustache</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.67</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp401</ITEMID>
+      <ITEMNAME>Coconut Cape Captain - Medium Lavender Jacket, White Legs, Black Pirate Bicorne Hat with Plume</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.03</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bdp402</ITEMID>
+      <ITEMNAME>Coconut Cape Captain's Wife - White Dress Top, Lavender Skirt, Reddish Brown Curly Hair</ITEMNAME>
+      <CATEGORY>1197</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>4.47</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
