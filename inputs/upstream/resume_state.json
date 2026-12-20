@@ -1,13 +1,13 @@
 {
-  "3e01a3d54faadb5ce08665dc1bb2cc2026bb7dbf0df66c0b7a7bb33171374463": {
-    "updated_utc": "2026-12-19T03:21:23Z",
+  "a2b5e32cdd5a414de43287bd71ef81ad0582690e7ad56602d081132a438fe8c1": {
+    "updated_utc": "2026-12-20T02:51:34Z",
     "missing": {
-      "boid": 181437,
-      "weight": 104098,
+      "boid": 181439,
+      "weight": 104100,
       "name": 0,
       "bk": 0
     },
     "attempts": 1,
-    "finalized": true
+    "finalized": false
   }
 }
