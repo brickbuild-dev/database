@@ -39199,7 +39199,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>10001stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 10001 - &amp;#40;42689/4164464&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>42689</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>1</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -51808,7 +51808,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>10019stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 10019 - &amp;#40;43274/4170393&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>43274</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>4</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -276529,7 +276529,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0957</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Child with Freckles, Smile / Scared Pattern &amp;#40;Danny Reid&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0957</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276538,7 +276538,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0958</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Red Lips, Determined / Scared Pattern &amp;#40;Rebecca Reid&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0958</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276547,7 +276547,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0959</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Full Brown with Graying Temples and Wrinkles Pattern &amp;#40;Latham Cole&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0959</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276556,7 +276556,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0960</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Dark Tan Moustache and Eyebrows, Stern / Angry Pattern &amp;#40;Captain J. Fuller&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0960</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276727,7 +276727,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0961</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Wrinkles and Dark Red Face Paint, Mouth Closed / Mouth Open Scared Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0961</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>150</IMAGECOLOR>
@@ -276898,7 +276898,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0964</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Cyborg Eyepiece, Beard, Determined / Breathing Apparatus Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0964</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -277114,7 +277114,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0966</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Glasses, Dark Red Lips / Black Domino Mask with Eyes, White Face Paint, Open Mouth Smile Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0966</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -278338,7 +278338,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0979</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Beard Stubble, Black Goatee, Bushy Eyebrows, Grim Mouth with Teeth / Closed Mouth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0979</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -278410,7 +278410,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>41013stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 41013 - &amp;#40;14248/6037726&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>14248</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>0.4</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -278851,7 +278851,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0976</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Light Gray Eyebrows, White Pupils, Open Mouth, Cheek Lines, Smile / Open Mouth Scared Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0976</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -279228,8 +279228,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0980</ITEMID>
-      <ITEMNAME>Minifigure, Head Female with Violet Eyes, Brown Lips and Pale Green Head Paint Pattern &amp;#40;SW Stass Allie&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Minifigure, Head Female with Dark Purple Eyes, Brown Lips and Pale Green Head Paint Pattern &amp;#40;SW Stass Allie&amp;#41;</ITEMNAME>
+      <ALTITEMIDS>3626cpb0980</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>88</IMAGECOLOR>
@@ -279580,7 +279580,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0982</ITEMID>
       <ITEMNAME>Minifigure, Head Alien with SW Darth Maul, Red Face and Narrowed Eyes Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0982</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>11</IMAGECOLOR>
@@ -280291,7 +280291,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0984</ITEMID>
       <ITEMNAME>Minifigure, Head Male Black Eyebrows, Cheekbone Lines under Eyes, Gap Tooth Smile Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0984</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -280327,7 +280327,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0986</ITEMID>
       <ITEMNAME>Minifigure, Head SW Blue Eyes, Tribal Tattoo, Stubble and Scars Pattern &amp;#40;Obi-Wan - Rako Hardeen&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0986</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -280543,7 +280543,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0991</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Open Mouth Evil Grin / Closed Mouth Sad Pattern &amp;#40;SW Young Boba Fett&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0991</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -280705,7 +280705,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0993</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Glasses with Blue Frame, Medium Nougat Eyebrows, Red Lips, Smirk / Open Smile Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0993</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -280804,7 +280804,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0996</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Beard Stubble, Missing Tooth, Open Grin / Frown Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0996</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -281047,7 +281047,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1000</ITEMID>
       <ITEMNAME>Minifigure, Head Face Paint with Blue Swirls, Black Eyebrows and Grin Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1000</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -283009,7 +283009,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1002</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Eyelashes and Red Lips, Smile / Yellow Eyes Angry Pattern &amp;#40;Phoenix Jean Grey&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1002</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -283063,7 +283063,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1003</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Brown Eyebrows, Beauty Marks, Pink Lips, Closed Mouth / Open Mouth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1003</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -283153,7 +283153,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1004</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Light Bluish Gray and White Full, Thick Moustache and Eyebrows Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1004</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -283657,7 +283657,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1007</ITEMID>
       <ITEMNAME>Minifigure, Head Alien with Blue Eyes, Green Markings and Dark Green Lips Pattern &amp;#40;SW Jedi Consular&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1007</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>155</IMAGECOLOR>
@@ -284107,7 +284107,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1009</ITEMID>
       <ITEMNAME>Minifigure, Head Alien with Silver Mask and Red Eyes Pattern &amp;#40;SW Sith Warrior&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1009</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>85</IMAGECOLOR>
@@ -284116,7 +284116,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1010</ITEMID>
       <ITEMNAME>Minifigure, Head Alien Zabrak with Orange Eyes and Dark Tan Markings Pattern &amp;#40;SW Jedi Knight&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1010</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>150</IMAGECOLOR>
@@ -284134,7 +284134,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1012</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Light Blue Lightning Bolts Pattern / Light Blue Eyes, Worried Pattern &amp;#40;SW Jek-14&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb1012</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -284971,7 +284971,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1013</ITEMID>
       <ITEMNAME>Minifigure, Head Glasses with Black Frames, White Lenses and Cheek Lines Pattern &amp;#40;Clark Kent&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb1013</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -299398,7 +299398,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>41038stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 41038 - &amp;#40;17792/6076022&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>17792</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>0.3</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -299740,7 +299740,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>41034stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 41034 - &amp;#40;17583/6074006&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>17583</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>0.8</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -398146,7 +398146,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>60149stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 60149 - &amp;#40;29434/6174219&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>29434</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>0.25</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -534388,7 +534388,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>80006stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 80006 - &amp;#40;67354/6296358&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>67354</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>1.37</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -599728,7 +599728,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>76901stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 76901 - &amp;#40;72373/6324088&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>72373</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>0.88</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -617710,7 +617710,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>42131stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 42131 - &amp;#40;77607/6338502&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>77607</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>3</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -630247,7 +630247,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>60317stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 60317 - &amp;#40;10100008/6398845&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>100008</ALTITEMIDS>
       <CATEGORY>160</CATEGORY>
       <ITEMWEIGHT>2.56</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -705027,7 +705027,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>FTGpb429c01</ITEMID>
-      <ITEMNAME>Torso Mini Doll Girl White Shirt with Dark Blue Collar, Dark Pink Video Game Controller, Blue Musical Note, Lime Leaf, Yellow Lemon Slice, Wavy Lines Pattern, Medium Tan Arms with Hands with Dark Blue Short Sleeves</ITEMNAME>
+      <ITEMNAME>Torso Mini Doll Girl White Shirt with Dark Blue Collar, Dark Pink Video Game Controller, Blue Music Note, Lime Leaf, Yellow Lemon Slice, Wavy Lines Pattern, Medium Tan Arms with Hands with Dark Blue Short Sleeves</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>917</CATEGORY>
       <ITEMWEIGHT>0.6</ITEMWEIGHT>
@@ -705036,7 +705036,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>FTBpb090c01</ITEMID>
-      <ITEMNAME>Torso Mini Doll Boy White Shirt with Dark Pink Collar and Game Controller, Blue Musical Note, Lime Leaf, Yellow Lemon Slice and Lines Pattern, Medium Tan Arms with Hands with Dark Pink Short Sleeves</ITEMNAME>
+      <ITEMNAME>Torso Mini Doll Boy White Shirt with Dark Pink Collar and Game Controller, Blue Music Note, Lime Leaf, Yellow Lemon Slice and Lines Pattern, Medium Tan Arms with Hands with Dark Pink Short Sleeves</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>917</CATEGORY>
       <ITEMWEIGHT>0.6</ITEMWEIGHT>
@@ -739254,7 +739254,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3068pb2374</ITEMID>
-      <ITEMNAME>Tile 2 x 2 with Green Musical Note, White Star and Black 'Denmark' Pattern</ITEMNAME>
+      <ITEMNAME>Tile 2 x 2 with Green Music Note, White Star and Black 'Denmark' Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>39</CATEGORY>
       <ITEMWEIGHT>0.45</ITEMWEIGHT>
