@@ -1,6 +1,6 @@
 {
   "8fd2c5c181c2386fc30b99338ea03c68bf004770a3594474b78ebbb42e1f2857": {
-    "updated_utc": "2026-12-23T04:03:26Z",
+    "updated_utc": "2026-12-23T04:14:29Z",
     "missing": {
       "boid": 181489,
       "weight": 104138,
@@ -8,6 +8,6 @@
       "bk": 0
     },
     "attempts": 1,
-    "finalized": false
+    "finalized": true
   }
 }
