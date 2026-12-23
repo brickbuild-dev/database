@@ -806083,7 +806083,7 @@
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>150</CATEGORY>
       <ITEMWEIGHT>0.82</ITEMWEIGHT>
-      <IMAGECOLOR>-1</IMAGECOLOR>
+      <IMAGECOLOR>80</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -819264,7 +819264,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>11568pb06</ITEMID>
-      <ITEMNAME>Squirrel, Mini Doll Style with Tan Face, Reddish Brown Eyes and Eyebrows, Black Nose and Mouth, Whiskers Pattern</ITEMNAME>
+      <ITEMNAME>Squirrel, Mini Doll Style with Tan Face, Reddish Brown Eyes and Eyebrows, Black Nose and Mouth, Whisker Dots Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>147</CATEGORY>
       <ITEMWEIGHT>1.36</ITEMWEIGHT>
@@ -878534,5 +878534,14 @@
       <CATEGORY>1048</CATEGORY>
       <ITEMWEIGHT>0.3</ITEMWEIGHT>
       <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>24853</ITEMID>
+      <ITEMNAME>Electric 9V Battery Box Powered Up with 2 Switches Cover - Clip Opening</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>411</CATEGORY>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>85</IMAGECOLOR>
    </ITEM>
 </CATALOG>
