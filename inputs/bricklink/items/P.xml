@@ -139903,7 +139903,7 @@
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>28</CATEGORY>
       <ITEMWEIGHT>1.6</ITEMWEIGHT>
-      <IMAGECOLOR>11</IMAGECOLOR>
+      <IMAGECOLOR>55</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -246918,11 +246918,11 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>99013pb01</ITEMID>
-      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick and Black Rubber Tip Pattern</ITEMNAME>
+      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick with Molded Black Flexible Rubber Tip Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>1411</CATEGORY>
       <ITEMWEIGHT>13.6</ITEMWEIGHT>
-      <IMAGECOLOR>86</IMAGECOLOR>
+      <IMAGECOLOR>85</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -270391,7 +270391,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0904</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Sunken Eyes, Black Eyebrows, Wrinkles, Frown / Angry Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0904</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -270760,7 +270760,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0906</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Cheek Lines, Determined / Angry Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0906</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>88</IMAGECOLOR>
@@ -270823,7 +270823,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0909</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Dark Orange Eyebrows, Freckles, Eyelashes, Dark Red Lips, Smile / Scared Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0909</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -271345,7 +271345,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0915</ITEMID>
       <ITEMNAME>Minifigure, Head Male Black Thick Eyebrows, White Pupils, Sad with Tear Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0915</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>1</IMAGECOLOR>
@@ -271363,7 +271363,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0917</ITEMID>
       <ITEMNAME>Minifigure, Head Face Paint with Red War Paint Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0917</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -271381,7 +271381,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0919</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Alien with Yellow Eyes, Fangs, Green Lips, Cheek Lines  / Open Mouth with Red Eyes Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0919</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>48</IMAGECOLOR>
@@ -271390,7 +271390,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0920</ITEMID>
       <ITEMNAME>Minifigure, Head Brown Eyebrows, White Pupils, Cheek Lines, Frown Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0920</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -271399,7 +271399,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0921</ITEMID>
       <ITEMNAME>Minifigure, Head Male Black Angry Eyebrows, Evil Grin with Teeth, Wrinkles Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0921</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -271408,7 +271408,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0922</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Gray and Black, Gray Eyebrows and Red Eye Dimples Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0922</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -271417,7 +271417,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0923</ITEMID>
       <ITEMNAME>Minifigure, Head Female Black Eyelashes, Angry Eyebrows, Cheek Lines, White Pupils and White Teeth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0923</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -271435,7 +271435,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0925</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Stubble, Brown Eyebrows and Mouth with Teeth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0925</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -271444,7 +271444,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0926</ITEMID>
       <ITEMNAME>Minifigure, Head Black Eyebrows, Cheek Lines, White Pupils Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0926</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -272380,7 +272380,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0931</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Cheek Lines, Chin Dimple, Determined / Bared Teeth with Red Eyes Pattern &amp;#40;Superman&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0931</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -272452,7 +272452,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0933</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Brown Eyebrows, Eyelashes, Medium Nougat Lips, Cheek Lines, Smile / Scared Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0933</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -272731,7 +272731,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0934</ITEMID>
       <ITEMNAME>Minifigure, Head Black Eyebrows, Pink Cheeks, Chin Strap, White Pupils Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0934</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -273478,7 +273478,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0936</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Brown Thin Eyebrows, Eyelashes, Cheek Lines, Smile / Determined Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0936</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.56</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -273487,7 +273487,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0937</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided LotR Gandalf Thick Gray Eyebrows, Smile / Angry Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0937</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -273496,7 +273496,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0939</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided LotR Elrond Brown Eyebrows, Cheek Lines, Smile / Frown Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0939</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -273505,7 +273505,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0938</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided LotR Saruman Thick Black Eyebrows, Gray and White Beard, Frown / Angry Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0938</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -273991,7 +273991,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0945</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Gray, Bushy Eyebrows, White Pupils, Scar Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0945</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -274009,7 +274009,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0942</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Brown, Furrowed Brow Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0942</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -274018,7 +274018,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0943</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Stubble, Moustache, Brown Eyebrows Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0943</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -275584,7 +275584,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0947</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided LotR Frodo Brown Eyebrows Worried / Angry Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0947</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -275845,7 +275845,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0949</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided LotR Wrinkles and Sunken Eyes Worried / Angry Pattern &amp;#40;Grima&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0949</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>2</IMAGECOLOR>
@@ -276169,7 +276169,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0952</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided LotR Beard, Tattoo and Eyebrow Ring Angry / Surprised Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0952</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276277,7 +276277,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0953</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female Dark Pink Lips, Eyebrow Raised / Scared Pattern &amp;#40;Red Harrington&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0953</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276286,7 +276286,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0954</ITEMID>
       <ITEMNAME>Minifigure, Head Brown Sideburns, Stubble and Angry Expression Pattern &amp;#40;Barret&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0954</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276295,7 +276295,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0955</ITEMID>
       <ITEMNAME>Minifigure, Head Black Sideburns and Crooked Smile Pattern &amp;#40;Jesus&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0955</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276520,7 +276520,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0956</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Scars and Gold Tooth, Crooked Smile, Clean Shaven / Angry, Beard and Stubble Pattern &amp;#40;Butch Cavendish&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0956</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -276925,7 +276925,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0946</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Stubble, Brown Angry Eyebrows, White Pupils Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0946</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -663663,8 +663663,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>99013pb02</ITEMID>
-      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick and Yellow Rubber Tip Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick with Molded Yellow Flexible Rubber Tip Pattern</ITEMNAME>
+      <ALTITEMIDS>28844pb02</ALTITEMIDS>
       <CATEGORY>1411</CATEGORY>
       <ITEMWEIGHT>12.4</ITEMWEIGHT>
       <IMAGECOLOR>85</IMAGECOLOR>
@@ -768089,6 +768089,24 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3068pb2502</ITEMID>
+      <ITEMNAME>Tile 2 x 2 with Advent Sub-Set 4924-4 Parrot Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.45</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3068pb2503</ITEMID>
+      <ITEMNAME>Tile 2 x 2 with Advent Sub-Set 4924-9 Van Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.45</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>1126pb007</ITEMID>
       <ITEMNAME>Tile, Round 1 x 2 Oval with Red Bat Batman Logo Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -817446,7 +817464,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>99013pb03a</ITEMID>
-      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick and Black Rubber Tip with 2 White Stripes Pattern A &amp;#40;Stickers&amp;#41; - Set 42052</ITEMNAME>
+      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick with Molded Black Flexible Rubber Tip and 2 White Stripes Pattern A &amp;#40;Stickers&amp;#41; - Set 42052</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>1411</CATEGORY>
       <ITEMWEIGHT>13.6</ITEMWEIGHT>
@@ -817455,7 +817473,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>99013pb03b</ITEMID>
-      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick and Black Rubber Tip with 2 White Stripes Pattern B &amp;#40;Stickers&amp;#41; - Set 42052</ITEMNAME>
+      <ITEMNAME>Technic Rotor Blade Large Bent with 3L Liftarm Thick with Molded Black Flexible Rubber Tip and 2 White Stripes Pattern B &amp;#40;Stickers&amp;#41; - Set 42052</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>1411</CATEGORY>
       <ITEMWEIGHT>13.6</ITEMWEIGHT>
