@@ -10957,7 +10957,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>4595</ITEMID>
       <ITEMNAME>Brick, Modified 1 x 2 x 2/3 with Studs on Sides and Extended Stud Receptacle</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>8768</ALTITEMIDS>
       <CATEGORY>7</CATEGORY>
       <ITEMWEIGHT>0.68</ITEMWEIGHT>
       <IMAGECOLOR>11</IMAGECOLOR>
@@ -77636,9 +77636,9 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>crssprt02pb108</ITEMID>
+      <ITEMID>crssprt02pb108a</ITEMID>
       <ITEMNAME>Brick 1 x 6 without Bottom Tubes with Cross Side Supports with Black 'Würstchen' Script Pattern &amp;#40;'Wurstchen'&amp;#41;</ITEMNAME>
-      <ALTITEMIDS>3009pb049</ALTITEMIDS>
+      <ALTITEMIDS>crssprt02pb108,3009pb049</ALTITEMIDS>
       <CATEGORY>118</CATEGORY>
       <ITEMWEIGHT>2.42</ITEMWEIGHT>
       <IMAGECOLOR>1</IMAGECOLOR>
@@ -265315,7 +265315,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0883</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Beard Stubble, Determined / Breathing Apparatus Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0883</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -265657,7 +265657,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0889</ITEMID>
       <ITEMNAME>Minifigure, Head Alien Scarecrow with Red Eyes and Wide Crooked Smile with Dark Tan Stitches and Markings Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0889</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>2</IMAGECOLOR>
@@ -266395,7 +266395,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0894</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Stubble, Black Angry Eyebrows and Scowl, White Pupils Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0894</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -266890,7 +266890,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0899</ITEMID>
       <ITEMNAME>Minifigure, Head Male Right Eye Scarred Area and No Pupil, Determined Pattern &amp;#40;Shredder&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0899</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -266980,7 +266980,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0901</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Brown Angular, White Eyes, Angry Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0901</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -875477,6 +875477,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>crssprt02pb108b</ITEMID>
+      <ITEMNAME>Brick 1 x 6 without Bottom Tubes with Cross Side Supports with Red 'Würstchen' Script Pattern &amp;#40;'Wurstchen'&amp;#41;</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>2.42</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>973pb5960c02</ITEMID>
       <ITEMNAME>Torso Armor with 6 Metallic Light Blue and White Circles with Arcing Electricity, Dark Bluish Gray Contour Lines Pattern / Light Nougat Arms / Light Nougat Hands</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -878561,5 +878570,23 @@
       <CATEGORY>411</CATEGORY>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>85</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>40909stk01</ITEMID>
+      <ITEMNAME>Sticker Sheet for Set 40909 - &amp;#40;10119219/6634859&amp;#41;</ITEMNAME>
+      <ALTITEMIDS>119219</ALTITEMIDS>
+      <CATEGORY>160</CATEGORY>
+      <ITEMWEIGHT>0.33</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3626pb4302</ITEMID>
+      <ITEMNAME>Minifigure, Head without Face with Gold Goat Pattern on Both Sides</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>238</CATEGORY>
+      <ITEMWEIGHT>0.55</ITEMWEIGHT>
+      <IMAGECOLOR>17</IMAGECOLOR>
    </ITEM>
 </CATALOG>
