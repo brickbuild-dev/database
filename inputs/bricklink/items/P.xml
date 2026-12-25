@@ -861500,6 +861500,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>80268pb05</ITEMID>
+      <ITEMNAME>Technic, Panel Curved #60 5 x 7 Tapered Right with Bright Light Orange and Orange NINJAGO Logo in Circle Pattern &amp;#40;Sticker&amp;#41; - Set 71811</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>740</CATEGORY>
+      <ITEMWEIGHT>2.35</ITEMWEIGHT>
+      <IMAGECOLOR>63</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>14769pb0871</ITEMID>
       <ITEMNAME>Tile, Round 2 x 2 with Bottom Stud Holder with Silver Koenigsegg Logo Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
@@ -878573,6 +878582,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30602pb118</ITEMID>
+      <ITEMNAME>Slope, Curved 2 x 2 Lip with Red Trapezoid and Armor Plates with Dark Bluish Gray Outlines and Lines Pattern &amp;#40;Sticker&amp;#41; - Set 76831</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>0.97</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>40909stk01</ITEMID>
       <ITEMNAME>Sticker Sheet for Set 40909 - &amp;#40;10119219/6634859&amp;#41;</ITEMNAME>
       <ALTITEMIDS>119219</ALTITEMIDS>
@@ -878588,5 +878606,14 @@
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>17</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2431pb0969</ITEMID>
+      <ITEMNAME>Tile 1 x 4 with &amp;#39;RT 60386&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 60386</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.52</ITEMWEIGHT>
+      <IMAGECOLOR>85</IMAGECOLOR>
    </ITEM>
 </CATALOG>

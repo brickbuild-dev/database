@@ -10644,6 +10644,7 @@ c26de2,,5083,C,Catalogs,CATALOG,BK-C-5083-0,0,,0,,,,
 c26de3,,5088,C,Catalogs,CATALOG,BK-C-5088-0,0,,0,,,,
 c26de4,,5119,C,Catalogs,CATALOG,BK-C-5119-0,0,,0,,,,
 c26fr1,,5116,C,Catalogs,CATALOG,BK-C-5116-0,0,,0,,,,
+c26fr2,,5137,C,Catalogs,CATALOG,BK-C-5137-0,0,,0,,,,
 c26it1,,5104,C,Catalogs,CATALOG,BK-C-5104-0,0,,0,,,,
 c26nl1,,5105,C,Catalogs,CATALOG,BK-C-5105-0,0,,0,,,,
 c26nl2,,5113,C,Catalogs,CATALOG,BK-C-5113-0,0,,0,,,,
@@ -92059,6 +92060,7 @@ L0002240-1,,21866,O,Original Boxes,ORIGINAL_BOX,BK-O-21866-0,0,,0,,,,
 L0002241-1,,21899,O,Original Boxes,ORIGINAL_BOX,BK-O-21899-0,0,,0,,,,
 L0002242-1,,21925,O,Original Boxes,ORIGINAL_BOX,BK-O-21925-0,0,,0,,,,
 L0002243-1,,21950,O,Original Boxes,ORIGINAL_BOX,BK-O-21950-0,0,,0,,,,
+L0002244-1,,21992,O,Original Boxes,ORIGINAL_BOX,BK-O-21992-0,0,,0,,,,
 L0002245-1,,21412,O,Original Boxes,ORIGINAL_BOX,BK-O-21412-0,0,,0,,,,
 L0002245-2,,21413,O,Original Boxes,ORIGINAL_BOX,BK-O-21413-0,0,,0,,,,
 L0002246-1,,19803,O,Original Boxes,ORIGINAL_BOX,BK-O-19803-0,0,,0,,,,
@@ -111720,6 +111722,7 @@ yodachron-1,,21206,O,Original Boxes,ORIGINAL_BOX,BK-O-21206-0,0,,0,,,,
 2431pb0965,,134390,P,Parts,PART,BK-P-134390-176,1,92,176,,,,
 2431pb0966,,134548,P,Parts,PART,BK-P-134548-0,0,,0,,,,
 2431pb0967,,134703,P,Parts,PART,BK-P-134703-0,0,,0,,,,
+2431pb0969,,134753,P,Parts,PART,BK-P-134753-0,0,,0,,,,
 2431px1,276163,10699,P,Parts,PART,BK-P-10699-5,11,38,5,0.53,,Tile 1 x 4 with Red Control Panel with Gauge and Yellow Buttons Pattern,82514
 2431px10,800963,10700,P,Parts,PART,BK-P-10700-5,11,38,5,0.54,,"Tile 1 x 4 with RoboForce Gold, Red and Blue Circuitry Pattern",4109748
 2431px11,,10701,P,Parts,PART,BK-P-10701-0,0,,0,0.54,,Tile 1 x 4 with Black and White 'LEGOREDO' on Wood Grain Pattern,
@@ -128200,6 +128203,7 @@ yodachron-1,,21206,O,Original Boxes,ORIGINAL_BOX,BK-O-21206-0,0,,0,,,,
 30602pb115,846971,19835,P,Parts,PART,BK-P-19835-5,11,38,5,1.0,,"Slope, Curved 2 x 2 Lip with Dark Turquoise and Lavender Lightning Energy and Number 4 Pattern",6461847
 30602pb116,764103,19836,P,Parts,PART,BK-P-19836-148,12,97,148,1.02,,"Slope, Curved 2 x 2 Lip with White &#39;TAG HEUER&#39; Logo Pattern",6509002
 30602pb117,913064,19837,P,Parts,PART,BK-P-19837-25,85,50,25,0.96,,"Slope, Curved 2 x 2 Lip with Gold Armor Plates, Dark Orange Lines, Metallic Pink Trim Pattern",6552386
+30602pb118,,134754,P,Parts,PART,BK-P-134754-0,0,,0,,,,
 30603,69306,19838,P,Parts,PART,BK-P-19838-176,1,92,176,0.7,,"Brick, Modified 2 x 2 No Studs, Sloped with 6 Side Pistons Raised",4156102
 30603,69306,19838,P,Parts,PART,BK-P-19838-143,2,89,143,0.7,,"Brick, Modified 2 x 2 No Studs, Sloped with 6 Side Pistons Raised",4154992
 30603,69306,19838,P,Parts,PART,BK-P-19838-177,3,93,177,0.7,,"Brick, Modified 2 x 2 No Studs, Sloped with 6 Side Pistons Raised",4166194
@@ -198078,6 +198082,7 @@ yodachron-1,,21206,O,Original Boxes,ORIGINAL_BOX,BK-O-21206-0,0,,0,,,,
 80268pb02,,61319,P,Parts,PART,BK-P-61319-0,0,,0,2.35,,"Technic, Panel Curved #60 5 x 7 Tapered Right with White &#39;PORSCHE&#39;, Vodafone and Tag Heuer Logos Pattern &#40;Sticker&#41; - Set 42137",
 80268pb03,,61320,P,Parts,PART,BK-P-61320-0,0,,0,2.35,,"Technic, Panel Curved #60 5 x 7 Tapered Right with White &#39;PORSCHE&#39;, &#39;#POSITIVELY CHARGED&#39; and Tag Heuer Logo Pattern &#40;Sticker&#41; - Set 42137",
 80268pb04,,128985,P,Parts,PART,BK-P-128985-0,0,,0,,,,
+80268pb05,,134755,P,Parts,PART,BK-P-134755-0,0,,0,,,,
 80271,1301902,61321,P,Parts,PART,BK-P-61321-102,4,80,102,2.7,,"Technic, Panel Curved #70 5 x 4 x 3 Tapered Right",6472519
 80271,1301902,61321,P,Parts,PART,BK-P-61321-5,11,38,5,2.7,,"Technic, Panel Curved #70 5 x 4 x 3 Tapered Right",6362554
 80271pb001,,61322,P,Parts,PART,BK-P-61322-0,0,,0,2.7,,"Technic, Panel Curved #70 5 x 4 x 3 Tapered Right with Blue Panel on Black Background Pattern &#40;Sticker&#41; - Set 42141",
@@ -258245,6 +258250,7 @@ L0002240-1,,21866,S,Sets,SET,BK-S-21866-0,0,,0,,,,
 L0002241-1,,21899,S,Sets,SET,BK-S-21899-0,0,,0,,,,
 L0002242-1,,21925,S,Sets,SET,BK-S-21925-0,0,,0,,,,
 L0002243-1,,21950,S,Sets,SET,BK-S-21950-0,0,,0,,,,
+L0002244-1,,21992,S,Sets,SET,BK-S-21992-0,0,,0,,,,
 L0002245-1,,21412,S,Sets,SET,BK-S-21412-0,0,,0,,,,
 L0002245-2,,21413,S,Sets,SET,BK-S-21413-0,0,,0,,,,
 L0002246-1,,19803,S,Sets,SET,BK-S-19803-0,0,,0,16.5,,Jungle Ranger and Stray paper bag,
