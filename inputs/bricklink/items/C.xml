@@ -45776,6 +45776,24 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
+      <ITEMID>c26au2</ITEMID>
+      <ITEMNAME>2026 Large Australian / New Zealand June - December &amp;#40;6645146 AUS 6645147 NZ&amp;#41;</ITEMNAME>
+      <CATEGORY>1360</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>190</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>C</ITEMTYPE>
+      <ITEMID>c26au1</ITEMID>
+      <ITEMNAME>2026 Large Australian / New Zealand January - June &amp;#40;6605886 AUS 6605887 NZ&amp;#41;</ITEMNAME>
+      <CATEGORY>1360</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>170</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c04sah7</ITEMID>
       <ITEMNAME>2004 Shop at Home - Summer Version 2 &amp;#40;38 Pages&amp;#41; - &amp;#40;WOR U-1645&amp;#41;</ITEMNAME>
       <CATEGORY>515</CATEGORY>
