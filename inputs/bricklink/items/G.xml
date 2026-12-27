@@ -39350,7 +39350,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle1</ITEMID>
+      <ITEMID>parkbottle01</ITEMID>
       <ITEMNAME>Drink Bottle with Neck Strap, Legoland Windsor Kingdom of the Pharaohs</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2009</ITEMYEAR>
@@ -96446,7 +96446,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle2</ITEMID>
+      <ITEMID>parkbottle02</ITEMID>
       <ITEMNAME>Drink Bottle Legoland Windsor Soccer</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2000</ITEMYEAR>
@@ -96455,7 +96455,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle3</ITEMID>
+      <ITEMID>parkbottle03</ITEMID>
       <ITEMNAME>Drink Bottle Legoland Windsor Racers</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2002</ITEMYEAR>
@@ -101171,7 +101171,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle4</ITEMID>
+      <ITEMID>parkbottle04</ITEMID>
       <ITEMNAME>Drink Bottle with Straw, LEGO Ninjago The Ride 2016</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2016</ITEMYEAR>
@@ -101180,7 +101180,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle5</ITEMID>
+      <ITEMID>parkbottle05</ITEMID>
       <ITEMNAME>Drink Bottle with Straw Legoland Florida Resort Ninjago</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2017</ITEMYEAR>
@@ -101531,7 +101531,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle6</ITEMID>
+      <ITEMID>parkbottle06</ITEMID>
       <ITEMNAME>Drink Bottle Legoland California Chima</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2014</ITEMYEAR>
@@ -105599,7 +105599,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle7</ITEMID>
+      <ITEMID>parkbottle07</ITEMID>
       <ITEMNAME>Drink Bottle Legoland California Pirate Reef</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2013</ITEMYEAR>
@@ -105608,7 +105608,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle8</ITEMID>
+      <ITEMID>parkbottle08</ITEMID>
       <ITEMNAME>Drink Bottle Legoland California Miniland U.S.A.</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2005</ITEMYEAR>
@@ -186635,6 +186635,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>Gstk286</ITEMID>
+      <ITEMNAME>Sticker Sheet, Star Wars Bombad Bounty Mini Movie</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2010</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>displaysign139</ITEMID>
       <ITEMNAME>Display Sign Countertop, Star Wars Bombad Bounty</ITEMNAME>
       <CATEGORY>539</CATEGORY>
@@ -190523,7 +190532,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>parkbottle9</ITEMID>
+      <ITEMID>parkbottle09</ITEMID>
       <ITEMNAME>Drink Bottle with Straw, Legoland Brick or Treat Presents Monster Party</ITEMNAME>
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>2022</ITEMYEAR>
@@ -200765,6 +200774,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TrophyIns</ITEMID>
+      <ITEMNAME>Minifigure Trophy Figure, LEGO Insiders Happy Anniversary, Metal Colored</ITEMNAME>
+      <CATEGORY>1008</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>159</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>njo10deLE09</ITEMID>
       <ITEMNAME>NINJAGO Trading Card Game &amp;#40;German&amp;#41; Series 10 - # LE9 Morro Limited Edition</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -201404,6 +201422,78 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>mbag06</ITEMID>
+      <ITEMNAME>Messenger Bag, LEGOLAND Japan, City Airport</ITEMNAME>
+      <CATEGORY>1112</CATEGORY>
+      <ITEMYEAR>2018</ITEMYEAR>
+      <ITEMWEIGHT>165</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TSHuizhou</ITEMID>
+      <ITEMNAME>T-Shirt, Lego Store Grand Opening Limited Edition, Huizhou, China</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TSTianjin</ITEMID>
+      <ITEMNAME>T-Shirt, Lego Store Grand Opening Limited Edition, Tianjin, China</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TSdrm01</ITEMID>
+      <ITEMNAME>T-Shirt, DreamZzz with Mateo, Z-Blob and Izzie</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TSdrm02</ITEMID>
+      <ITEMNAME>T-Shirt, DreamZzz with Mateo, Z-Blob, Izzie and Bunchu</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>Polo8</ITEMID>
+      <ITEMNAME>Shirt, Classic Adult's Polo Longsleeve with LEGO Logo, Stripes and 2 x 2 Bricks Pattern</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TSsp01</ITEMID>
+      <ITEMNAME>T-Shirt, Classic Space Logo on the front and Space Exploration on the Back</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TSfrnd01</ITEMID>
+      <ITEMNAME>T-Shirt, Friends</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>min01de031</ITEMID>
       <ITEMNAME>Minecraft Trading Card Collection &amp;#40;German&amp;#41; Series 1 - # 31 Minen, Schlafen, Wiederholen</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -201611,11 +201701,38 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>F1ld02</ITEMID>
+      <ITEMNAME>Lanyard with LEGO Logo and Formula 1 Logo Stylized Red 'F1' Pattern</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>LdContr</ITEMID>
+      <ITEMNAME>Lanyard with LEGO Logo and Controller Pattern</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>njo10enLE18</ITEMID>
       <ITEMNAME>NINJAGO Trading Card Game &amp;#40;English&amp;#41; Series 10 - # LE18 Nokt Limited Edition</ITEMNAME>
       <CATEGORY>380</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TShol01</ITEMID>
+      <ITEMNAME>T-Shirt, Cataclaws Pattern</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -202696,6 +202813,33 @@
       <CATEGORY>380</CATEGORY>
       <ITEMYEAR>2024</ITEMYEAR>
       <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>KCnjo01</ITEMID>
+      <ITEMNAME>NINJAGO Masters of Spinjitzu Key Chain - Lloyd</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>2015</ITEMYEAR>
+      <ITEMWEIGHT>8</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>KCnj03</ITEMID>
+      <ITEMNAME>NINJAGO Masters of Spinjitzu Key Chain - Cole</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>2015</ITEMYEAR>
+      <ITEMWEIGHT>8</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>KCnjo02</ITEMID>
+      <ITEMNAME>NINJAGO Masters of Spinjitzu Key Chain - Nya</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>2015</ITEMYEAR>
+      <ITEMWEIGHT>8</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -205040,6 +205184,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5711013022587</ITEMID>
+      <ITEMNAME>Backpack NINJAGO Masters of Spinjitzu, Silver</ITEMNAME>
+      <CATEGORY>498</CATEGORY>
+      <ITEMYEAR>2015</ITEMYEAR>
+      <ITEMWEIGHT>327</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>displaysign134</ITEMID>
       <ITEMNAME>Display Sign Hanging, LEGOLAND Classic Space / Castle &amp;#40;Dutch&amp;#41;</ITEMNAME>
       <CATEGORY>539</CATEGORY>
@@ -205801,6 +205954,33 @@
       <CATEGORY>503</CATEGORY>
       <ITEMYEAR>1989</ITEMYEAR>
       <ITEMWEIGHT>24</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>TS053</ITEMID>
+      <ITEMNAME>Hoodie, Paul Frank Small Paul Kids' Monkey Head</ITEMNAME>
+      <CATEGORY>1146</CATEGORY>
+      <ITEMYEAR>2007</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>S020</ITEMID>
+      <ITEMNAME>Shoe - Classic Skate Sneaker, Brown</ITEMNAME>
+      <CATEGORY>1146</CATEGORY>
+      <ITEMYEAR>2007</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>S035</ITEMID>
+      <ITEMNAME>Shoe - BIONICLE Mesh Sport Sneaker, Red</ITEMNAME>
+      <CATEGORY>1146</CATEGORY>
+      <ITEMYEAR>2007</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -216210,7 +216390,7 @@
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>KC169</ITEMID>
-      <ITEMNAME>Wooden Duck Key Chain with Soft Oversized 2 x 4 Brick, Rubber Square LEGO Logo, Leather Strap and Blue and White Paracords</ITEMNAME>
+      <ITEMNAME>Wooden Duck Key Chain with Soft Oversized 2 x 4 Brick, Metal Square LEGO Logo, Leather Strap and Blue and White Paracords</ITEMNAME>
       <CATEGORY>334</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -216223,6 +216403,15 @@
       <CATEGORY>175</CATEGORY>
       <ITEMYEAR>1998</ITEMYEAR>
       <ITEMWEIGHT>431</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>extmug01</ITEMID>
+      <ITEMNAME>Cup / Mug - Extreme Team</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>1998</ITEMYEAR>
+      <ITEMWEIGHT>432</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -216362,6 +216551,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>wallet2</ITEMID>
+      <ITEMNAME>Wallet, LEGOLAND California Trifold</ITEMNAME>
+      <CATEGORY>604</CATEGORY>
+      <ITEMYEAR>1999</ITEMYEAR>
+      <ITEMWEIGHT>48.92</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>bb1443</ITEMID>
       <ITEMNAME>Watch Part, Band Attachment - Silicone Free Loop</ITEMNAME>
       <CATEGORY>517</CATEGORY>
@@ -216448,6 +216646,33 @@
       <CATEGORY>334</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5711013063597</ITEMID>
+      <ITEMNAME>Backpack NINJAGO Masters of Spinjitzu, Lloyd with Attachable Gym Bag</ITEMNAME>
+      <CATEGORY>498</CATEGORY>
+      <ITEMYEAR>2019</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5711013063948</ITEMID>
+      <ITEMNAME>Backpack Friends Girls Rock! with Attachable Gym Bag</ITEMNAME>
+      <CATEGORY>498</CATEGORY>
+      <ITEMYEAR>2019</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>16411</ITEMID>
+      <ITEMNAME>Backpack Fire, 1 Fireman</ITEMNAME>
+      <CATEGORY>498</CATEGORY>
+      <ITEMYEAR>2015</ITEMYEAR>
+      <ITEMWEIGHT>333</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -220241,6 +220466,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>0338630505</ITEMID>
+      <ITEMNAME>Sweatshirt, Hoodie Adults Racers Nitro Pulverizer</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2002</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>sw04de153</ITEMID>
       <ITEMNAME>Star Wars Trading Card Collection &amp;#40;German&amp;#41; Series 4 &amp;#40;&amp;#39;Die Macht&amp;#39; Edition&amp;#41; - # 153 Autogrammstunde</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -222950,6 +223184,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bike</ITEMID>
+      <ITEMNAME>Bicycle, Kid's</ITEMNAME>
+      <CATEGORY>473</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>KCF73</ITEMID>
       <ITEMNAME>Crocodile 2 Key Chain - Twisted Metal Chain, no LEGO Logo on Back</ITEMNAME>
       <CATEGORY>334</CATEGORY>
@@ -223126,6 +223369,15 @@
       <CATEGORY>443</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>650</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5010700</ITEMID>
+      <ITEMNAME>Magnet Flat, 'I Heart THE LEGO STORE'</ITEMNAME>
+      <CATEGORY>14</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>26.6</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -224350,6 +224602,15 @@
       <CATEGORY>252</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>800</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008689</ITEMID>
+      <ITEMNAME>Backpack - Warm Bouquet</ITEMNAME>
+      <CATEGORY>498</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -226685,9 +226946,72 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>Gstk287</ITEMID>
+      <ITEMNAME>Sticker Sheet, I Made My Play Pact at LEGO Festival</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>parkbottle10</ITEMID>
+      <ITEMNAME>Drink Bottle with Straw, Deep Sea Adventure Ride</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>tote26</ITEMID>
       <ITEMNAME>Tote Bag - She Built That</ITEMNAME>
       <CATEGORY>1112</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>Gstk288</ITEMID>
+      <ITEMNAME>Sticker Sheet, City LEGO Delivery Truck - Smyths Promotional</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>6656515</ITEMID>
+      <ITEMNAME>Sticker Sheet, Pokémon SMART Play</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>6546942</ITEMID>
+      <ITEMNAME>Sticker Sheet, Harry Potter, Sheet of 21</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>6560927</ITEMID>
+      <ITEMNAME>Sticker Sheet, SPEED CHAMPIONS F1 Cars</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>6544416</ITEMID>
+      <ITEMNAME>Sticker Sheet, Friends Glow in the Dark Stars</ITEMNAME>
+      <CATEGORY>160</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -226762,6 +227086,78 @@
       <CATEGORY>1017</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>5</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008259a</ITEMID>
+      <ITEMNAME>Cup / Mug with Gingerbread Man, Snowflake, Leaves and Bricks Pattern</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>66</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008259b</ITEMID>
+      <ITEMNAME>Cup / Mug Lid</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>16</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008259c</ITEMID>
+      <ITEMNAME>Cookie Cutter - Gingerbread Man Stamper</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>14</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008259d</ITEMID>
+      <ITEMNAME>Cookie Cutter - Snowflake Stamper</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>16</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008259e</ITEMID>
+      <ITEMNAME>Cookie Cutter - Leaves Stamper</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>14</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5008259f</ITEMID>
+      <ITEMNAME>Cookie Cutter - Bricks Stamper</ITEMNAME>
+      <CATEGORY>175</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>13</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5010349</ITEMID>
+      <ITEMNAME>Shoe Charms, Crocs Jibbitz, Masterbrand 10 Pack</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5010310</ITEMID>
+      <ITEMNAME>Shoe - Crocs Creativity Clog, Black</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -226874,6 +227270,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>20238-2511</ITEMID>
+      <ITEMNAME>Backpack Set Optimo Starter Bricks with Attachable Gym Bag</ITEMNAME>
+      <CATEGORY>498</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>1024</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>6639043</ITEMID>
       <ITEMNAME>Sticker Sheet, Friends / Creator 3in1 Animals</ITEMNAME>
       <CATEGORY>160</CATEGORY>
@@ -226964,6 +227369,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>F1ld01</ITEMID>
+      <ITEMNAME>Lanyard with LEGO Logo and 'F1' Logo, Formula 1 Collection</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>5420019724424</ITEMID>
       <ITEMNAME>Tote Bag Large, PVC with Emmet Pattern</ITEMNAME>
       <CATEGORY>1112</CATEGORY>
@@ -226987,6 +227401,60 @@
       <CATEGORY>447</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>90</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bonjo04stk011</ITEMID>
+      <ITEMNAME>Sticker, NINJAGO 15th Anniversary, Blue Ocean - # 11 of 212</ITEMNAME>
+      <CATEGORY>1017</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>1</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bonjo04stk067</ITEMID>
+      <ITEMNAME>Sticker, NINJAGO 15th Anniversary, Blue Ocean - # 67 of 212</ITEMNAME>
+      <CATEGORY>1017</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>1</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bonjo04stk124</ITEMID>
+      <ITEMNAME>Sticker, NINJAGO 15th Anniversary, Blue Ocean - # 124 of 212</ITEMNAME>
+      <CATEGORY>1017</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>1</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bonjo04stk148</ITEMID>
+      <ITEMNAME>Sticker, NINJAGO 15th Anniversary, Blue Ocean - # 148 of 212</ITEMNAME>
+      <CATEGORY>1017</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>1</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bonjo04stk191</ITEMID>
+      <ITEMNAME>Sticker, NINJAGO 15th Anniversary, Blue Ocean - # 191 of 212</ITEMNAME>
+      <CATEGORY>1017</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>1</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>bonjo04stk163</ITEMID>
+      <ITEMNAME>Sticker, NINJAGO 15th Anniversary, Blue Ocean - # 163 of 212</ITEMNAME>
+      <CATEGORY>1017</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>1</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -227274,6 +227742,24 @@
       <ITEMNAME>Classic Space Retro Space Explorer Puzzle</ITEMNAME>
       <CATEGORY>443</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>114817</ITEMID>
+      <ITEMNAME>Bookends, Minifigure and Bricks</ITEMNAME>
+      <CATEGORY>1113</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>835</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>9005275</ITEMID>
+      <ITEMNAME>Digital Clock, NINJAGO Jay ZX Figure Alarm Clock</ITEMNAME>
+      <CATEGORY>336</CATEGORY>
+      <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -227617,6 +228103,15 @@
       <CATEGORY>252</CATEGORY>
       <ITEMYEAR>2024</ITEMYEAR>
       <ITEMWEIGHT>19</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>2HCM5750</ITEMID>
+      <ITEMNAME>Christmas Tree Ornament, Hallmark LEGO Star Wars Darth Vader - Disc</ITEMNAME>
+      <CATEGORY>1008</CATEGORY>
+      <ITEMYEAR>2019</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>

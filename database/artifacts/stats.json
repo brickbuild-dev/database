@@ -1,25 +1,25 @@
 {
-  "created_at_utc": "2026-12-26T10:16:14Z",
-  "rows": 259836,
-  "distinct_parts": 179435,
+  "created_at_utc": "2026-12-27T03:21:53Z",
+  "rows": 259982,
+  "distinct_parts": 179573,
   "item_type_counts": {
-    "B": 8254,
-    "C": 5133,
-    "G": 25437,
-    "I": 13392,
-    "M": 19404,
-    "O": 21997,
-    "P": 144222,
-    "S": 21997
+    "B": 8256,
+    "C": 5149,
+    "G": 25501,
+    "I": 13394,
+    "M": 19407,
+    "O": 21999,
+    "P": 144277,
+    "S": 21999
   },
   "null_counts": {
-    "boid": 181656,
-    "weight_parts": 10794,
-    "bo_color_id": 175643,
+    "boid": 181802,
+    "weight_parts": 10849,
+    "bo_color_id": 175785,
     "bk_color_id": 0,
     "bk_part_id": 0,
     "bk_part_key": 0,
-    "part_name": 106115,
-    "element_id": 176599
+    "part_name": 106261,
+    "element_id": 176745
   }
 }

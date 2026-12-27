@@ -174395,6 +174395,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>col164a</ITEMID>
+      <ITEMNAME>Scarecrow, Series 11 &amp;#40;Minifigure Only without Stand and Accessories&amp;#41;</ITEMNAME>
+      <CATEGORY>746</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>4.05</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>bdp404</ITEMID>
       <ITEMNAME>Hot Air Balloon Pilot</ITEMNAME>
       <CATEGORY>1197</CATEGORY>
@@ -174450,7 +174459,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>bam017</ITEMID>
-      <ITEMNAME>Sumo Wrestler - Male, Blue Leotard &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <ITEMNAME>Sumo Wrestler - Male, Blue Mawashi / Briefs &amp;#40;BAM&amp;#41;</ITEMNAME>
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.45</ITEMWEIGHT>
@@ -174499,6 +174508,24 @@
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>hol446</ITEMID>
+      <ITEMNAME>Santa - Fur Lined Jacket with 2 Dark Red Creases on Back, Red Legs with Black Boots, Black Glasses, Santa Hat with Molded Red Top</ITEMNAME>
+      <CATEGORY>390</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>hol447</ITEMID>
+      <ITEMNAME>Elf - Male, Bright Green Hat, Green Top with Red Collar, Green Short Legs</ITEMNAME>
+      <CATEGORY>390</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.28</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>

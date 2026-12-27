@@ -73244,6 +73244,24 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>mag2026sw143uk</ITEMID>
+      <ITEMNAME>Star Wars Magazine 2026 Issue 143 &amp;#40;English - UK&amp;#41;</ITEMNAME>
+      <CATEGORY>1025</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>mag2026shav36uk</ITEMID>
+      <ITEMNAME>Avengers Magazine 2026 Issue 36 &amp;#40;English - UK&amp;#41;</ITEMNAME>
+      <CATEGORY>1063</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
       <ITEMID>mag2026cty94de</ITEMID>
       <ITEMNAME>City Magazine 2026 Issue 94 &amp;#40;German&amp;#41;</ITEMNAME>
       <CATEGORY>1021</CATEGORY>
