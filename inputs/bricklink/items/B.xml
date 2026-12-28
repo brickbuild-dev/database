@@ -72011,6 +72011,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>mag2017sw05sfr</ITEMID>
+      <ITEMNAME>Star Wars Magazine 2017 Issue 5 Super &amp;#40;French&amp;#41;</ITEMNAME>
+      <CATEGORY>1025</CATEGORY>
+      <ITEMYEAR>2017</ITEMYEAR>
+      <ITEMWEIGHT>104</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
       <ITEMID>b26sh02</ITEMID>
       <ITEMNAME>Batman - Adventures in Gotham City &amp;#40;Hardcover&amp;#41; &amp;#40;English - UK Version&amp;#41;</ITEMNAME>
       <CATEGORY>332</CATEGORY>
@@ -73091,6 +73100,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>b26njo10</ITEMID>
+      <ITEMNAME>NINJAGO - Character Encyclopedia - New Edition &amp;#40;Hardcover&amp;#41; - 2026 Edition &amp;#40;US / CA - Sensei Wu&amp;#41;</ITEMNAME>
+      <CATEGORY>332</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
       <ITEMID>6675899</ITEMID>
       <ITEMNAME>Information Card for Set 4002026</ITEMNAME>
       <CATEGORY>576</CATEGORY>
@@ -73240,6 +73258,15 @@
       <CATEGORY>766</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>351</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>b26njo11</ITEMID>
+      <ITEMNAME>NINJAGO - Training Time</ITEMNAME>
+      <CATEGORY>766</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>57.87</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>

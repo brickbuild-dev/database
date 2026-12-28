@@ -170103,7 +170103,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty2014</ITEMID>
-      <ITEMNAME>Surfer - Female, White Tank Top Cropped, Dark Turquoise Shorts, Black Hair Short Tousled</ITEMNAME>
+      <ITEMNAME>Surfer - Female, White Paradisa Tank Top Cropped, Dark Turquoise Shorts, Black Hair Short Tousled</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.83</ITEMWEIGHT>
@@ -170670,7 +170670,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty2033</ITEMID>
-      <ITEMNAME>Lava Land Patron - Child, Male, White Shirt with Mountains Logo, Dark Bluish Gray Short Legs, Lanyard, Medium Azure Cap</ITEMNAME>
+      <ITEMNAME>Lava Land Patron - Child, Male, White Shirt with Mountains Logo, Dark Bluish Gray Short Legs, Sunflower Lanyard, Medium Azure Cap</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.18</ITEMWEIGHT>
@@ -174515,7 +174515,7 @@
       <ITEMID>hol446</ITEMID>
       <ITEMNAME>Santa - Fur Lined Jacket with 2 Dark Red Creases on Back, Red Legs with Black Boots, Black Glasses, Santa Hat with Molded Red Top</ITEMNAME>
       <CATEGORY>390</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>4</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174524,7 +174524,7 @@
       <ITEMID>hol447</ITEMID>
       <ITEMNAME>Elf - Male, Bright Green Hat, Green Top with Red Collar, Green Short Legs</ITEMNAME>
       <CATEGORY>390</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.28</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174571,6 +174571,123 @@
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.82</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn566</ITEMID>
+      <ITEMNAME>Venetian Tourist - Male, Dark Brown Jacket over Red Hawaiian Shirt, Sand Blue Legs, Reddish Brown Hair Pompadour, Glasses</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.65</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn567</ITEMID>
+      <ITEMNAME>Venetian Glassblowing Workshop Owner - Light Bluish Gray Suit with Dark Bluish Gray Vest, Black Hair</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.43</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn568</ITEMID>
+      <ITEMNAME>Venetian Glassblower - Female, Reddish Brown Overalls with Dark Tan Shirt, Dark Orange Hair, Dark Blue Hat</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.75</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn569</ITEMID>
+      <ITEMNAME>Venetian Tourist - Blue and Dark Azure Plaid Shirt, Dark Orange Legs, Black Hair, Glasses</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.67</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn570</ITEMID>
+      <ITEMNAME>Venetian Pianist - Female, Tan Knit Argyle Sweater Vest, Dark Brown Legs, Medium Nougat Long Wavy Hair</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>4.07</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn565</ITEMID>
+      <ITEMNAME>Venetian Waiter - White Jacket over Dark Red Shirt, Bright Light Blue Legs, Tan Wavy Hair</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>4.11</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn571</ITEMID>
+      <ITEMNAME>Venetian Violinist - Male, Dark Red Suit, Tan Long Hair</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>4.26</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn572</ITEMID>
+      <ITEMNAME>Venetian Florist - Female, Light Aqua Apron, Sand Green Legs, Dark Orange Ponytail</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.64</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn573</ITEMID>
+      <ITEMNAME>Venetian Tourist - Male, Dark Green Open Jacket, Medium Nougat Legs, Light Bluish Gray Cap, Dark Tan Scarf</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.75</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn574</ITEMID>
+      <ITEMNAME>Venetian Maintenance Worker - Male, Medium Nougat Overalls over Sand Green Shirt, Dark Green Cap</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.55</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn575</ITEMID>
+      <ITEMNAME>Venetian Tourist - Female, Tan Jacket over Black Sweater, Dark Green Legs, Dark Orange Hair with Braid</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.86</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn576</ITEMID>
+      <ITEMNAME>Venetian Tourist - Male, Dark Orange Jacket over Dark Red Shirt, Black Legs, Dark Brown Cap, Dark Bluish Gray Moustache</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.63</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>twn577</ITEMID>
+      <ITEMNAME>Venetian Tourist - Female, Yellowish Green Blouse, Sand Blue Legs, Dark Brown Long Wavy Hair</ITEMNAME>
+      <CATEGORY>67</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>4.28</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>

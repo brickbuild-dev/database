@@ -23726,7 +23726,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
-      <ITEMID>pcNepol</ITEMID>
+      <ITEMID>pcGalNepol</ITEMID>
       <ITEMNAME>Postcard - Galidor - Defenders of the Outer Dimension - Nepol</ITEMNAME>
       <CATEGORY>472</CATEGORY>
       <ITEMYEAR>2002</ITEMYEAR>
@@ -88572,7 +88572,7 @@
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>shelfstrip005</ITEMID>
-      <ITEMNAME>Display Shelf Strip, LEGO Wide - &amp;#40;4587182 / 4587183 / 4587186 / 4587188&amp;#41;</ITEMNAME>
+      <ITEMNAME>Display Shelf Strip, LEGO Logos Wide - &amp;#40;4587182 / 4587183 / 4587186 / 4587188&amp;#41;</ITEMNAME>
       <CATEGORY>539</CATEGORY>
       <ITEMYEAR>2009</ITEMYEAR>
       <ITEMWEIGHT>10</ITEMWEIGHT>
@@ -88581,7 +88581,7 @@
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>shelfstrip006</ITEMID>
-      <ITEMNAME>Display Shelf Strip, LEGO Narrow - &amp;#40;4587182 / 4587183 / 4587186 / 4587188&amp;#41;</ITEMNAME>
+      <ITEMNAME>Display Shelf Strip, LEGO Logos Narrow - 135cm wide &amp;#40;4587182 / 4587183 / 4587186 / 4587188&amp;#41;</ITEMNAME>
       <CATEGORY>539</CATEGORY>
       <ITEMYEAR>2009</ITEMYEAR>
       <ITEMWEIGHT>8</ITEMWEIGHT>
@@ -195068,6 +195068,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>photoalbum</ITEMID>
+      <ITEMNAME>Photo Album 12 x 12</ITEMNAME>
+      <CATEGORY>521</CATEGORY>
+      <ITEMYEAR>2010</ITEMYEAR>
+      <ITEMWEIGHT>895</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>5007203</ITEMID>
       <ITEMNAME>City Memory Card Game, VIP &amp;#40;City Pair Game&amp;#41;</ITEMNAME>
       <CATEGORY>252</CATEGORY>
@@ -195136,6 +195145,15 @@
       <CATEGORY>645</CATEGORY>
       <ITEMYEAR>1937</ITEMYEAR>
       <ITEMWEIGHT>160</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>scalafriendship</ITEMID>
+      <ITEMNAME>Bracelet - Scala Friendship Bracelet</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>1997</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -200711,6 +200729,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip008</ITEMID>
+      <ITEMNAME>Display Shelf Strip, LEGO Logos Narrow - 61cm wide</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>854320</ITEMID>
       <ITEMNAME>Batgirl &amp;#40;Light Bluish Gray Suit&amp;#41; Key Chain</ITEMNAME>
       <CATEGORY>334</CATEGORY>
@@ -200932,6 +200959,15 @@
       <CATEGORY>539</CATEGORY>
       <ITEMYEAR>2001</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>4515212</ITEMID>
+      <ITEMNAME>Stationery Set, Clikits</ITEMNAME>
+      <CATEGORY>1113</CATEGORY>
+      <ITEMYEAR>2007</ITEMYEAR>
+      <ITEMWEIGHT>41</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -205688,6 +205724,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>KC075b</ITEMID>
+      <ITEMNAME>LEGOLAND Town Figure Female Key Chain - Chain Attached to Right Wrist</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>6</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>njo10deLE16</ITEMID>
       <ITEMNAME>NINJAGO Trading Card Game &amp;#40;German&amp;#41; Series 10 - # LE16 Mächtiger Lloyd Limited Edition</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -206138,6 +206183,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5009320</ITEMID>
+      <ITEMNAME>Minifigure Head Storage Container Mini - Snowman &amp;#40;4033&amp;#41;</ITEMNAME>
+      <CATEGORY>399</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>106</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>5010098</ITEMID>
       <ITEMNAME>Thermo Bottle Stud Top - Wildflowers</ITEMNAME>
       <CATEGORY>175</CATEGORY>
@@ -206153,6 +206207,42 @@
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>53301</ITEMID>
+      <ITEMNAME>Enamel Snap Button - Captain Brickbeard Pirate Minifigure</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>26</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>53309</ITEMID>
+      <ITEMNAME>Enamel Snap Button - Heroic Knight Minifigure</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>24</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>53318</ITEMID>
+      <ITEMNAME>Enamel Snap Button - Minifigure Skeleton Head</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>22</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>53317</ITEMID>
+      <ITEMNAME>Enamel Snap Button - Minifigure Pumpkin Head</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>22</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
@@ -213680,6 +213770,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>53295</ITEMID>
+      <ITEMNAME>Lanyard with Enamel Buttons Starter Set - Boy</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT>105</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>njo11de086</ITEMID>
       <ITEMNAME>NINJAGO Trading Card Game &amp;#40;German&amp;#41; Series 11 - # 86 Boshafter Jay</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -216398,6 +216497,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>853753</ITEMID>
+      <ITEMNAME>Weapon, The LEGO NINJAGO Movie Claw with Throwing Stars</ITEMNAME>
+      <CATEGORY>586</CATEGORY>
+      <ITEMYEAR>2018</ITEMYEAR>
+      <ITEMWEIGHT>78</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>adventurersmug</ITEMID>
       <ITEMNAME>Cup / Mug Adventurers Desert</ITEMNAME>
       <CATEGORY>175</CATEGORY>
@@ -216438,6 +216546,78 @@
       <ITEMNAME>Education ROBOLAB 1.0 CD-ROM</ITEMNAME>
       <CATEGORY>180</CATEGORY>
       <ITEMYEAR>1998</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip012</ITEMID>
+      <ITEMNAME>Display Shelf Strip, NINJAGO</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip009</ITEMID>
+      <ITEMNAME>Display Shelf Strip, DUPLO Logo</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip016</ITEMID>
+      <ITEMNAME>Display Shelf Strip, Bricks and LEGO Logo</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>2018</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip011</ITEMID>
+      <ITEMNAME>Display Shelf Strip, Friends - Lavender</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>2016</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip010</ITEMID>
+      <ITEMNAME>Display Shelf Strip, Friends - Medium Lavender</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>2014</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip014</ITEMID>
+      <ITEMNAME>Display Shelf Strip, LEGO Logo - 38cm wide</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip015</ITEMID>
+      <ITEMNAME>Display Shelf Strip, LEGO Logo - 61cm wide</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>shelfstrip013</ITEMID>
+      <ITEMNAME>Display Shelf Strip, Star Wars</ITEMNAME>
+      <CATEGORY>539</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -217925,6 +218105,15 @@
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>35</ITEMWEIGHT>
       <IMAGECOLOR>4</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5009138</ITEMID>
+      <ITEMNAME>Pyjamas, Santa and Christmas Wreaths – Navy</ITEMNAME>
+      <CATEGORY>543</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>385</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
@@ -223373,6 +223562,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>6591200</ITEMID>
+      <ITEMNAME>LED Key Light Viking Woman Key Chain &amp;#40;LEDLITE&amp;#41;</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>40</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>5010700</ITEMID>
       <ITEMNAME>Magnet Flat, 'I Heart THE LEGO STORE'</ITEMNAME>
       <CATEGORY>14</CATEGORY>
@@ -224210,6 +224408,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>51752</ITEMID>
+      <ITEMNAME>Bag / Luggage Tag, Silicone, The LEGO Batman Movie - Batgirl</ITEMNAME>
+      <CATEGORY>1112</CATEGORY>
+      <ITEMYEAR>2017</ITEMYEAR>
+      <ITEMWEIGHT>68.52</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>min03deLE07</ITEMID>
       <ITEMNAME>Minecraft Trading Card Collection &amp;#40;German&amp;#41; Series 3 - # LE7 Chicken Jockey Limited Edition</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -224584,6 +224791,33 @@
       <CATEGORY>526</CATEGORY>
       <ITEMYEAR>2000</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>3000099769</ITEMID>
+      <ITEMNAME>Video DVD - Justice League 11-Film Collection</ITEMNAME>
+      <CATEGORY>513</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>260</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>4127999</ITEMID>
+      <ITEMNAME>Robotics Invention System 1.5 Membership Card</ITEMNAME>
+      <CATEGORY>997</CATEGORY>
+      <ITEMYEAR>1999</ITEMYEAR>
+      <ITEMWEIGHT>12</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pc01sv</ITEMID>
+      <ITEMNAME>Postcard - Survey 2001</ITEMNAME>
+      <CATEGORY>472</CATEGORY>
+      <ITEMYEAR>2001</ITEMYEAR>
+      <ITEMWEIGHT>8</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -226829,6 +227063,33 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pcGalGorm</ITEMID>
+      <ITEMNAME>Postcard - Galidor - Defenders of the Outer Dimension - Gorm</ITEMNAME>
+      <CATEGORY>472</CATEGORY>
+      <ITEMYEAR>2002</ITEMYEAR>
+      <ITEMWEIGHT>11</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pcGalJens</ITEMID>
+      <ITEMNAME>Postcard - Galidor - Defenders of the Outer Dimension - Jens</ITEMNAME>
+      <CATEGORY>472</CATEGORY>
+      <ITEMYEAR>2002</ITEMYEAR>
+      <ITEMWEIGHT>11</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pcGalEuripides</ITEMID>
+      <ITEMNAME>Postcard - Galidor - Defenders of the Outer Dimension - Euripides</ITEMNAME>
+      <CATEGORY>472</CATEGORY>
+      <ITEMYEAR>2002</ITEMYEAR>
+      <ITEMWEIGHT>11</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>301</ITEMID>
       <ITEMNAME>Wooden Stable with Animals {Staldbygning med Dyr}</ITEMNAME>
       <CATEGORY>645</CATEGORY>
@@ -226946,6 +227207,69 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>min03deLE08</ITEMID>
+      <ITEMNAME>Minecraft Trading Card Collection &amp;#40;German&amp;#41; Series 3 - # LE8 Charged Creeper Limited Edition</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>2.2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pin273</ITEMID>
+      <ITEMNAME>Pin, LEGOLAND Flying Saucer Costume Fan 2 Piece Badge</ITEMNAME>
+      <CATEGORY>445</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>24</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pin274</ITEMID>
+      <ITEMNAME>Pin, I Stayed Overnight at LEGOLAND 2 Piece Badge</ITEMNAME>
+      <CATEGORY>445</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pin275</ITEMID>
+      <ITEMNAME>Pin, LEGOLAND DJ 2 Piece Badge</ITEMNAME>
+      <CATEGORY>445</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>4</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pin276</ITEMID>
+      <ITEMNAME>Pin, LEGOLAND Windsor Resort It's My Birthday Badge</ITEMNAME>
+      <CATEGORY>445</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>pin277</ITEMID>
+      <ITEMNAME>Pin, LEGOLAND Woodland Village Happy Birthday Badge</ITEMNAME>
+      <CATEGORY>445</CATEGORY>
+      <ITEMYEAR>2024</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>MAGEN001</ITEMID>
+      <ITEMNAME>Magnet Flat, LEGOLAND Windsor Resort</ITEMNAME>
+      <CATEGORY>14</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>Gstk287</ITEMID>
       <ITEMNAME>Sticker Sheet, I Made My Play Pact at LEGO Festival</ITEMNAME>
       <CATEGORY>160</CATEGORY>
@@ -227027,6 +227351,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>KC077</ITEMID>
+      <ITEMNAME>Trucker Key Chain</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>7.3</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>9781797240282</ITEMID>
       <ITEMNAME>Calendar, 2027 Wall Calendar</ITEMNAME>
       <CATEGORY>1113</CATEGORY>
@@ -227050,6 +227383,15 @@
       <CATEGORY>1113</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>548</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>foundationld</ITEMID>
+      <ITEMNAME>Lanyard with 'The LEGO Foundation' Pattern</ITEMNAME>
+      <CATEGORY>1111</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>18.2</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -227378,6 +227720,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5009631</ITEMID>
+      <ITEMNAME>LED Key Light Race Car Driver Key Chain &amp;#40;LEDLITE&amp;#41;</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>5420019724424</ITEMID>
       <ITEMNAME>Tote Bag Large, PVC with Emmet Pattern</ITEMNAME>
       <CATEGORY>1112</CATEGORY>
@@ -227657,6 +228008,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>min03deLE09</ITEMID>
+      <ITEMNAME>Minecraft Trading Card Collection &amp;#40;German&amp;#41; Series 3 - # LE9 Skeleton Limited Edition</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>2.2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>njo11deLE16</ITEMID>
       <ITEMNAME>NINJAGO Trading Card Game &amp;#40;German&amp;#41; Series 11 - # LE16 Gewaltiger Nokt Limited Edition</ITEMNAME>
       <CATEGORY>380</CATEGORY>
@@ -227752,6 +228112,15 @@
       <CATEGORY>1113</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>835</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>snapspace02</ITEMID>
+      <ITEMNAME>Pin, Futuron Yellow Minifigure, Snap-on</ITEMNAME>
+      <CATEGORY>445</CATEGORY>
+      <ITEMYEAR>1989</ITEMYEAR>
+      <ITEMWEIGHT>3.98</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -227860,6 +228229,33 @@
       <CATEGORY>1104</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>8.54</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>51415-51419</ITEMID>
+      <ITEMNAME>Botanicals Puzzle</ITEMNAME>
+      <CATEGORY>443</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>204</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>51415-51418</ITEMID>
+      <ITEMNAME>Collectible Minifigures Puzzle</ITEMNAME>
+      <CATEGORY>443</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>204</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5061116245278</ITEMID>
+      <ITEMNAME>2 x 2 Plate Key Chain</ITEMNAME>
+      <CATEGORY>334</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>14</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -228089,6 +228485,123 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl214</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 214 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl222</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 222 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl218</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 218 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl204</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 204 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl215</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 215 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl216</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 216 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl210</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 210 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl207</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 207 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl221</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 221 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw2pl199</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 2 - # 199 Puzzle Piece</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2022</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>jw3pl064</ITEMID>
+      <ITEMNAME>Jurassic World Trading Card Game &amp;#40;Polish&amp;#41; Series 3 - # 64 Chodzący nocą Barionyks</ITEMNAME>
+      <CATEGORY>380</CATEGORY>
+      <ITEMYEAR>2023</ITEMYEAR>
+      <ITEMWEIGHT>2</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>ACP-6614DE</ITEMID>
+      <ITEMNAME>ReCreate Karten - Fahrzeuge &amp;#40;German Edition&amp;#41;</ITEMNAME>
+      <CATEGORY>997</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>ACP-6614DEcards</ITEMID>
+      <ITEMNAME>ReCreate Karten - Fahrzeuge &amp;#40;German&amp;#41; &amp;#40;Pack of 30 Cards + 1 Bonus Card and Instructions&amp;#41;</ITEMNAME>
+      <CATEGORY>997</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
       <ITEMID>GA21rulessk</ITEMID>
       <ITEMNAME>Monkey Palace Game Rulebook &amp;#40;Slovak&amp;#41;</ITEMNAME>
       <CATEGORY>252</CATEGORY>
@@ -228112,6 +228625,15 @@
       <CATEGORY>1008</CATEGORY>
       <ITEMYEAR>2019</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>G</ITEMTYPE>
+      <ITEMID>5009164</ITEMID>
+      <ITEMNAME>Paper Cardboard Backdrop Nature Play Scene</ITEMNAME>
+      <CATEGORY>1008</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>408</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>
