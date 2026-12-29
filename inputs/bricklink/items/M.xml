@@ -50727,7 +50727,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>mof007</ITEMID>
-      <ITEMNAME>Lord Vampyre with Cape</ITEMNAME>
+      <ITEMNAME>Lord Vampyre with Cape &amp;#40;Undetermined Type&amp;#41;</ITEMNAME>
       <CATEGORY>781</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT>3.83</ITEMWEIGHT>
@@ -51555,7 +51555,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>mof017</ITEMID>
-      <ITEMNAME>Monster &amp;#40;Frankenstein&amp;#41;</ITEMNAME>
+      <ITEMNAME>Monster {Frankenstein}</ITEMNAME>
       <CATEGORY>781</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT>3.5</ITEMWEIGHT>
@@ -51707,8 +51707,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
-      <ITEMID>gen043</ITEMID>
-      <ITEMNAME>Ghost with Pointed Top Shroud</ITEMNAME>
+      <ITEMID>mof022</ITEMID>
+      <ITEMNAME>Ghost - Pointed Top Shroud, White Legs</ITEMNAME>
       <CATEGORY>781</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT>6.1</ITEMWEIGHT>
@@ -52040,8 +52040,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
-      <ITEMID>gen044</ITEMID>
-      <ITEMNAME>Ghost with Pointed Top Shroud and Ball and Chain</ITEMNAME>
+      <ITEMID>mof023</ITEMID>
+      <ITEMNAME>Ghost - Pointed Top Shroud, Black Ball and Chain</ITEMNAME>
       <CATEGORY>781</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT>6.6</ITEMWEIGHT>
@@ -52508,8 +52508,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
-      <ITEMID>mof018</ITEMID>
-      <ITEMNAME>Zombie, Reddish Brown Suit</ITEMNAME>
+      <ITEMID>hol449</ITEMID>
+      <ITEMNAME>Zombie - Reddish Brown Suit</ITEMNAME>
       <CATEGORY>390</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT>3</ITEMWEIGHT>
@@ -52644,7 +52644,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>mof020</ITEMID>
-      <ITEMNAME>Monster Butler &amp;#40;Frankenstein&amp;#41;</ITEMNAME>
+      <ITEMNAME>Monster Butler {Frankenstein}</ITEMNAME>
       <CATEGORY>781</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT>4</ITEMWEIGHT>
@@ -52652,8 +52652,8 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
-      <ITEMID>gen046</ITEMID>
-      <ITEMNAME>Ghost with Pointed Top Shroud with 1 x 2 Plate and 1 x 2 Brick as Legs</ITEMNAME>
+      <ITEMID>mof024</ITEMID>
+      <ITEMNAME>Ghost - Pointed Top Shroud, White 1 x 2 Plate and 1 x 2 Brick as Legs</ITEMNAME>
       <CATEGORY>781</CATEGORY>
       <ITEMYEAR>2012</ITEMYEAR>
       <ITEMWEIGHT>6</ITEMWEIGHT>
@@ -86772,7 +86772,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>hol095</ITEMID>
-      <ITEMNAME>Vampire</ITEMNAME>
+      <ITEMNAME>Vampire - Dark Red Vest, Yellow Head</ITEMNAME>
       <CATEGORY>390</CATEGORY>
       <ITEMYEAR>2017</ITEMYEAR>
       <ITEMWEIGHT>5.51</ITEMWEIGHT>
@@ -104943,7 +104943,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>hol172</ITEMID>
-      <ITEMNAME>Vampire - Dark Purple Vest</ITEMNAME>
+      <ITEMNAME>Vampire - Dark Purple Vest, Light Bluish Gray Head</ITEMNAME>
       <CATEGORY>390</CATEGORY>
       <ITEMYEAR>2018</ITEMYEAR>
       <ITEMWEIGHT>3.46</ITEMWEIGHT>
@@ -142437,7 +142437,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>tls123</ITEMID>
-      <ITEMNAME>LEGO Brand Store Grand Opening San Antonio, 1000th LEGO Store - Dark Tan Short Hair</ITEMNAME>
+      <ITEMNAME>LEGO Brand Store Grand Opening San Antonio, 1000th LEGO Store - Male, Dark Tan Short Hair</ITEMNAME>
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>?</ITEMYEAR>
       <ITEMWEIGHT>3.6</ITEMWEIGHT>
@@ -159554,6 +159554,33 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>tls135</ITEMID>
+      <ITEMNAME>LEGO Brand Store Grand Opening San Antonio, 1000th LEGO Store - Female, Black Long Hair</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>tls133</ITEMID>
+      <ITEMNAME>LEGO Brand Store, 30 years in Mall of America - Female, Black Coiled Hair</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>tls134</ITEMID>
+      <ITEMNAME>LEGO Brand Store, 30 years in Mall of America - Male, Tan Hair</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>soc172</ITEMID>
       <ITEMNAME>George Best</ITEMNAME>
       <CATEGORY>473</CATEGORY>
@@ -159577,6 +159604,42 @@
       <CATEGORY>473</CATEGORY>
       <ITEMYEAR>?</ITEMYEAR>
       <ITEMWEIGHT>3.5</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>tls129</ITEMID>
+      <ITEMNAME>LEGO Brand Store Grand Opening Shenzhen, China - Female, Black Short Hair</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>tls130</ITEMID>
+      <ITEMNAME>LEGO Brand Store Grand Opening Shenzhen, China - Male, Reddish Brown Hair</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>tls131</ITEMID>
+      <ITEMNAME>LEGO Brand Store, 1 year in Sydney - Male, Dark Brown Hair</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>tls132</ITEMID>
+      <ITEMNAME>LEGO Brand Store, 1 year in Sydney - Female, Dark Orange Hair</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -160950,7 +161013,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>twn528</ITEMID>
-      <ITEMNAME>Frankenstein&amp;#39;s Monster &amp;#40;Frankenstein&amp;#41; - Reddish Brown Jacket</ITEMNAME>
+      <ITEMNAME>Frankenstein's Monster - Reddish Brown Jacket {Frankenstein}</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT>3.54</ITEMWEIGHT>
@@ -173253,7 +173316,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>hol435</ITEMID>
-      <ITEMNAME>Frankenstein's Monster &amp;#40;Frankenstein&amp;#41; - Dark Blue Jacket &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <ITEMNAME>Frankenstein's Monster - Dark Blue Jacket &amp;#40;BAM&amp;#41; {Frankenstein}</ITEMNAME>
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.5</ITEMWEIGHT>
@@ -173905,6 +173968,15 @@
       <CATEGORY>768</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>9.66</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>hol448</ITEMID>
+      <ITEMNAME>Vampire - Dark Red Vest, White Head, Black Cape</ITEMNAME>
+      <CATEGORY>390</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.75</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -174578,7 +174650,7 @@
       <ITEMID>twn566</ITEMID>
       <ITEMNAME>Venetian Tourist - Male, Dark Brown Jacket over Red Hawaiian Shirt, Sand Blue Legs, Reddish Brown Hair Pompadour, Glasses</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.65</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174587,7 +174659,7 @@
       <ITEMID>twn567</ITEMID>
       <ITEMNAME>Venetian Glassblowing Workshop Owner - Light Bluish Gray Suit with Dark Bluish Gray Vest, Black Hair</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.43</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174596,7 +174668,7 @@
       <ITEMID>twn568</ITEMID>
       <ITEMNAME>Venetian Glassblower - Female, Reddish Brown Overalls with Dark Tan Shirt, Dark Orange Hair, Dark Blue Hat</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.75</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174605,7 +174677,7 @@
       <ITEMID>twn569</ITEMID>
       <ITEMNAME>Venetian Tourist - Blue and Dark Azure Plaid Shirt, Dark Orange Legs, Black Hair, Glasses</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.67</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174614,7 +174686,7 @@
       <ITEMID>twn570</ITEMID>
       <ITEMNAME>Venetian Pianist - Female, Tan Knit Argyle Sweater Vest, Dark Brown Legs, Medium Nougat Long Wavy Hair</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>4.07</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174623,7 +174695,7 @@
       <ITEMID>twn565</ITEMID>
       <ITEMNAME>Venetian Waiter - White Jacket over Dark Red Shirt, Bright Light Blue Legs, Tan Wavy Hair</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>4.11</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174632,7 +174704,7 @@
       <ITEMID>twn571</ITEMID>
       <ITEMNAME>Venetian Violinist - Male, Dark Red Suit, Tan Long Hair</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>4.26</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174641,7 +174713,7 @@
       <ITEMID>twn572</ITEMID>
       <ITEMNAME>Venetian Florist - Female, Light Aqua Apron, Sand Green Legs, Dark Orange Ponytail</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.64</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174650,7 +174722,7 @@
       <ITEMID>twn573</ITEMID>
       <ITEMNAME>Venetian Tourist - Male, Dark Green Open Jacket, Medium Nougat Legs, Light Bluish Gray Cap, Dark Tan Scarf</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.75</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174659,7 +174731,7 @@
       <ITEMID>twn574</ITEMID>
       <ITEMNAME>Venetian Maintenance Worker - Male, Medium Nougat Overalls over Sand Green Shirt, Dark Green Cap</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.55</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174668,7 +174740,7 @@
       <ITEMID>twn575</ITEMID>
       <ITEMNAME>Venetian Tourist - Female, Tan Jacket over Black Sweater, Dark Green Legs, Dark Orange Hair with Braid</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.86</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174677,7 +174749,7 @@
       <ITEMID>twn576</ITEMID>
       <ITEMNAME>Venetian Tourist - Male, Dark Orange Jacket over Dark Red Shirt, Black Legs, Dark Brown Cap, Dark Bluish Gray Moustache</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.63</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
@@ -174686,8 +174758,17 @@
       <ITEMID>twn577</ITEMID>
       <ITEMNAME>Venetian Tourist - Female, Yellowish Green Blouse, Sand Blue Legs, Dark Brown Long Wavy Hair</ITEMNAME>
       <CATEGORY>67</CATEGORY>
-      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>4.28</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>mof021</ITEMID>
+      <ITEMNAME>Lord Vampyre with Cape</ITEMNAME>
+      <CATEGORY>781</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3.83</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>

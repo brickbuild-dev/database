@@ -3805,7 +3805,7 @@
       <ALTITEMIDS>3062b,18860,30068,35390</ALTITEMIDS>
       <CATEGORY>8</CATEGORY>
       <ITEMWEIGHT>0.28</ITEMWEIGHT>
-      <IMAGECOLOR>5</IMAGECOLOR>
+      <IMAGECOLOR>48</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -8899,7 +8899,7 @@
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>145</CATEGORY>
       <ITEMWEIGHT>6</ITEMWEIGHT>
-      <IMAGECOLOR>11</IMAGECOLOR>
+      <IMAGECOLOR>59</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -32708,7 +32708,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb01</ITEMID>
+      <ITEMID>3941pb001</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red and Green 'Octan' Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -38212,7 +38212,7 @@
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>12</CATEGORY>
       <ITEMWEIGHT>2.85</ITEMWEIGHT>
-      <IMAGECOLOR>11</IMAGECOLOR>
+      <IMAGECOLOR>88</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -42115,7 +42115,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0048</ITEMID>
       <ITEMNAME>Minifigure, Head Mask Small with Green Eyes, Stubble, Thin Wide Moustache over Mouth Line Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0048</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -73839,8 +73839,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0209</ITEMID>
-      <ITEMNAME>Minifigure, Head Moustache Thin Gray, Black Eyebrows, Scratches/Scars across Face Pattern &amp;#40;HP Professor Lupin&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Minifigure, Head Moustache Thin Gray, Black Eyebrows, Scratches / Scars across Face Pattern &amp;#40;HP Professor Lupin&amp;#41;</ITEMNAME>
+      <ALTITEMIDS>3626bpb0209</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -96059,7 +96059,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb02</ITEMID>
+      <ITEMID>3941pb002</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Octan Pattern &amp;#40;Sticker&amp;#41; - Set 6551</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -138332,7 +138332,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb03</ITEMID>
+      <ITEMID>3941pb003</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black and Green Line and Round Speaker Pattern &amp;#40;Sticker&amp;#41; - Set 4981</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -146920,7 +146920,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0300</ITEMID>
       <ITEMNAME>Minifigure, Head Male Angry Eyebrows and Red Eye, White Pupils Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0300</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -163073,7 +163073,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb04</ITEMID>
+      <ITEMID>3941pb004</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red &amp;#39;N2O&amp;#39; on Dark Bluish Gray &amp;#39;X&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 5980</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -181740,7 +181740,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0408</ITEMID>
-      <ITEMNAME>Minifigure, Head Reddish Brown Thin Eyebrows, White Glints,Medium Nougat Chin Dimple, Slight Grin Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Reddish Brown Thin Eyebrows, White Glints, Medium Nougat Chin Dimple, Slight Grin Pattern</ITEMNAME>
       <ALTITEMIDS>3626bpb0408,3626cpb0408</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
@@ -210260,7 +210260,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb05</ITEMID>
+      <ITEMID>3941pb005</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black and Yellow Danger Stripes Pattern &amp;#40;Sticker&amp;#41; - Set 8968</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -227090,7 +227090,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb06</ITEMID>
+      <ITEMID>3941pb006</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Octan with Black Border Pattern &amp;#40;Sticker&amp;#41; - Sets 4645 / 7686</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -232670,7 +232670,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb07</ITEMID>
+      <ITEMID>3941pb007</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Skull and Crossbones on Orange Background Pattern on Both Sides &amp;#40;Stickers&amp;#41; - Set 8198</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -233858,7 +233858,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb08</ITEMID>
+      <ITEMID>3941pb008</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black 'GARY' on Bright Green Background Pattern on Both Sides &amp;#40;Stickers&amp;#41; - Set 3834</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -234560,7 +234560,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb09</ITEMID>
+      <ITEMID>3941pb009</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Rectangular Outline and Rusted Gauge Pattern &amp;#40;Sticker&amp;#41; - Set 8707</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -234569,7 +234569,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb10</ITEMID>
+      <ITEMID>3941pb010</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with &amp;#39;FUEL WARNING&amp;#39; and Rusted Filler Cap Pattern &amp;#40;Sticker&amp;#41; - Set 8707</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -236396,7 +236396,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb11</ITEMID>
+      <ITEMID>3941pb011</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Filler Cap, Orange Arrow and Black &amp;#39;GAS&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 8958</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -236405,7 +236405,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb12</ITEMID>
+      <ITEMID>3941pb012</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Gauge, Bolted Panel and Black &amp;#39;WARNING&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 8958</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -248686,7 +248686,7 @@
       <ALTITEMIDS>3626cpb0757</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
-      <IMAGECOLOR>159</IMAGECOLOR>
+      <IMAGECOLOR>1</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -251851,7 +251851,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0778</ITEMID>
       <ITEMNAME>Minifigure, Head Male Scar over Left Eye, Wrinkles Pattern &amp;#40;SW Even Piell&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0778</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -251904,8 +251904,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0776</ITEMID>
-      <ITEMNAME>Minifigure, Head Black Eyebrows, Raised Right Eyebrow, Crooked Smile Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Minifigure, Head Black Eyebrows Thick, Raised Right Eyebrow, Medium Nougat Chin Dimple, Lopsided Grin Pattern</ITEMNAME>
+      <ALTITEMIDS>3626bpb0776</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -253228,7 +253228,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0791</ITEMID>
       <ITEMNAME>Minifigure, Head Male Tan Thin Eyebrows and Moustache, Grin with Teeth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0791</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -253453,7 +253453,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0792</ITEMID>
       <ITEMNAME>Minifigure, Head Alien with Robot with Red Eyes, Sliver Face Panel Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0792</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>11</IMAGECOLOR>
@@ -253488,8 +253488,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0793</ITEMID>
-      <ITEMNAME>Minifigure, Head Male Black Eyebrows, Open Mouth Smile Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Minifigure, Head Male Black Eyebrows, Open Mouth Smile with Top Teeth Pattern</ITEMNAME>
+      <ALTITEMIDS>3626bpb0793</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -253552,7 +253552,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0795</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Beard, Brown Eyebrows, Moustache, White Pupils / Breathing Apparatus Pattern &amp;#40;SW Qui-Gon&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0795</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -253768,7 +253768,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0796</ITEMID>
       <ITEMNAME>Minifigure, Head Male Black Eyebrows, Cheek Lines and Black Underlined Eyes Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0796</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -253804,7 +253804,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0800</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Moustache, Goatee, Right Raised Eyebrow, Smirk / Open Mouth Scared Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0800</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -254676,8 +254676,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0802</ITEMID>
-      <ITEMNAME>Minifigure, Head Female Reddish Brown Eyebrows, Large Eyes, and Beauty Mark, Red Lips Pattern &amp;#40;SW Amidala&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Minifigure, Head Female Reddish Brown Eyebrows, Large Eyes and Beauty Mark, Red Lips Pattern &amp;#40;SW Amidala&amp;#41;</ITEMNAME>
+      <ALTITEMIDS>3626cpb0802</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -255190,7 +255190,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0805</ITEMID>
       <ITEMNAME>Minifigure, Head Alien with SW Saesee Tiin, Small Eyes with Pupils, Orange Dots on Sides, Angry Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0805</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -255604,7 +255604,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0808</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Wrinkles, Sunken Yellow Eyes / Black Eyes with White Pupils Pattern &amp;#40;SW Palpatine&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0808</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -256747,7 +256747,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0813</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Female LotR Tauriel, Freckles, Calm / Angry, Bared Teeth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0813</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -257962,7 +257962,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0819</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided LotR Bushy Brown Eyebrows, Wrinkles, Scowling / Battle Rage Pattern &amp;#40;Gloin&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0819</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -271380,7 +271380,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0919</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Alien with Yellow Eyes, Fangs, Green Lips, Cheek Lines  / Open Mouth with Red Eyes Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Alien with Yellow Eyes, Fangs, Green Lips, Cheek Lines / Open Mouth with Red Eyes Pattern</ITEMNAME>
       <ALTITEMIDS>3626bpb0919</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -291945,8 +291945,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1061</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Female Black Eyebrows, Eyelashes, Red Lips, Lopsided Grin  / Scared Open Mouth with Teeth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Minifigure, Head Dual Sided Female Black Eyebrows, Eyelashes, Red Lips, Lopsided Grin / Scared Open Mouth with Teeth Pattern</ITEMNAME>
+      <ALTITEMIDS>3626cpb1061</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -318684,7 +318684,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1261</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Gray and White Eyebrows, Cheek Lines, Raised Eyebrow /  Bared Teeth Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Gray and White Eyebrows, Cheek Lines, Raised Eyebrow / Bared Teeth Pattern</ITEMNAME>
       <ALTITEMIDS>3626cpb1261</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
@@ -318693,7 +318693,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1263</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Black Thick Eyebrows, Cheek Lines, Closed Mouth  / Open Mouth with Teeth Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Black Thick Eyebrows, Cheek Lines, Closed Mouth / Open Mouth with Teeth Pattern</ITEMNAME>
       <ALTITEMIDS>3626cpb1263</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
@@ -320079,7 +320079,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1267</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, White Pupils, Open Mouth Smile  / Clenched Teeth Pattern &amp;#40;Cyborg&amp;#41;</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, White Pupils, Open Mouth Smile / Clenched Teeth Pattern &amp;#40;Cyborg&amp;#41;</ITEMNAME>
       <ALTITEMIDS>3626cpb1267</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
@@ -320097,7 +320097,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1262</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Brown Eyebrows, Stubble Beard, Gold Chin Strap, Serious  / Bared Teeth Pattern &amp;#40;Hawkman&amp;#41;</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Brown Eyebrows, Stubble Beard, Gold Chin Strap, Serious / Bared Teeth Pattern &amp;#40;Hawkman&amp;#41;</ITEMNAME>
       <ALTITEMIDS>3626cpb1262</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
@@ -345494,7 +345494,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb13</ITEMID>
+      <ITEMID>3941pb013</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with White 'POWERED BY allinol' on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 8206</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -346934,7 +346934,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb14</ITEMID>
+      <ITEMID>3941pb014</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Barcode and Binary Pattern &amp;#40;Sticker&amp;#41; - Set 7702</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -358049,7 +358049,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb15</ITEMID>
+      <ITEMID>3941pb015</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with White 'OIL' Pattern &amp;#40;Sticker&amp;#41; - Set 8161</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -371433,7 +371433,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>21566c01pb04</ITEMID>
-      <ITEMNAME>Minifigure, Headgear Helmet SW Rebel Pilot Raised Front and Microphone with Trans-Yellow Visor with Black/Yellow Stripes and Black Rebel Alliance Symbol Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Headgear Helmet SW Rebel Pilot Raised Front and Microphone with Trans-Yellow Visor with Black / Yellow Stripes and Black Rebel Alliance Symbol Pattern</ITEMNAME>
       <ALTITEMIDS>35746c01pb04</ALTITEMIDS>
       <CATEGORY>16</CATEGORY>
       <ITEMWEIGHT>0.75</ITEMWEIGHT>
@@ -380333,7 +380333,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb16</ITEMID>
+      <ITEMID>3941pb016</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with White 'WARNING' in Red Oval and Black 'PARTS MAY FALL OFF' Pattern &amp;#40;Sticker&amp;#41; - Set 75828</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -382799,7 +382799,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb17</ITEMID>
+      <ITEMID>3941pb017</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Dark Red Triangle Danger Sign with Oil Drop Pattern &amp;#40;Sticker&amp;#41; - Sets 7298 / 7477</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -415991,7 +415991,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb18</ITEMID>
+      <ITEMID>3941pb018</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with &amp;#39;ROXXON&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 76067</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -416090,7 +416090,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb19</ITEMID>
+      <ITEMID>3941pb019</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black 'DANGER' Pattern &amp;#40;Sticker&amp;#41; - Set 7787</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -440850,7 +440850,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb2067</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Dark Brown Eyebrows, Cheek Lines, Open Smile/Frown Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Dark Brown Eyebrows, Cheek Lines, Open Smile / Frown Pattern</ITEMNAME>
       <ALTITEMIDS>3626cpb2067</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -440913,7 +440913,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb2068</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Reddish Brown Eyebrows, Reddish Brown Beard, Open Smile/Frown Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Reddish Brown Eyebrows, Reddish Brown Beard, Open Smile / Frown Pattern</ITEMNAME>
       <ALTITEMIDS>3626cpb2068</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -446177,7 +446177,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb20</ITEMID>
+      <ITEMID>3941pb020</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with SW DD-BD Droid Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -449526,7 +449526,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb2154</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Light Blue Visor, Mouth Open/ Grim Pattern &amp;#40;ATOM&amp;#41;</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Light Blue Visor, Mouth Open / Grim Pattern &amp;#40;ATOM&amp;#41;</ITEMNAME>
       <ALTITEMIDS>3626cpb2154</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.57</ITEMWEIGHT>
@@ -456393,7 +456393,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb2213</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Female Reddish Brown Eyebrows, Peach Eye Shadow, Magenta Lips, Smile with Closed Eyes/Scared Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Female Reddish Brown Eyebrows, Peach Eye Shadow, Magenta Lips, Smile with Closed Eyes / Scared Pattern</ITEMNAME>
       <ALTITEMIDS>3626cpb2213</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -464134,7 +464134,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb2240</ITEMID>
       <ITEMNAME>Minifigure, Head Alien Vampire Black Eyebrows, Red Eyes, Dark Bluish Gray Eye Shadow, Open Mouth with Fangs and Tongue Pattern &amp;#40;BAM&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb2240</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
       <IMAGECOLOR>86</IMAGECOLOR>
@@ -480773,7 +480773,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb21</ITEMID>
+      <ITEMID>3941pb021</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Danger Sign Pattern &amp;#40;Sticker&amp;#41; - Set 70829</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -486416,7 +486416,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb22</ITEMID>
+      <ITEMID>3941pb022</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Orange and White 'N2Osys' on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 8649</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -491771,7 +491771,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb23</ITEMID>
+      <ITEMID>3941pb023</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with &amp;#39;OIL FILTER&amp;#39; and Yellow Sign Pattern &amp;#40;Sticker&amp;#41; - Set 42082</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -497541,7 +497541,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb2432</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Stubble, Angry /  Confused Pattern &amp;#40;Rex Dangervest&amp;#41;</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Stubble, Angry / Confused Pattern &amp;#40;Rex Dangervest&amp;#41;</ITEMNAME>
       <ALTITEMIDS>3626cpb2432</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -515090,7 +515090,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb24</ITEMID>
+      <ITEMID>3941pb024</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with SW Landspeeder Dark Red Peeling Paint Pattern &amp;#40;Sticker&amp;#41; - Set 75271</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -515099,7 +515099,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb27</ITEMID>
+      <ITEMID>3941pb027</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with SW Landspeeder Dark Red Peeling Paint and Gray Scratches Pattern &amp;#40;Sticker&amp;#41; - Set 75271</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -515108,7 +515108,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb26</ITEMID>
+      <ITEMID>3941pb026</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with SW Landspeeder Nougat and Dark Red Peeling Paint Pattern &amp;#40;Sticker&amp;#41; - Set 75271</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -515117,7 +515117,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb25</ITEMID>
+      <ITEMID>3941pb025</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with SW Landspeeder Pipes and Circuitry Pattern &amp;#40;Sticker&amp;#41; - Set 75271</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -519582,7 +519582,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb2554</ITEMID>
-      <ITEMNAME>Minifigure, Head Red Headband/Mask, Black Eyebrows with Scar on Right, Lopsided Grin Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Red Headband / Mask, Black Eyebrows with Scar on Right, Lopsided Grin Pattern</ITEMNAME>
       <ALTITEMIDS>3626cpb2554</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -521057,7 +521057,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb28</ITEMID>
+      <ITEMID>3941pb028</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red Question Mark and Dark Turquoise Pixels on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 71708</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -522974,7 +522974,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb29</ITEMID>
+      <ITEMID>3941pb029</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with White Question Mark and Dark Pink Pixels on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 71710</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -530327,7 +530327,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb30</ITEMID>
+      <ITEMID>3941pb030</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red Question Mark and Coral Pixels on Yellow Background Pattern &amp;#40;Sticker&amp;#41; - Set 71707</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -530363,7 +530363,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb31</ITEMID>
+      <ITEMID>3941pb031</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with White Question Mark and Dark Turquoise Pixels on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 71713</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -541100,7 +541100,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb32</ITEMID>
+      <ITEMID>3941pb032</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red &amp;#39;DANGER&amp;#39;, Light Bluish Gray Rivets and Lines on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 76142</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -550541,7 +550541,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb33</ITEMID>
+      <ITEMID>3941pb033</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Large Dark Silver Eyes, Dark Turquoise Wrinkles, Angry Open Mouth with Teeth Parted and Tongue Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -559469,7 +559469,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb34</ITEMID>
+      <ITEMID>3941pb034</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black and Yellow Danger Stripes Pattern &amp;#40;Sticker&amp;#41; - Set 70610 / 70656</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -563582,7 +563582,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb35</ITEMID>
+      <ITEMID>3941pb035</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with &amp;#39;DANGER&amp;#39; and &amp;#39;ELECTRICAL EQUIPMENT AUTHORIZED PERSONNEL ONLY&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 10274</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -563591,7 +563591,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb36</ITEMID>
+      <ITEMID>3941pb036</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with &amp;#39;DANGER&amp;#39; and &amp;#39;ELECTRICAL EQUIPMENT AUTHORIZED PERSONNEL ONLY&amp;#39; Pattern Sideways &amp;#40;Sticker&amp;#41; - Set 10274</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -563600,7 +563600,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb37</ITEMID>
+      <ITEMID>3941pb037</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black Lines on Yellow Background Pattern &amp;#40;Sticker&amp;#41; - Set 10274</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -576416,7 +576416,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb38</ITEMID>
+      <ITEMID>3941pb038</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black and White Eye with Pupil and Metal Rivets Pattern &amp;#40;Sticker&amp;#41; - Set 70840</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -582987,7 +582987,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>98138pb185</ITEMID>
-      <ITEMNAME>Tile, Round 1 x 1 with Lime Spider Pattern</ITEMNAME>
+      <ITEMNAME>Tile, Round 1 x 1 with Lime Spider Queen Logo Pattern</ITEMNAME>
       <ALTITEMIDS>35381pb185</ALTITEMIDS>
       <CATEGORY>812</CATEGORY>
       <ITEMWEIGHT>0.11</ITEMWEIGHT>
@@ -585245,7 +585245,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb39</ITEMID>
+      <ITEMID>3941pb039</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with 3 Red Stripes in White Circle Pattern &amp;#40;Sticker&amp;#41; - Set 42100</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -589745,7 +589745,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb40</ITEMID>
+      <ITEMID>3941pb040</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red &amp;#39;AFK&amp;#39; and &amp;#39;N2O&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 10265</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -601130,7 +601130,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb41</ITEMID>
+      <ITEMID>3941pb041</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black and Yellow Danger Stripes Pattern &amp;#40;Sticker&amp;#41; - Set 70629</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -646625,7 +646625,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb44</ITEMID>
+      <ITEMID>3941pb044</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with White Question Mark and Yellowish Green Pixels on Green Background Pattern &amp;#40;Sticker&amp;#41; - Set 71709</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -671501,7 +671501,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb45</ITEMID>
+      <ITEMID>3941pb045</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red and Black Eye with White Dot Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -672266,7 +672266,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb46</ITEMID>
+      <ITEMID>3941pb046</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black 'FUEL' and Dotted Line Pattern &amp;#40;Sticker&amp;#41; - Set 75891</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -678738,7 +678738,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb3208</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Alien Magenta Eyes, Bright Light Orange Nose and Bushy Eyebrows, White Bottom Fangs, Neutral  / Smirk Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Alien Magenta Eyes, Bright Light Orange Nose and Bushy Eyebrows, White Bottom Fangs, Neutral / Smirk Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -684533,7 +684533,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb47</ITEMID>
+      <ITEMID>3941pb047</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Paint Can Label with Rainbow and White Oval and Roller on Yellow Background Pattern &amp;#40;Sticker&amp;#41; - Set 41732</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -705170,7 +705170,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb48</ITEMID>
+      <ITEMID>3941pb048</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with 'PUKING PASTILLES' Pattern &amp;#40;Sticker&amp;#41; - Set 76422</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -718814,7 +718814,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb49</ITEMID>
+      <ITEMID>3941pb049</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with 'FOR USE ON REPULSOR FIRES ONLY' and Flames in Black and Dark Red Circle Pattern &amp;#40;Sticker&amp;#41; - Set 76105</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -735537,7 +735537,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb3549</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows and Glasses, Nougat Lightning Scar, Arrow Shaped Closed Eyes /  Surprised Open Eyes and Chin Dimple Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows and Glasses, Nougat Lightning Scar, Arrow Shaped Closed Eyes / Surprised Open Eyes and Chin Dimple Pattern</ITEMNAME>
       <ALTITEMIDS>28621pb0232</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -738920,7 +738920,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb50</ITEMID>
+      <ITEMID>3941pb050</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black and White &amp;#39;ROXXON&amp;#39; Logo Pattern &amp;#40;Sticker&amp;#41; - Set 76269</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -741368,7 +741368,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb42</ITEMID>
+      <ITEMID>3941pb042</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with 'N2O SYSTEM' Pattern &amp;#40;Sticker&amp;#41; - Set 42111</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -741377,7 +741377,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb43</ITEMID>
+      <ITEMID>3941pb043</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Warning Sign with White Flames, Black Lines and Orange Rectangle Pattern &amp;#40;Sticker&amp;#41; - Set 42111</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -750881,7 +750881,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb51</ITEMID>
+      <ITEMID>3941pb051</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Dark Pink and Dark Purple Door, Paint Spots and Windows with Cat Ears Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -751907,7 +751907,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb52</ITEMID>
+      <ITEMID>3941pb052</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Yellow Stripe and Curved Black Line Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -751916,7 +751916,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb53</ITEMID>
+      <ITEMID>3941pb053</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Yellow Stripe and Black Lines Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -751925,7 +751925,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb54</ITEMID>
+      <ITEMID>3941pb054</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Yellow Stripe, Black Bent Line and Open Mouth with White Teeth Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -754985,7 +754985,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb59</ITEMID>
+      <ITEMID>3941pb059</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Gold Letter T and B and Writing on White Square Pattern &amp;#40;Sticker&amp;#41; - Set 41714</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -761133,7 +761133,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb3690</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Reddish Brown Eyebrows, Medium Nougat Lines and Dimples, Dark Silver Glasses, Neutral  / Lopsided Grin Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Reddish Brown Eyebrows, Medium Nougat Lines and Dimples, Dark Silver Glasses, Neutral / Lopsided Grin Pattern</ITEMNAME>
       <ALTITEMIDS>28621pb0376</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -788420,7 +788420,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb55</ITEMID>
+      <ITEMID>3941pb055</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Red and Bright Green Octan Logo, Ninjago Logogram 'OCTAN' and Black Rivets Pattern &amp;#40;Sticker&amp;#41; - Set 71837</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -798456,7 +798456,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>88930pb203L</ITEMID>
-      <ITEMNAME>Slope, Curved 2 x 4 x 2/3 with Bottom Tubes with Silver Engine and Hood Vent Pattern Model Left Side &amp;#40;Sticker&amp;#41; - Set 80019</ITEMNAME>
+      <ITEMNAME>Slope, Curved 2 x 4 x 2/3 with Bottom Tubes with Silver Engine on Dark Red Background and Hood Vent Pattern Model Left Side &amp;#40;Sticker&amp;#41; - Set 80019</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>775</CATEGORY>
       <ITEMWEIGHT>1.38</ITEMWEIGHT>
@@ -798465,7 +798465,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>88930pb203R</ITEMID>
-      <ITEMNAME>Slope, Curved 2 x 4 x 2/3 with Bottom Tubes with Silver Engine and Hood Vent Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 80019</ITEMNAME>
+      <ITEMNAME>Slope, Curved 2 x 4 x 2/3 with Bottom Tubes with Silver Engine on Dark Red Background and Hood Vent Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 80019</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>775</CATEGORY>
       <ITEMWEIGHT>1.38</ITEMWEIGHT>
@@ -801218,7 +801218,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb63L</ITEMID>
+      <ITEMID>3941pb063L</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Dark Turquoise Numbers 0, 1, 2, 3, 4 and 5 Pattern Model Left Side &amp;#40;Stickers&amp;#41; - Set 41744</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -801227,7 +801227,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb63R</ITEMID>
+      <ITEMID>3941pb063R</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Dark Turquoise Numbers 0, 1, 2, 3, 4 and 5 Pattern Model Right Side &amp;#40;Stickers&amp;#41; - Set 41744</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -809210,7 +809210,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb56</ITEMID>
+      <ITEMID>3941pb056</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with 2 Black and Light Bluish Gray Castle Windows Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -810173,7 +810173,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb57</ITEMID>
+      <ITEMID>3941pb057</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with 3 Black and Light Bluish Gray Castle Windows Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -811064,7 +811064,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb58</ITEMID>
+      <ITEMID>3941pb058</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black and Light Bluish Gray Castle Window Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -816806,7 +816806,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb60</ITEMID>
+      <ITEMID>3941pb060</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Tan Label with Black 'POLYJUICE POTION' and Dark Red 'A0045' and Symbol Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -816815,7 +816815,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb61</ITEMID>
+      <ITEMID>3941pb061</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black '1100 DROPS', 'SKELE-GRO' and 'R.W &amp; Co' Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -823745,7 +823745,7 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3941pb62</ITEMID>
+      <ITEMID>3941pb062</ITEMID>
       <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Dark Purple Mailbox Slot with Black Outline Pattern &amp;#40;Sticker&amp;#41; - Set 41714</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>736</CATEGORY>
@@ -842340,7 +842340,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>30350bpb215</ITEMID>
-      <ITEMNAME>Tile, Modified 2 x 3 with 2 Open O Clips with Lime Spider, Red and White Arrows and 'JECR' on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 80022</ITEMNAME>
+      <ITEMNAME>Tile, Modified 2 x 3 with 2 Open O Clips with Lime Spider Queen Logo, Red and White Arrows and &amp;#39;JECR&amp;#39; on Black Background Pattern &amp;#40;Sticker&amp;#41; - Set 80022</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>778</CATEGORY>
       <ITEMWEIGHT>0.99</ITEMWEIGHT>
@@ -842466,7 +842466,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>14769pb0846</ITEMID>
-      <ITEMNAME>Tile, Round 2 x 2 with Bottom Stud Holder with Lime Spider, Silver Lines and Dots Pattern &amp;#40;Sticker&amp;#41; - Set 80022</ITEMNAME>
+      <ITEMNAME>Tile, Round 2 x 2 with Bottom Stud Holder with Lime Spider Queen Logo, Silver Lines and Dots Pattern &amp;#40;Sticker&amp;#41; - Set 80022</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>812</CATEGORY>
       <ITEMWEIGHT>0.33</ITEMWEIGHT>
@@ -855606,7 +855606,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>87079pb1678</ITEMID>
-      <ITEMNAME>Tile 2 x 4 with Dashboard with Dark Azure 'RACE', Dark Bluish Gray and Red Tachometer, and Green Letter N Pattern &amp;#40;Sticker&amp;#41; - 42130</ITEMNAME>
+      <ITEMNAME>Tile 2 x 4 with Dashboard with Dark Azure &amp;#39;RACE&amp;#39;, Dark Bluish Gray and Red Tachometer, and Green Letter N Pattern &amp;#40;Sticker&amp;#41; - Set 42130</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>39</CATEGORY>
       <ITEMWEIGHT>0.9</ITEMWEIGHT>
@@ -865866,7 +865866,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb4222</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Female Black Eyebrows and Eyelashes, Coral Lips and Oval Cheeks, Slight Smile  / Furrowed Brow, Open Mouth Scowl Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Female Black Eyebrows and Eyelashes, Coral Lips and Oval Cheeks, Slight Smile / Furrowed Brow, Open Mouth Scowl Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -866064,7 +866064,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb4225</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Black Thick Eyebrows, Dark Orange Scar, Chin Dimple and Cheek, Closed Screwed Up Mouth  / Scowl Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Black Thick Eyebrows, Dark Orange Scar, Chin Dimple and Cheek, Closed Screwed Up Mouth / Scowl Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -875118,7 +875118,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb4275</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Thick Black Eyebrows, Medium Nougat Forehead Crease, Crow&amp;#39;s Feet and Dimples, Neutral /  Lopsided Open Mouth Smile with Top Teeth Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Thick Black Eyebrows, Medium Nougat Forehead Crease, Crow&amp;#39;s Feet and Dimples, Neutral / Lopsided Open Mouth Smile with Top Teeth Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -879518,12 +879518,75 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30261pb067</ITEMID>
+      <ITEMNAME>Road Sign 2 x 2 Round with Clip with Pigsy Minifigure with Spoon on Gold and Red Circle Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>1048</CATEGORY>
+      <ITEMWEIGHT>0.35</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30261pb068</ITEMID>
+      <ITEMNAME>Road Sign 2 x 2 Round with Clip with Sandy and Mo Minifigure on Gold and Red Circle Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>1048</CATEGORY>
+      <ITEMWEIGHT>0.35</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30261pb069</ITEMID>
+      <ITEMNAME>Road Sign 2 x 2 Round with Clip with Monkie Kid Minifigure, Golden Staff and Cloud on Gold and Red Circle Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>1048</CATEGORY>
+      <ITEMWEIGHT>0.35</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30261pb070</ITEMID>
+      <ITEMNAME>Road Sign 2 x 2 Round with Clip with Mei Minifigure with Phone on Gold and Red Circle Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>1048</CATEGORY>
+      <ITEMWEIGHT>0.35</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>30261pb071</ITEMID>
+      <ITEMNAME>Road Sign 2 x 2 Round with Clip with Mr. Tang Minifigure on Gold and Red Circle Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>1048</CATEGORY>
+      <ITEMWEIGHT>0.35</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>970c00pb2036</ITEMID>
       <ITEMNAME>Hips and Legs with Coattails, Silver Buckle, Metallic Light Blue Filigree and Kneepads, Bright Light Blue Legs Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>1098</CATEGORY>
       <ITEMWEIGHT>1.18</ITEMWEIGHT>
       <IMAGECOLOR>63</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>88930pb221</ITEMID>
+      <ITEMNAME>Slope, Curved 2 x 4 x 2/3 with Bottom Tubes with Silver Engine on Black Background and Hood Vent Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>1.38</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3941pb064</ITEMID>
+      <ITEMNAME>Brick, Round 2 x 2 with Axle Hole with Black Minifigure Standard Skull Winking Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>736</CATEGORY>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
@@ -879536,11 +879599,218 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2821pb11</ITEMID>
+      <ITEMNAME>Container, Box 2 x 2 x 1 - Top Opening with Raised Inner Bottom with Black and White Fragile Goblet Sticker with Peeling Lime Corner Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>643</CATEGORY>
+      <ITEMWEIGHT>1.25</ITEMWEIGHT>
+      <IMAGECOLOR>150</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3069pb1544</ITEMID>
+      <ITEMNAME>Tile 1 x 2 with Black and White Speedy Panda Logo on Dark Turquoise Background Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.25</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2821pb12</ITEMID>
+      <ITEMNAME>Container, Box 2 x 2 x 1 - Top Opening with Raised Inner Bottom with Black and White Pixelated Speedy Panda Face Logo Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>643</CATEGORY>
+      <ITEMWEIGHT>1.25</ITEMWEIGHT>
+      <IMAGECOLOR>150</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>87079pb1741</ITEMID>
+      <ITEMNAME>Tile 2 x 4 with Silver and Dark Azure Geometric Square Endless Knot Symbol Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.9</ITEMWEIGHT>
+      <IMAGECOLOR>5</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>69729pb293</ITEMID>
+      <ITEMNAME>Tile 2 x 6 with LEGO Logo Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>1.42</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>69729pb294</ITEMID>
+      <ITEMNAME>Tile 2 x 6 with Poster with Fabuland Bonnie Bunny and Edward Elephant Minifigures and Chinese Logogram '露營季' &amp;#40;Camping Season&amp;#41; Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>1.42</ITEMWEIGHT>
+      <IMAGECOLOR>1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>49311pb064</ITEMID>
+      <ITEMNAME>Brick 1 x 4 x 3 with Gold and Yellow Minifigure with Acupuncture Diagram on Dark Turquoise Background Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>4.12</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>15068pb729</ITEMID>
+      <ITEMNAME>Slope, Curved 2 x 2 x 2/3 with Silver Bionicle Onua Mask with Dark Turquoise Eyes Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>775</CATEGORY>
+      <ITEMWEIGHT>0.6</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>114433pb02</ITEMID>
       <ITEMNAME>Minifigure, Headgear Helmet Crown with Molded Pearl Gold Tentacles Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>16</CATEGORY>
       <ITEMWEIGHT>2.85</ITEMWEIGHT>
       <IMAGECOLOR>103</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>91176pb004</ITEMID>
+      <ITEMNAME>Support 2 x 2 x 13 with 5 Pin Holes with Taishang Laojun Minifigure with Energy Ball and Dark Red Elephant Graffiti Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>105</CATEGORY>
+      <ITEMWEIGHT>7</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>91176pb005</ITEMID>
+      <ITEMNAME>Support 2 x 2 x 13 with 5 Pin Holes with Black, White and Yellow Energy Surge Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>105</CATEGORY>
+      <ITEMWEIGHT>7</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>91176pb006</ITEMID>
+      <ITEMNAME>Support 2 x 2 x 13 with 5 Pin Holes with Black and Yellow Energy Surge and Red &amp;#39;MK&amp;#39; Graffiti Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>105</CATEGORY>
+      <ITEMWEIGHT>7</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>26603pb677</ITEMID>
+      <ITEMNAME>Tile 2 x 3 with Parchment Map with Dark Turquoise Check Marks and Red Fire Ring Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.68</ITEMWEIGHT>
+      <IMAGECOLOR>2</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>60603pb033</ITEMID>
+      <ITEMNAME>Glass for Window 1 x 4 x 3 - Opening with Dark Purple and Lime Spider Queen&amp;#39;s Arachnoid Base and Bright Light Blue Grid Texture Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>132</CATEGORY>
+      <ITEMWEIGHT>1.2</ITEMWEIGHT>
+      <IMAGECOLOR>12</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>80326pb048</ITEMID>
+      <ITEMNAME>Flag 2 x 2 Square with Flared Edge with Lime Spider Queen Logo and Dark Purple Texture Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>738</CATEGORY>
+      <ITEMWEIGHT>0.53</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2431pb0972</ITEMID>
+      <ITEMNAME>Tile 1 x 4 with Black Danger Stripes and Triangles Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.52</ITEMWEIGHT>
+      <IMAGECOLOR>34</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>67095pb145</ITEMID>
+      <ITEMNAME>Tile, Round 3 x 3 with Gold and Red Classic Space Logo on Silver Background Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>812</CATEGORY>
+      <ITEMWEIGHT>0.78</ITEMWEIGHT>
+      <IMAGECOLOR>86</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2723pb116</ITEMID>
+      <ITEMNAME>Technic, Disk 3 x 3 with Vinyl Record with Silver and Gold Reflections Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>638</CATEGORY>
+      <ITEMWEIGHT>0.83</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>87079pb1743</ITEMID>
+      <ITEMNAME>Tile 2 x 4 with Ideas Book Filmstrip with Red Classic Space Minifigure Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.9</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>80683pb011R</ITEMID>
+      <ITEMNAME>Door 1 x 3 x 6 with Stud Handle with Blue and Bright Light Blue Geometric Curved Links Pattern Model Right Side &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>642</CATEGORY>
+      <ITEMWEIGHT>2.19</ITEMWEIGHT>
+      <IMAGECOLOR>12</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>80683pb011L</ITEMID>
+      <ITEMNAME>Door 1 x 3 x 6 with Stud Handle with Blue and Bright Light Blue Geometric Curved Links Pattern Model Left Side &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>642</CATEGORY>
+      <ITEMWEIGHT>2.19</ITEMWEIGHT>
+      <IMAGECOLOR>12</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2454pb338</ITEMID>
+      <ITEMNAME>Brick 1 x 2 x 5 with White Danger Stripes and &amp;#39;LL01&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>3.49</ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2454pb339</ITEMID>
+      <ITEMNAME>Brick 1 x 2 x 5 with White Arrow and &amp;#39;LL02&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>3.49</ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>2454pb340</ITEMID>
+      <ITEMNAME>Brick 1 x 2 x 5 with White 'LL03' Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>3.49</ITEMWEIGHT>
+      <IMAGECOLOR>7</IMAGECOLOR>
    </ITEM>
 </CATALOG>
