@@ -246082,7 +246082,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0741</ITEMID>
       <ITEMNAME>Minifigure, Head Black Eyebrows, White Pupils, Cheek Lines, Crooked Grin with Teeth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0741</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -246091,7 +246091,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0742</ITEMID>
       <ITEMNAME>Minifigure, Head Black Eyebrows, Cheek Lines and Swim Goggles Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0742</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -246100,7 +246100,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0743</ITEMID>
       <ITEMNAME>Minifigure, Head Black Eyebrows, White Pupils, Cheek Lines, Sweat Beads, Open Smile with Teeth Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0743</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -246109,7 +246109,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0744</ITEMID>
       <ITEMNAME>Minifigure, Head Brown Eyebrows, Cheek Lines, Open Mouth on One Side and Beads of Sweat Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0744</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -246118,7 +246118,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0745</ITEMID>
       <ITEMNAME>Minifigure, Head Female with Large Red Lips, Open Mouth Smile with Teeth, Brown Eyebrows, Thin Eyelashes and White Pupils Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0745</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -247414,7 +247414,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0746</ITEMID>
       <ITEMNAME>Minifigure, Head Female Black Eyebrows, Dimple, Peach Lips Open Smile Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626bpb0746</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -248818,7 +248818,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0758</ITEMID>
       <ITEMNAME>Minifigure, Head Dual Sided Orange Eyebrows, Pupils, Chin Dimple, Frown / Scared Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0758</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -249934,7 +249934,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0764</ITEMID>
       <ITEMNAME>Minifigure, Head Beard Dark Orange, Bushy Eyebrows, Wrinkles Pattern &amp;#40;Jack McHammer&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0764</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>3</IMAGECOLOR>
@@ -250942,7 +250942,7 @@
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb0769</ITEMID>
       <ITEMNAME>Minifigure, Head Male Large Scar and Stubble Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ALTITEMIDS>3626cpb0769</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -283890,8 +283890,8 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1008</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Brown Eyebrows, Scared Pattern / Snow Goggles and Tan Bandana Pattern &amp;#40;SW Han Solo&amp;#41;</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMNAME>Minifigure, Head Dual Sided Reddish Brown Eyebrows, Nougat Chin Dimple, Open Mouth Scared with White Teeth / White Snow Goggles with Nougat Tint and Tan Bandana Pattern &amp;#40;SW Han Solo&amp;#41;</ITEMNAME>
+      <ALTITEMIDS>3626bpb1008</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.54</ITEMWEIGHT>
       <IMAGECOLOR>90</IMAGECOLOR>
@@ -330212,9 +330212,9 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>3961pb06</ITEMID>
-      <ITEMNAME>Dish 8 x 8 Inverted &amp;#40;Radar&amp;#41; - Solid Studs with Dark Bluish Gray Radial TIE Fighter Cockpit with 40 Black Rivets Pattern</ITEMNAME>
-      <ALTITEMIDS>18859pb06</ALTITEMIDS>
+      <ITEMID>18859pb01</ITEMID>
+      <ITEMNAME>Dish 8 x 8 Inverted &amp;#40;Radar&amp;#41; - Hollow Studs with Dark Bluish Gray Radial TIE Fighter Cockpit with 40 Black Rivets Pattern</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>779</CATEGORY>
       <ITEMWEIGHT>4.57</ITEMWEIGHT>
       <IMAGECOLOR>12</IMAGECOLOR>
@@ -432984,7 +432984,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb1998</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Dark Tan Moustache and Beard with Gray Pattern, Sad / Angry Pattern &amp;#40;SW Luke Skywalker&amp;#41;</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Dark Tan Eyebrows, Moustache and Beard with Light Bluish Gray Patch on Chin, Medium Nougat Wrinkles and Eye Bags, Sad / Open Mouth Snarl with White Teeth, Furrowed Brow, Angry Pattern &amp;#40;SW Luke Skywalker&amp;#41;</ITEMNAME>
       <ALTITEMIDS>3626cpb1998</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -631956,7 +631956,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3068pb1917</ITEMID>
-      <ITEMNAME>Tile 2 x 2 with Dark Pink Fruit, Chinese Characters and Light Bluish Gray Writing Pattern &amp;#40;Sticker&amp;#41; - Set 80012</ITEMNAME>
+      <ITEMNAME>Tile 2 x 2 with Dark Pink Fruit, Chinese Logogram &amp;#39;仙桃&amp;#39; &amp;#40;Immortal Peach&amp;#41; and Light Bluish Gray Writing Pattern &amp;#40;Sticker&amp;#41; - Set 80012</ITEMNAME>
       <ALTITEMIDS>3068bpb1917</ALTITEMIDS>
       <CATEGORY>39</CATEGORY>
       <ITEMWEIGHT>0.48</ITEMWEIGHT>
@@ -724151,9 +724151,9 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
-      <ITEMID>105909</ITEMID>
-      <ITEMNAME>Plastic Clouds Spiral with Gold Edges and Tan Highlights Pattern</ITEMNAME>
-      <ALTITEMIDS></ALTITEMIDS>
+      <ITEMID>80054pls01</ITEMID>
+      <ITEMNAME>Plastic Part for Set 80054 - White Spiral Clouds with Gold Edges and Tan Highlights Pattern</ITEMNAME>
+      <ALTITEMIDS>105909</ALTITEMIDS>
       <CATEGORY>161</CATEGORY>
       <ITEMWEIGHT>3.7</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
@@ -766488,7 +766488,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>3626pb3724</ITEMID>
-      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Beard and Moustache, Open Mouth Smile with Teeth Pattern / Raised Left Eyebrow Pattern</ITEMNAME>
+      <ITEMNAME>Minifigure, Head Dual Sided Black Eyebrows, Beard and Moustache, Open Mouth Smile with Teeth / Raised Left Eyebrow Pattern</ITEMNAME>
       <ALTITEMIDS>28621pb0410</ALTITEMIDS>
       <CATEGORY>238</CATEGORY>
       <ITEMWEIGHT>0.55</ITEMWEIGHT>
@@ -817923,7 +817923,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>973pb6304c01</ITEMID>
-      <ITEMNAME>Torso Qipao with White Flowers Front, 'I heart LEGO Store 2021' on Back Pattern / Red Arms / Yellow Hands</ITEMNAME>
+      <ITEMNAME>Torso Qipao with White Flowers Front, 'I Heart LEGO Store 2021' on Back Pattern / Red Arms / Yellow Hands</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>1097</CATEGORY>
       <ITEMWEIGHT>1.3</ITEMWEIGHT>
@@ -876207,7 +876207,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>98835pb020a</ITEMID>
-      <ITEMNAME>Vehicle, Mudguard 3 x 4 x 1 2/3 Curved Front with 3 Reddish Brown Belts Pattern Model Side A &amp;#40;Sticker&amp;#41; - Set 76099</ITEMNAME>
+      <ITEMNAME>Vehicle, Mudguard 3 x 4 x 1 2/3 Curved Front with 3 Reddish Brown Belts Pattern Side A &amp;#40;Sticker&amp;#41; - Set 76099</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>780</CATEGORY>
       <ITEMWEIGHT>2.5</ITEMWEIGHT>
@@ -878844,7 +878844,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>98835pb020b</ITEMID>
-      <ITEMNAME>Vehicle, Mudguard 3 x 4 x 1 2/3 Curved Front with 3 Reddish Brown Belts Pattern Model Side B &amp;#40;Sticker&amp;#41; - Set 76099</ITEMNAME>
+      <ITEMNAME>Vehicle, Mudguard 3 x 4 x 1 2/3 Curved Front with 3 Reddish Brown Belts Pattern Side B &amp;#40;Sticker&amp;#41; - Set 76099</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>780</CATEGORY>
       <ITEMWEIGHT>2.5</ITEMWEIGHT>
@@ -879483,7 +879483,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>973pb6304</ITEMID>
-      <ITEMNAME>Torso Qipao with White Flowers Front, &amp;#39;I heart LEGO Store 2021&amp;#39; on Back Pattern</ITEMNAME>
+      <ITEMNAME>Torso Qipao with White Flowers Front, 'I Heart LEGO Store 2021' on Back Pattern</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>150</CATEGORY>
       <ITEMWEIGHT>0.82</ITEMWEIGHT>
@@ -879690,7 +879690,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>91176pb005</ITEMID>
-      <ITEMNAME>Support 2 x 2 x 13 with 5 Pin Holes with Black, White and Yellow Energy Surge Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ITEMNAME>Support 2 x 2 x 13 with 5 Pin Holes with Black, White and Bright Light Orange Energy Surge Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>105</CATEGORY>
       <ITEMWEIGHT>7</ITEMWEIGHT>
@@ -879699,7 +879699,7 @@
    <ITEM>
       <ITEMTYPE>P</ITEMTYPE>
       <ITEMID>91176pb006</ITEMID>
-      <ITEMNAME>Support 2 x 2 x 13 with 5 Pin Holes with Black and Yellow Energy Surge and Red &amp;#39;MK&amp;#39; Graffiti Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
+      <ITEMNAME>Support 2 x 2 x 13 with 5 Pin Holes with Black and Bright Light Orange Energy Surge and Red 'MK' Graffiti Pattern &amp;#40;Sticker&amp;#41; - Set 80054</ITEMNAME>
       <ALTITEMIDS></ALTITEMIDS>
       <CATEGORY>105</CATEGORY>
       <ITEMWEIGHT>7</ITEMWEIGHT>
@@ -879812,5 +879812,41 @@
       <CATEGORY>118</CATEGORY>
       <ITEMWEIGHT>3.49</ITEMWEIGHT>
       <IMAGECOLOR>7</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3004pb386</ITEMID>
+      <ITEMNAME>Brick 1 x 2 with Black 'TAXI' Pattern &amp;#40;Sticker&amp;#41; - Set 40468</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>118</CATEGORY>
+      <ITEMWEIGHT>0.8</ITEMWEIGHT>
+      <IMAGECOLOR>3</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>24593pb28a</ITEMID>
+      <ITEMNAME>Cylinder Half 2 x 4 x 2 with 1 x 2 Cutout with Dark Orange Sand, Orange Mountains, Dark Blue Rocks and Sky with Stars Pattern Side A &amp;#40;Sticker&amp;#41; - Set 60229</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>926</CATEGORY>
+      <ITEMWEIGHT>2.5</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>24593pb28b</ITEMID>
+      <ITEMNAME>Cylinder Half 2 x 4 x 2 with 1 x 2 Cutout with Dark Orange Sand, Orange Mountains, Dark Blue Rocks and Sky with Stars Pattern Side B &amp;#40;Sticker&amp;#41; - Set 60229</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>926</CATEGORY>
+      <ITEMWEIGHT>2.5</ITEMWEIGHT>
+      <IMAGECOLOR>11</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>P</ITEMTYPE>
+      <ITEMID>3069pb1546</ITEMID>
+      <ITEMNAME>Tile 1 x 2 with &amp;#39;WM60272&amp;#39; Pattern &amp;#40;Sticker&amp;#41; - Set 60272</ITEMNAME>
+      <ALTITEMIDS></ALTITEMIDS>
+      <CATEGORY>39</CATEGORY>
+      <ITEMWEIGHT>0.25</ITEMWEIGHT>
+      <IMAGECOLOR>85</IMAGECOLOR>
    </ITEM>
 </CATALOG>
