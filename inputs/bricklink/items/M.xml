@@ -118506,7 +118506,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>njo0693</ITEMID>
-      <ITEMNAME>Prince Benthomaar </ITEMNAME>
+      <ITEMNAME>Prince Benthomaar</ITEMNAME>
       <CATEGORY>759</CATEGORY>
       <ITEMYEAR>2021</ITEMYEAR>
       <ITEMWEIGHT>4.46</ITEMWEIGHT>
@@ -139512,7 +139512,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1609</ITEMID>
-      <ITEMNAME>Arctic Explorer Diver - Male, Dark Blue Diving Suit, Orange Air Tanks and Flippers, Medium Azure Helmet</ITEMNAME>
+      <ITEMNAME>Explorer Diver - Male, Dark Blue Diving Suit, Orange Air Tanks and Flippers, Medium Azure Helmet</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>5.6</ITEMWEIGHT>
@@ -140034,7 +140034,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1639</ITEMID>
-      <ITEMNAME>Arctic Explorer Diver - Male, Dark Blue Diving Suit and Helmet, Orange Air Tanks and Flippers, Trans-Light Blue Diver Mask, Grin</ITEMNAME>
+      <ITEMNAME>Deep Sea Diver - Male, Dark Blue Diving Suit and Helmet, Orange Air Tanks and Flippers, Trans-Light Blue Diver Mask, Grin</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>4.79</ITEMWEIGHT>
@@ -140043,7 +140043,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1640</ITEMID>
-      <ITEMNAME>Arctic Explorer Diver - Female, Dark Blue Diving Suit and Helmet, Orange Air Tanks and Flippers, Trans-Light Blue Diver Mask, Lopsided Smile</ITEMNAME>
+      <ITEMNAME>Deep Sea Diver - Female, Dark Blue Diving Suit and Helmet, Orange Air Tanks and Flippers, Trans-Light Blue Diver Mask, Lopsided Smile</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>4.79</ITEMWEIGHT>
@@ -140052,7 +140052,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1641</ITEMID>
-      <ITEMNAME>Arctic Explorer - Female, White Jacket over Medium Azure Shirt, White Legs, Black Hair, Orange Life Jacket</ITEMNAME>
+      <ITEMNAME>Deep Sea Explorer - Female, White Jacket over Medium Azure Shirt, White Legs, Black Hair, Orange Life Jacket</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>4.22</ITEMWEIGHT>
@@ -140466,7 +140466,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1656</ITEMID>
-      <ITEMNAME>Arctic Explorer Diver - Male, Dark Blue Diving Suit and Helmet, Orange Air Tanks and Flippers, Trans-Light Blue Diver Mask, Beard and Glasses</ITEMNAME>
+      <ITEMNAME>Deep Sea Diver - Male, Dark Blue Diving Suit and Helmet, Orange Air Tanks and Flippers, Trans-Light Blue Diver Mask, Beard and Glasses</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>4.8</ITEMWEIGHT>
@@ -140475,7 +140475,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1657</ITEMID>
-      <ITEMNAME>Arctic Explorer - Female, Medium Azure Jacket, Name Badge, Dark Red Hair</ITEMNAME>
+      <ITEMNAME>Deep Sea Explorer - Female, Medium Azure Jacket, Name Badge, Dark Red Hair</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>3.5</ITEMWEIGHT>
@@ -140484,7 +140484,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1658</ITEMID>
-      <ITEMNAME>Arctic Explorer - Male, Stethoscope, Medium Azure Legs, Black Hair</ITEMNAME>
+      <ITEMNAME>Explorer - Male, Stethoscope, Medium Azure Legs, Black Hair</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>3.7</ITEMWEIGHT>
@@ -146127,7 +146127,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>cty1733</ITEMID>
-      <ITEMNAME>Fire - Male, Black Jacket and Legs with Reflective Stripes, Black Spiked Hair, Orange Life Jacket </ITEMNAME>
+      <ITEMNAME>Fire - Male, Black Jacket and Legs with Reflective Stripes, Black Spiked Hair, Orange Life Jacket</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2024</ITEMYEAR>
       <ITEMWEIGHT>3.8</ITEMWEIGHT>
@@ -147945,7 +147945,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>sh0959</ITEMID>
-      <ITEMNAME>Harley Quinn - Jester's Cap, Black and Red Hands, Rounded Collar </ITEMNAME>
+      <ITEMNAME>Harley Quinn - Jester's Cap, Black and Red Hands, Rounded Collar</ITEMNAME>
       <CATEGORY>768</CATEGORY>
       <ITEMYEAR>2024</ITEMYEAR>
       <ITEMWEIGHT>3.91</ITEMWEIGHT>
@@ -166376,6 +166376,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>gen199</ITEMID>
+      <ITEMNAME>LEGO Masters Minifigure White &amp;#40;LEGO Masters Academy Grand Opening Exclusive&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>?</ITEMYEAR>
+      <ITEMWEIGHT>3</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>twn541</ITEMID>
       <ITEMNAME>Arcade Race Player</ITEMNAME>
       <CATEGORY>67</CATEGORY>
@@ -167052,7 +167061,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>twn542</ITEMID>
-      <ITEMNAME>Michael Schumacher </ITEMNAME>
+      <ITEMNAME>Michael Schumacher</ITEMNAME>
       <CATEGORY>67</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.37</ITEMWEIGHT>
@@ -169491,7 +169500,7 @@
    <ITEM>
       <ITEMTYPE>M</ITEMTYPE>
       <ITEMID>dis198</ITEMID>
-      <ITEMNAME>Dapper Dans Quartet Member - Bright Light Orange Suit </ITEMNAME>
+      <ITEMNAME>Dapper Dans Quartet Member - Bright Light Orange Suit</ITEMNAME>
       <CATEGORY>878</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.59</ITEMWEIGHT>
@@ -174580,6 +174589,33 @@
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>3.4</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam021</ITEMID>
+      <ITEMNAME>Balloon Pilot - Male, Reddish Brown Leather Jacket, Dark Green Legs, Reddish Brown Aviator Cap &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.56</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam020</ITEMID>
+      <ITEMNAME>Airplane Pilot - Female, Dark Blue Uniform with Tie, Dark Red Hair &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>3.7</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>M</ITEMTYPE>
+      <ITEMID>bam019</ITEMID>
+      <ITEMNAME>Backpacker - Female, Medium Lavender Hoodie, Medium Nougat Legs, Medium Lavender Beanie, Dark Orange Hair, Reddish Brown Backpack &amp;#40;BAM&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>

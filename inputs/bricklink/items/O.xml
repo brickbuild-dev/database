@@ -150591,7 +150591,7 @@
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>SHANGHAI-2</ITEMID>
-      <ITEMNAME>LEGO Store 1st Anniversary Exclusive Set, Shanghai Disneytown </ITEMNAME>
+      <ITEMNAME>LEGO Store 1st Anniversary Exclusive Set, Shanghai Disneytown</ITEMNAME>
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2017</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -157314,7 +157314,7 @@
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>76205-1</ITEMID>
-      <ITEMNAME>Gargantos Showdown​</ITEMNAME>
+      <ITEMNAME>Gargantos Showdown</ITEMNAME>
       <CATEGORY>768</CATEGORY>
       <ITEMYEAR>2022</ITEMYEAR>
       <ITEMWEIGHT>93.6</ITEMWEIGHT>
@@ -166728,7 +166728,7 @@
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>43217-1</ITEMID>
-      <ITEMNAME>'Up' House​</ITEMNAME>
+      <ITEMNAME>'Up' House</ITEMNAME>
       <CATEGORY>878</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>146</ITEMWEIGHT>
@@ -166737,7 +166737,7 @@
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>43212-1</ITEMID>
-      <ITEMNAME>Disney Celebration Train​</ITEMNAME>
+      <ITEMNAME>Disney Celebration Train</ITEMNAME>
       <CATEGORY>878</CATEGORY>
       <ITEMYEAR>2023</ITEMYEAR>
       <ITEMWEIGHT>109</ITEMWEIGHT>
@@ -175854,7 +175854,7 @@
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>BEIJING-1</ITEMID>
-      <ITEMNAME>LEGO Store Beijing Anniversary Set</ITEMNAME>
+      <ITEMNAME>LEGO Store Beijing Anniversary Set &amp;#40;Building Image&amp;#41;</ITEMNAME>
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2021</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -181793,6 +181793,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>1401-1</ITEMID>
+      <ITEMNAME>Basic Box</ITEMNAME>
+      <CATEGORY>422</CATEGORY>
+      <ITEMYEAR>1986</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>ZIW2022-1</ITEMID>
       <ITEMNAME>LEGO Zero Impact Week 2022 paper bag</ITEMNAME>
       <CATEGORY>976</CATEGORY>
@@ -187094,6 +187103,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>BEIJING-2</ITEMID>
+      <ITEMNAME>LEGO Store Beijing Anniversary Set &amp;#40;Tower Image&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2021</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>6582904-1</ITEMID>
       <ITEMNAME>LEGO Store Grand Opening Exclusive Set, Belgrade, Serbia - Belgrade Grand Opening</ITEMNAME>
       <CATEGORY>976</CATEGORY>
@@ -188696,6 +188714,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>1902-1</ITEMID>
+      <ITEMNAME>Starter Set with Idea Book</ITEMNAME>
+      <CATEGORY>422</CATEGORY>
+      <ITEMYEAR>1978</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>562505-1</ITEMID>
       <ITEMNAME>Puppy's Stage paper bag</ITEMNAME>
       <CATEGORY>771</CATEGORY>
@@ -188787,7 +188814,7 @@
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>5009233-1</ITEMID>
-      <ITEMNAME>LEGO Masters Minifigure - LEGO Masters Academy Grand Opening Exclusive</ITEMNAME>
+      <ITEMNAME>LEGO Masters Minifigure - LEGO Masters Academy Grand Opening Exclusive &amp;#40;Black Minifigure Version&amp;#41;</ITEMNAME>
       <CATEGORY>976</CATEGORY>
       <ITEMYEAR>2025</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
@@ -191351,6 +191378,33 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>5009021-1</ITEMID>
+      <ITEMNAME>Science Classroom Bundle 6-8</ITEMNAME>
+      <CATEGORY>166</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>5009020-1</ITEMID>
+      <ITEMNAME>Science Classroom Bundle 3-5</ITEMNAME>
+      <CATEGORY>166</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>5009019-1</ITEMID>
+      <ITEMNAME>Science Classroom Bundle K-2</ITEMNAME>
+      <CATEGORY>166</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>30724-1</ITEMID>
       <ITEMNAME>Dumbledore's Office with Harry Potter paper bag</ITEMNAME>
       <CATEGORY>227</CATEGORY>
@@ -191555,6 +191609,15 @@
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>6572728-1</ITEMID>
+      <ITEMNAME>LEGO Masters Minifigure - LEGO Masters Academy Grand Opening Exclusive &amp;#40;White Minifigure Version&amp;#41;</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
    </ITEM>
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
@@ -195914,6 +195977,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>6649684-1</ITEMID>
+      <ITEMNAME>LEGO Store Exclusive Set, Malaysia</ITEMNAME>
+      <CATEGORY>976</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>6614229-1</ITEMID>
       <ITEMNAME>LEGO Brand Store Exclusive Build - NINJAGO Mask Red</ITEMNAME>
       <CATEGORY>976</CATEGORY>
@@ -197678,6 +197750,15 @@
    </ITEM>
    <ITEM>
       <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>6302766-1</ITEMID>
+      <ITEMNAME>Cologne Brickheadz - Comic-Con Experience 2019 Exclusive</ITEMNAME>
+      <CATEGORY>903</CATEGORY>
+      <ITEMYEAR>2019</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
       <ITEMID>6572716-1</ITEMID>
       <ITEMNAME>LEGO Store Grand Opening Exclusive Set, Beijing, China - Wangfujing Grand Opening</ITEMNAME>
       <CATEGORY>976</CATEGORY>
@@ -197844,7 +197925,7 @@
       <ITEMNAME>Godzilla</ITEMNAME>
       <CATEGORY>817</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
-      <ITEMWEIGHT></ITEMWEIGHT>
+      <ITEMWEIGHT>1368</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
    <ITEM>
@@ -198023,6 +198104,15 @@
       <ITEMID>L0002244-1</ITEMID>
       <ITEMNAME>Mandalorian Super Commando paper bag</ITEMNAME>
       <CATEGORY>65</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT></ITEMWEIGHT>
+      <IMAGECOLOR>-1</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>O</ITEMTYPE>
+      <ITEMID>L0002268-1</ITEMID>
+      <ITEMNAME>Kitten and Sewing Machine paper bag</ITEMNAME>
+      <CATEGORY>771</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT></ITEMWEIGHT>
       <IMAGECOLOR>-1</IMAGECOLOR>

@@ -50079,7 +50079,7 @@
    <ITEM>
       <ITEMTYPE>B</ITEMTYPE>
       <ITEMID>8787597132</ITEMID>
-      <ITEMNAME>LEGOLAND Billund, Legoland Park - A Happy Adventure </ITEMNAME>
+      <ITEMNAME>LEGOLAND Billund, Legoland Park - A Happy Adventure</ITEMNAME>
       <CATEGORY>572</CATEGORY>
       <ITEMYEAR>1997</ITEMYEAR>
       <ITEMWEIGHT>230</ITEMWEIGHT>
@@ -68727,7 +68727,7 @@
    <ITEM>
       <ITEMTYPE>B</ITEMTYPE>
       <ITEMID>b14frnd08</ITEMID>
-      <ITEMNAME>Friends - We Stick Together! </ITEMNAME>
+      <ITEMNAME>Friends - We Stick Together!</ITEMNAME>
       <CATEGORY>505</CATEGORY>
       <ITEMYEAR>2014</ITEMYEAR>
       <ITEMWEIGHT>370</ITEMWEIGHT>
@@ -73303,6 +73303,42 @@
       <CATEGORY>1021</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>74</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>mag2026frnd17de</ITEMID>
+      <ITEMNAME>Friends Magazine 2026 Issue 17 &amp;#40;German&amp;#41;</ITEMNAME>
+      <CATEGORY>1022</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>75</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>mag2025lmag04de</ITEMID>
+      <ITEMNAME>LEGO Magazine 2025 Issue 4 November - December &amp;#40;German&amp;#41;</ITEMNAME>
+      <CATEGORY>1323</CATEGORY>
+      <ITEMYEAR>2025</ITEMYEAR>
+      <ITEMWEIGHT>64</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>mag2026lmag01de</ITEMID>
+      <ITEMNAME>LEGO Magazine 2026 Issue 1 January - March &amp;#40;German&amp;#41;</ITEMNAME>
+      <CATEGORY>1323</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>50</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>B</ITEMTYPE>
+      <ITEMID>mag2026lmag03de</ITEMID>
+      <ITEMNAME>LEGO Magazine 2026 Issue 3 July - October &amp;#40;German&amp;#41;</ITEMNAME>
+      <CATEGORY>1323</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>64</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>

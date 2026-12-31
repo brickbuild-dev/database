@@ -39972,7 +39972,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c90ja3</ITEMID>
-      <ITEMNAME>1990 Medium Parents Guide Japanese </ITEMNAME>
+      <ITEMNAME>1990 Medium Parents Guide Japanese</ITEMNAME>
       <CATEGORY>365</CATEGORY>
       <ITEMYEAR>1990</ITEMYEAR>
       <ITEMWEIGHT>38</ITEMWEIGHT>
@@ -45525,7 +45525,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c26de1</ITEMID>
-      <ITEMNAME>2026 Large German January - June &amp;#40;DE/A f/B.R. - 6605817, DE-AT - 6605831, 6605833, 6605835&amp;#41;</ITEMNAME>
+      <ITEMNAME>2026 Large German / Austrian January - June &amp;#40;DE/A f/B.R. - 6605817, DE-AT - 6605831, 6605833, 6605835&amp;#41;</ITEMNAME>
       <CATEGORY>1360</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>176</ITEMWEIGHT>
@@ -45615,7 +45615,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c26de2</ITEMID>
-      <ITEMNAME>2026 Large German March - June &amp;#40;DE/A f/B.R.-batch 2 - 6605892 DE-AT - Batch 2 - 6605832 DE-AT FH Insert - Batch 2 - 6605836&amp;#41;</ITEMNAME>
+      <ITEMNAME>2026 Large German / Austrian March - June &amp;#40;DE/A f/B.R.-batch 2 - 6605892 DE-AT - Batch 2 - 6605832 DE-AT FH Insert - Batch 2 - 6605836&amp;#41;</ITEMNAME>
       <CATEGORY>1360</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>186</ITEMWEIGHT>
@@ -45624,7 +45624,7 @@
    <ITEM>
       <ITEMTYPE>C</ITEMTYPE>
       <ITEMID>c26de3</ITEMID>
-      <ITEMNAME>2026 Large German March - June, SMART Play Version &amp;#40;DE/A f/B.R.-batch 2 - P11 - 6605818, DE - Batch 2 - P11 - 6605891, DE SMYTH Insert - Batch 2 - P11 - 6605834&amp;#41;</ITEMNAME>
+      <ITEMNAME>2026 Large German / Austrian March - June, SMART Play Version &amp;#40;DE/A f/B.R.-batch 2 - P11 - 6605818, DE - Batch 2 - P11 - 6605891, DE SMYTH Insert - Batch 2 - P11 - 6605834&amp;#41;</ITEMNAME>
       <CATEGORY>1360</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>207</ITEMWEIGHT>
@@ -46096,6 +46096,24 @@
       <CATEGORY>1360</CATEGORY>
       <ITEMYEAR>2026</ITEMYEAR>
       <ITEMWEIGHT>115</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>C</ITEMTYPE>
+      <ITEMID>c26de5</ITEMID>
+      <ITEMNAME>2026 Large German / Austrian June - December, SMART Play Version &amp;#40;DE f/Brand Retail P11 - 6645077, DE - P11 - 6645151, DE-A SMYTH Insert P11 - 6645093&amp;#41;</ITEMNAME>
+      <CATEGORY>1360</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>215</ITEMWEIGHT>
+      <IMAGECOLOR>0</IMAGECOLOR>
+   </ITEM>
+   <ITEM>
+      <ITEMTYPE>C</ITEMTYPE>
+      <ITEMID>c26de7</ITEMID>
+      <ITEMNAME>2026 Large German / Austrian September - December, SMART Play Version &amp;#40;DE - B2 P11: 6645152, DE-A SMYTH Insert-P11-B2-P11: 6645094, DE f/Brand Retail batch 2 P11: 6645078&amp;#41;</ITEMNAME>
+      <CATEGORY>1360</CATEGORY>
+      <ITEMYEAR>2026</ITEMYEAR>
+      <ITEMWEIGHT>232</ITEMWEIGHT>
       <IMAGECOLOR>0</IMAGECOLOR>
    </ITEM>
 </CATALOG>
